@@ -1,4 +1,7 @@
 # Project overview and objectives
-# Team members and their roles 
+
+# Team members
+and roles
+
 # Quick links to key sections 
 
