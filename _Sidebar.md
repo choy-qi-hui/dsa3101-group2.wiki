@@ -21,3 +21,8 @@
 [[Deployment]]
 
 [[Technical Implementation]]
+
+[[Analytical Findings (Subgroup A)]]
+- [Key factors influencing customer purchasing behavior](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#1-what-are-the-key-factors-influencing-customer-purchasing-behavior)
+- [Improving customer retention and lifetime value](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#2-how-can-we-improve-customer-retention-and-lifetime-value)
+- [Most effective marketing channels and campaigns](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#3-what-are-the-most-effective-marketing-channels-and-campaigns)
