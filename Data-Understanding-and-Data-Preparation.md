@@ -31,7 +31,7 @@ Since the data was collected from U.S. customers who have had an active Amazon a
 As 20% of Amazon's customer base may not be highly active (Source: ChatGPT), we chose to sample out 20% of our customers and randomly generate a 'last purchase date' for these customers i.e. any purchases they made after this date in the original data will be omitted. 
 
 
-# Feature engineering techniques
+# Feature engineering and Simulation
 ## Prime Membership
 We generated a column 'Prime' by random sampling 65% of our customers and assigning them to be Prime members. This is because we found that 65% of U.S. Amazon shoppers were Prime members from this [source] by Contimod(https://www.contimod.com/amazon-prime-statistics/). 
 
@@ -48,9 +48,36 @@ We also simulated the CTC Rates for 5 different types of advertisements: email, 
 For CTC rates that are very low (less than 0.02, 0.01, 0.005, 0.02, 0.01, 0.02 for email, display, video, search engine, social media and average CTC respectively - threshold for low was based on ChatGPT), we decided to set them to 0 for better data visualization in later parts. 
 
 ## Express Shipping 
+We generated a column 'Express Shipping' to indicate if a non-Prime customer paid for express shipping when purchasing an item (All Prime members would have been indicated to have paid for Express Shipping as Prime membership includes express shipping perks). Express shipping refers to [Amazon's expedited shipping option](https://www.amazon.com/gp/help/customer/display.html?nodeId=GY5PQ68HDYSUCY6R), which includes one-day and two-day deliveries. We used a binomial distribution with mean 0.47 to generate, according to this [source](https://www.dropoff.com/blog/retail-delivery-consumer-survey-shoptalk-2018/). 
+
+## Cart abandonment rate
+We simulated the cart abandonment rate of our customers using 2 different beta distributions, each with mean 0.85 and 0.7 to simulate for more hesitant customers and the average customer respectively (source: [this site](https://www.shopify.com/sg/blog/shopping-cart-abandonment) and ChatGPT). 
+
+## Checks product reviews
+We simulated a column 'Check Review' which indicates if a customer tends to check product reviews before making a purchase, using 3 different uniform distributions with p = 0.3, 0.8 and 0.6 (thresholds from ChatGPT) so that our customer data will have sufficient variation. 
+
+## Refund rate
+We simulated the average refund rate for each customer using 2 different beta distributions with means 0.2 and 0.05 for more varied refund rates between customers that refund more often and a typical customer based on these sources: [source](https://tracefuse.ai/blog/amazon-return-policy/#:~:text=Let%27s%20discuss%20Amazon%27s%20return%20policy,are%20returned%20to%20Amazon%20daily) and ChatGPT). 
+
+## Time in cart
+We generated a column 'Time in Cart' which indicates the average time a product sits in a customers cart before they check it out by using 2 different exponential distributions with mean 35 and 25 to cover both more hesitant buyers and the general customer. (Distribution derived from ChatGPT). 
+
+## Time on Page
+We also generated a column 'Time on Page' which indicates the average time a customer spends on a product page before adding it to their cart. We generated the data using 3 different exponential distributions with means 1, 5 and 10, to ensure that we cover the browsing habits of a wide range of customers, based on ChatGPT. 
+
+## RFM 
+We obtained the RFM (Recency, Frequency and Monetary value) for every customer. Every customer will have a 3-character RFM score, with the 1st character indicating Recency, 2nd indicating Frequency and last character indicating Monetary. 
+- Recency: How long it has been since the last purchase made by the customer (high recency if less than 30 days, low recency if more than a year)
+- Frequency: How often the customer makes purchases on Amazon (high frequency if in top 25%, low frequency if in bottom 50%)
+- Monetary: How much the customer has spent in total on Amazon (high monetary if in top 25%, low monetary if in bottom 50%)
+
+## Frequent category
+We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favourite category indicated when they have only made 1 purchase over the span of the 4 years. 
+ 
+# Dataset structure & data dictionary
+## purchases data
+![image](https://github.com/user-attachments/assets/4d8c9920-5271-40b0-9f6b-3c5e446b2e91)
+
+## customers data
 
 
-
-# Final dataset structure 
-
-# Data dictionary
