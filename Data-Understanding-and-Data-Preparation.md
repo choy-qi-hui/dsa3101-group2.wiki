@@ -9,7 +9,7 @@ We will only be using amazon-purchases.csv and survey.csv for our project.
 
 
 # Data dictionary 
-
+![amazon-purchases.csv](https://drive.google.com/file/d/1ju-N1TIpBfz6aaPckPpJNcbPW-BKolqW/view?usp=sharing)
 
 
 
