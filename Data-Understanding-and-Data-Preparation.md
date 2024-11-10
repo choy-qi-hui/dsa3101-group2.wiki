@@ -77,10 +77,38 @@ We engineered a column for 'Category' for each customer, to indicate if a custom
 # Dataset structure & data dictionary
 ## purchases data
 ![image](https://github.com/user-attachments/assets/4d8c9920-5271-40b0-9f6b-3c5e446b2e91)
-- 
+
+- **Order date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
+- **Purchase price per unit**: The price of purchasing 1 of the item. 
+- **Quantity**: The total number of the item bought by the customer on that day. 
+- **Shipping address state**: The U.S. state the item was delivered to. 
+- **Title**: The product name as shown on Amazon.com 
+- **ASIN/ISBN (Product Code)**: Amazon Standard Identification Number, a unique block of 10-character code to identify an Amazon product
+- **Survey ResponseID**: Unique customer identification number that links a customer's purchasing behaviour in the customers data to their Amazon purchases in this data. 
+- **Category**: The category the product belongs in. 
+- **Prime**: Whether the customer that bought this item is a Prime member. (1 for 'Prime', 0 for 'Not Prime') 
+- **Discounts**: The discount percentage that the item was bought with. 
+- **Express Shipping**: Whether the customer paid for express shipping for the item to be delivered. (1 for 'Yes', 0 for 'No') 
 
 
 ## customers data
 ![image](https://github.com/user-attachments/assets/1ac0eef6-4a03-4dee-865f-60c55c4c99ad)
 
-
+- **Survey ResponseID**: Unique customer identification number that links a customer in this data to their Amazon purchases data. 
+- **Prime**: Whether the customer is a Prime member. (1 for 'Prime', 0 for 'Not Prime') 
+- **Free Trial**: Whether the customer continued with Prime membership after the initial 30-day free trial. (1 for 'Continued', 0 for 'Did not continue)
+- **Email CTC**: The engagement rate of emails for the customer. 
+- **Display Ad CTC**: The engagement rate of display ads for the customer. 
+- **Video Ad CTC**: The engagement rate of video ads for the customer. 
+- **Search Engine Ad CTC**: The engagement rate of search engine ads for the customer. 
+- **Social Media Ad CTC**: The engagement rate of social media ads for the customer. 
+- **Average CTC**: The average engagement rate for the customer from email, display, video, search engine, and social media ads. 
+- **Express Shipping**: The percentage of orders that the customer has bought with express shipping. 
+- **Cart Abandonment Rate**: The percentage of carts that have been abandoned by the customer i.e. How likely the customer would pay for express shipping. 
+- **Check Review**: Whether the customer typically checks reviews before purchasing products. (1 for 'Yes, 0 for 'No') 
+- **Refund Rate**: The percentage of items that the customer has asked for a refund for i.e. How likely the customer would refund an item. 
+- **Time in Cart**: The average time the customer leaves a product sitting in their cart before they check it out. 
+- **Time on Page**: The average time a customer spends on a product page before adding it to their cart.
+- **RFM**: The RFM score of a customer (a score consisting of 3 numbers between 1 to 3 that correspond to Recency, Frequency and Monetary in order). For each R, F and M, 1 indicates a low score, 2 indicates medium and 3 indicates high. 
+- **Pct Discount**: The percentage of items the customer has bought using discounts. 
+- **Category**: The most frequently purchased from category of the customer (null if they do not have any). 
