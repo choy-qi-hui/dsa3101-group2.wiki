@@ -2,7 +2,7 @@
 We used a [dataset from Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGLYDY). The entire dataset consists of 3 separate csv files: amazon-purchases.csv, survey.csv and fields.csv. 
 
 1. _amazon-purchases.csv_ contains purchases data crowdsourced through an online survey from 5027 Amazon.com users in the US, spanning 2018 through 2022. 
-2. _survey.csv_ includes demographic data and other consumer level variables for each user that was collected through the online survey. 
+2. survey.csv includes demographic data and other consumer level variables for each user that was collected through the online survey. 
 3. fields.csv describes the columns in the survey.csv file, where fields/survey columns correspond to survey questions. 
 
 Survey participants were recruited via online research platforms, and had to meet the following requirements: 18 years or older, U.S. resident and English speaker, have an active Amazon account that they could sign into during the survey and which they had been using since 2018.
@@ -79,5 +79,6 @@ We engineered a column for 'Category' for each customer, to indicate if a custom
 ![image](https://github.com/user-attachments/assets/4d8c9920-5271-40b0-9f6b-3c5e446b2e91)
 
 ## customers data
+![image](https://github.com/user-attachments/assets/1ac0eef6-4a03-4dee-865f-60c55c4c99ad)
 
 
