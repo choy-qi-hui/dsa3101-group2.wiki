@@ -77,6 +77,8 @@ We engineered a column for 'Category' for each customer, to indicate if a custom
 # Dataset structure & data dictionary
 ## purchases data
 ![image](https://github.com/user-attachments/assets/4d8c9920-5271-40b0-9f6b-3c5e446b2e91)
+- 
+
 
 ## customers data
 ![image](https://github.com/user-attachments/assets/1ac0eef6-4a03-4dee-865f-60c55c4c99ad)
