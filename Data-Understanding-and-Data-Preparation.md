@@ -1,3 +1,11 @@
 # Data sources and collection methods 
+
 # Data dictionary 
-# Initial data exploration findings 
+
+# Data exploration findings
+
+# Data cleaning processes
+
+# Feature engineering techniques
+
+# Final dataset structure 
