@@ -1,7 +1,4 @@
 [[Home]]
-- [Project overview and objectives](https://github.com/choy-qi-hui/dsa3101-group2/wiki#project-overview-and-objectives)
-- [Team members](https://github.com/choy-qi-hui/dsa3101-group2/wiki#team-members)
-- [Quick links to key sections](https://github.com/choy-qi-hui/dsa3101-group2/wiki#quick-links-to-key-sections)
 
 [[Business Understanding]]
 - [Business problem](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#business-problem)
