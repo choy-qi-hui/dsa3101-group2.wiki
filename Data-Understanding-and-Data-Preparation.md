@@ -8,7 +8,7 @@ We used a [dataset from Harvard Dataverse](https://dataverse.harvard.edu/dataset
 Survey participants were recruited via online research platforms, and had to meet the following requirements: 18 years or older, U.S. resident and English speaker, have an active Amazon account that they could sign into during the survey and which they had been using since 2018.
 
 
-We also used a dataset sourced from Kaggle, uploaded by Sujal Suthar, specifically focusing on Amazon delivery data in the United States. The dataset is available as a single CSV file: amazon_delivery.csv.
+We also used a [dataset sourced from Kaggle](https://www.kaggle.com/datasets/sujalsuthar/amazon-delivery-dataset), uploaded by Sujal Suthar, specifically focusing on Amazon delivery data in the United States. The dataset is available as a single CSV file: amazon_delivery.csv.
 
 _amazon_delivery.csv_ contains data on Amazon delivery orders, including order times, delivery dates, and customer feedback. This dataset reflects real-world delivery information, including delivery times, ratings, and details on order fulfillment. It offers insights into customer satisfaction, delivery punctuality, and potential logistic challenges faced by Amazon in the U.S. region.
 
