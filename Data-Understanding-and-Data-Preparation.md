@@ -52,6 +52,9 @@ The original purchases data had 1.8k categories as it classifies each item using
 Since the data was collected from U.S. customers who have had an active Amazon account since 2018, we noticed that most of them were active shoppers. In order to reduce skewness of our data and not miss out on our less active customers, we decided to simulate this by sampling out a portion of orders from the original purchases date to be omitted. \
 As 20% of Amazon's customer base may not be highly active (Source: ChatGPT), we chose to sample out 20% of our customers and randomly generate a 'last purchase date' for these customers i.e. any purchases they made after this date in the original data will be omitted. 
 
+The original delivery dataset contained some missing values, specifically 54 rows with missing values in the "Agent_Rating" column. To address this, we removed these rows using the dropna() method, as they represented less than 1% of the total data, minimizing the impact on our analysis.
+
+Additionally, we converted the date and time columns to appropriate formats to facilitate easier analysis. The "Order_Date" column was transformed into a datetime format, while "Order_Time" and "Pickup_Time" were converted to datetime objects with a specific time format (%H:%M:%S). This standardization ensures that the dataset is ready for time-based calculations and analysis.
 
 # Feature engineering and Simulation
 ## Prime Membership
