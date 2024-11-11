@@ -39,6 +39,7 @@ Each row in amazon_delivery.csv corresponds to a unique Amazon order and contain
 - **Drop_Latitude and Drop_Longitude**: Geographic coordinates of the delivery location.
 - **Order_Date and Order_Time**: Date and time when the order was placed.
 - **Pickup_Time**: Time when the order was picked up for delivery.
+
 The data appears to be derived from Amazon’s internal records, capturing customer and delivery agent interactions through GPS locations, agent performance metrics, and timestamps associated with each delivery. While the dataset does not include survey data or specific customer demographics, it provides rich insights into delivery efficiency, agent performance, and geographic logistics.
 
 For our project, we will use amazon_delivery.csv exclusively for Subgroup B question 3.
