@@ -1,6 +1,49 @@
-# Business problem 
+# Context
+As our data is from Amazon, our context will be as a data scientist team in Amazon.
+# Customer lifecycle
+What are the stages that most of our customers go through?
+1. Customer Acquisition (Customer registers an account with Amazon)
+2. Conversion to active customer (Customer makes their first purchase)
+3. Recurring purchases (Customer remains active)
+4. Customer interaction with Amazon starts dropping (Risk of churning)
+5. Re-engagement of customer to retain him/her (Retention strategies)
+6. Customer stops purchasing for a prolonged period (Customer churned)
 
-# Key stakeholders
-and their needs 
+# Business problem 
+**How might we maximise profit?**
+1. How should we improve customer value? 
+  - (Subgroup A Q1) What are the key factors influencing customer purchasing behavior?
+    - What are some key factors that influence customer purchasing behaviour?
+    - How can we measure these key factors?
+    - How should we categorise our customers into different baskets based on these key factors?
+    - Based on the categories and the measurement of the key factors of our customers, how can we increase interaction with our customers and improve customer value?
+  - (Subgroup A Q2) How can we improve customer retention and value? 
+    - What does it mean for a customer to have churned from Amazon?
+    - How should we identify customers that are about to churn?
+    - What is the overall churn rate of our customers? What is the churn rate of each category of our customers?
+    - What are some possible reasons for churning?
+    - What are some possible solutions to save these customers?
+    - What are the current retention strategies?
+    - How do we measure the effectiveness of each retention strategy?
+  - (Subgroup A Q3) What are the most effective marketing channels and campaigns?
+    - How do we measure effectiveness?
+    - How should we interpret the results of our marketing channels and campaigns?
+  - (Subgroup B Q2) What pricing strategies can we implement to maximize revenue? 
+    - To be filled by whoever did the qn
+
+
+2. How should we minimise cost?
+  - (Subgroup B Q1) How can we optimize inventory levels to minimize costs while ensuring product availability? 
+    - To be filled by whoever did the qn
+  - (Subgroup B Q3) How can we improve the efficiency of our supply chain?
+    - To be filled by whoever did the qn
+
+
+# Key stakeholders and their needs 
+1. **Ecommerce specialists**
+  - Aim: Emphasis on improving customer experience
+  - 
+2. **Marketing team**
+3. **Business analysts**
 
 # Success criteria
