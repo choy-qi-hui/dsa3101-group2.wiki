@@ -33,7 +33,7 @@ As 20% of Amazon's customer base may not be highly active (Source: ChatGPT), we 
 
 # Feature engineering and Simulation
 ## Prime Membership
-We generated a column 'Prime' by random sampling 65% of our customers and assigning them to be Prime members. This is because we found that 65% of U.S. Amazon shoppers were Prime members from this [source] by Contimod(https://www.contimod.com/amazon-prime-statistics/). 
+We generated a column 'Prime' by random sampling 65% of our customers and assigning them to be Prime members. This is because we found that 65% of U.S. Amazon shoppers were Prime members from this [source by Contimod](https://www.contimod.com/amazon-prime-statistics/). 
 
 We also generated a column 'Free Trial' to indicate if customers continued on with their Prime subscription even after the 30-day free trial upon initial sign-up. We assigned all customers that are already Prime (i.e. 'Prime'==1) to have continued on after the free trial, and for the non-Prime customers, we assigned some of them to have continued with Prime after the trial using a uniform variable with threshold 0.3, in order to ensure that our overall distribution of customers that continue on with Prime after the 30-day trial would be around 70% (as according to this [source](https://www.retaildive.com/news/study-91-of-first-time-amazon-prime-subscribers-renew-for-a-second-year/420225/).
 
