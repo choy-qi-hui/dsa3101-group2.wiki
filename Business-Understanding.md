@@ -43,7 +43,12 @@ What are the stages that most of our customers go through?
   - (Subgroup B Q2) 
     - To be filled by whoever did the qn
   - (Subgroup B Q3) How can we improve the efficiency of our supply chain?
-    - To be filled by whoever did the qn
+    - How reliable are our suppliers in terms of on-time delivery?
+    - Which stages in the order fulfillment process experience the most significant delays or bottlenecks?
+    - How can we reduce the time between order placement and product shipment?
+    - What is the average processing time for orders, and how does it vary by product category?
+    - What is the average transportation time for each delivery route, and are there more efficient alternatives?
+    - Are there regions where delivery delays are common, and how can we address these specific challenges?
 
 
 # Key stakeholders and their needs 
