@@ -92,4 +92,40 @@ For each specific product, we will restock an amount equivalent to the `EOQ` (ro
 
 While the inventory optimisation seeks to minimise costs to help maximise revenue, the other variable in the equation we can manipulate is the price of the products sold to increase our top line. However, it is important to know the consumers' spending behaviour with regards to the products, or we will risk losing more sales as prices increase. This is where the concept of price elasticity of demand comes in to help us price our products at an optimal level that maximises revenue.
 
+## Price elasticity
+Price elasticity of demand (PED) measures the degree of responsiveness of quantity demanded of a good to changes in its own price. Generally, elasticity values are negative, indicating that percentage change of price and quantity are inversely related.
+
+$$
+\text{Price Elasticity of Demand (PED)} = \frac{\% \text{ Change in Quantity Demanded}}{\% \text{ Change in Price}}
+$$
+
+Or
+
+$$
+\text{PED} = \frac{\Delta Q / Q}{\Delta P / P} = \frac{\Delta Q}{\Delta P} \times \frac{P}{Q}
+$$
+
+Where:
+- \( \text{PED} \): Price Elasticity of Demand
+- \( \Delta Q \): Change in Quantity Demanded
+- \( \Delta P \): Change in Price
+- \( Q \): Initial Quantity Demanded
+- \( P \): Initial Price
+
+A larger absolute value of elasticity means a product is more elastic (i.e. a change in price will result in a more than proportionate change in quantity demanded). Conversely, a smaller absolute value of elasticity means a product is more inelastic (i.e. a change in price will result in a less than proportionate change in quantity demanded). This means that to maximise revenue, we are able to increase prices of more price inelastic goods as quantity demanded is likely to drop less than proportionately.
+
+### Time period
+We chose to calculate price elasticities based on quarterly values for a few reasons:
+- Quarterly periods allow for a larger set of historical sale data points, allowing for prices and sales to be more stable and less likely to result in extreme elasticity values. [cite extreme]
+- Quarterly analysis allows us to analyse seasonal trends without taking into account minor fluctuations between smaller time periods (days, weeks, month), and reduces noise in our model and predictions.
+
+Thus, we used the mean price per quarter to calculate price change, and the sum of the quantity bought within each quarter to calculate elasticity values. This also means that because we used the sum of quantity sold, elasticity values calculated with this model tend to be larger than usual in magnitude.
+
+### Thresholds
+However, certain factors may cause elasticity values to be impossibly high or low (i.e. over a million in absolute value). This could be because of extremely small mean price changes, resulting in an extremely small denominator in the calculation. Another factor could be reporting bias, where the sample of responders have unusual spending behaviour that is not representative of the population, resulting in large changes in quantities purchased.
+
+Due to these reasons, we eliminated the elasticity values that are less than the 5th percentile and more than the 95th percentile to have a more representative dataset when analysing the trends.
+
+## Findings
+
 # 3. How can we improve the efficiency of our supply chain? 
