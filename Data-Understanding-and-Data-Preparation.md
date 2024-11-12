@@ -5,7 +5,8 @@ We used a [dataset from Harvard Dataverse](https://dataverse.harvard.edu/dataset
 2. survey.csv includes demographic data and other consumer level variables for each user that was collected through the online survey. 
 3. fields.csv describes the columns in the survey.csv file, where fields/survey columns correspond to survey questions. 
 
-Survey participants were recruited via online research platforms, and had to meet the following requirements: 18 years or older, U.S. resident and English speaker, have an active Amazon account that they could sign into during the survey and which they had been using since 2018.
+Survey participants were recruited via online research platforms, and had to meet the following requirements: 18 years or older, U.S. resident and English speaker, have an active Amazon account that they could sign into during the survey and which they had been using since 2018. \
+For our project, we will only be using amazon-purchases.csv. 
 
 
 We also used a [dataset sourced from Kaggle](https://www.kaggle.com/datasets/sujalsuthar/amazon-delivery-dataset), uploaded by Sujal Suthar, specifically focusing on Amazon delivery data in the United States. The dataset is available as a single CSV file: amazon_delivery.csv.
@@ -40,18 +41,17 @@ Each row in amazon_delivery.csv corresponds to a unique Amazon order and contain
 - **Order_Date and Order_Time**: Date and time when the order was placed.
 - **Pickup_Time**: Time when the order was picked up for delivery.
 
-The data appears to be derived from Amazon’s internal records, capturing customer and delivery agent interactions through GPS locations, agent performance metrics, and timestamps associated with each delivery. While the dataset does not include survey data or specific customer demographics, it provides rich insights into delivery efficiency, agent performance, and geographic logistics.
-
-For our project, we will use amazon_delivery.csv exclusively for Subgroup B question 3.
 
 
 # Data cleaning 
+### for amazon-purchases.csv
 The original purchases data had 1.8k categories as it classifies each item using detailed sub-categories. We chose to re-assign them to [Amazon's main product categories](https://www.ecomengine.com/amazon-categories) by asking ChatGPT to match the current sub-categories into a corresponding main category. 
 ![](https://drive.google.com/uc?export=view&id=1XzrEgYf9TDLCxduNGKBRipMTIKzQhgsC)
 
 Since the data was collected from U.S. customers who have had an active Amazon account since 2018, we noticed that most of them were active shoppers. In order to reduce skewness of our data and not miss out on our less active customers, we decided to simulate this by sampling out a portion of orders from the original purchases date to be omitted. \
 As 20% of Amazon's customer base may not be highly active (Source: ChatGPT), we chose to sample out 20% of our customers and randomly generate a 'last purchase date' for these customers i.e. any purchases they made after this date in the original data will be omitted. 
 
+### for amazon_delivery.csv
 The original delivery dataset contained some missing values, specifically 54 rows with missing values in the "Agent_Rating" column. To address this, we removed these rows using the dropna() method, as they represented less than 1% of the total data, minimizing the impact on our analysis.
 
 Additionally, we converted the date and time columns to appropriate formats to facilitate easier analysis. The "Order_Date" column was transformed into a datetime format, while "Order_Time" and "Pickup_Time" were converted to datetime objects with a specific time format (%H:%M:%S). This standardization ensures that the dataset is ready for time-based calculations and analysis.
@@ -100,7 +100,10 @@ We obtained the RFM (Recency, Frequency and Monetary value) for every customer. 
 We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favourite category indicated when they have only made 1 purchase over the span of the 4 years. 
  
 # Dataset structure & data dictionary
+Below, we have the final datasets
+ we will be using for analysis. 
 ## purchases data
+This is the main dataset we will be using, with 'Survey ResponseID' as the primary key linking it to the customer data. 
 ![image](https://github.com/user-attachments/assets/4d8c9920-5271-40b0-9f6b-3c5e446b2e91)
 
 - **Order date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
