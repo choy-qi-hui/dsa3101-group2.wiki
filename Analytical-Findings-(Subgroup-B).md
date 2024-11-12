@@ -1,5 +1,39 @@
 # 1. How can we optimize inventory levels to minimize costs while ensuring product availability? 
 
+The Inventory Optimisation algorithm is designed to predict and manage the optimal inventory levels of products across various categories. By leveraging historical data, sales forecasts, and seasonal trends, the algorithm ensures that the right amount of stock is available to meet demand while minimising excess inventory and associated holding costs.
+
+## Demand Forecasting
+
+The algorithm incorporates advanced forecasting techniques to predict future demand for each product. This includes considering factors such as holidays, weekends, and seasonality, which affect product demand patterns. The forecast is updated on a monthly to reflect the most recent sales data.
+
+[Qihui insert here? adjust accordingly bah!]
+
+## Inventory Optimisation
+### Algorithm considerations
+Fundamentally, the algorithm has various goals that it should try and achieve to achieve optimal inventory levels. These are namely to minimise:
+Stockouts - The occurrence when demand exceeds inventory levels, leading to missed sales opportunities.
+Overstock - When there is more inventory than needed, which results in excessive holding costs.
+Holding Costs - The cost of storing excess inventory, including warehousing, insurance, and opportunity costs.
+Ordering Costs - The costs associated with ordering inventory, such as procurement and shipping costs.
+
+In considering these goals, there are some factors that we think could potentially significantly impact the approach in optimisation:
+Forecasted product demand
+Lead time
+Shelf life
+
+Thus, our algorithm would need ideally take these factors into account when predicting the optimal ordering quantity and stock levels.
+
+### Economic Order Quantity
+With demand forecasted, and key considerations outlined, we chose the following methods to optimise our inventory.
+
+
+### Set Parameters
+Before we can begin the calculations, several key parameters are set for the inventory optimisation:
+
+`ordering_cost`: Fixed cost per order.
+`holding_cost_rate`: Percentage of the purchase price representing the annual holding cost.
+`service_level_z`: Z-score corresponding to the desired service level (95% in this case).
+
 # 2. What pricing strategies can we implement to maximize revenue?
 
 # 3. How can we improve the efficiency of our supply chain? 
