@@ -20,14 +20,14 @@ High potential: Explore optimization of search engine marketing (highest revenue
 # Minimizing churn 
 
 # Optimization Strategies in Supplier Performance & Delivery Time
-1.	Assign High-Rated Agents to Priority Deliveries
-Unexpectedly, Agent rating was identified as a key driver in both models, with higher-rated agents consistently delivering faster.  
-•	Assign high-rated agents to time-sensitive or high-priority deliveries.  
-•	Use a performance-based allocation system to ensure critical deliveries are handled by top-performing agents.  
-  
+1. Agent Rating
+ -Assign High-Rated Agents to Priority Deliveries
+ -Assign high-rated agents to time-sensitive or high-priority deliveries.  
+ -Use a performance-based allocation system to ensure critical deliveries are handled by top-performing agents.  
+
 Expected Outcome:  
-•	Improve customer satisfaction by reducing delays.  
-•	Ensure faster delivery for high-priority orders.  
+- Improve customer satisfaction by reducing delays.  
+- Ensure faster delivery for high-priority orders.  
 
 2.	Use Route Optimization for Longer Distances  
 Distance had a non-linear impact on delivery times, as identified by the decision tree model.  
