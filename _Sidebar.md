@@ -24,8 +24,8 @@
 - [Most effective marketing channels and campaigns](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#3-what-are-the-most-effective-marketing-channels-and-campaigns)
 
 [[Analytical Findings (Subgroup B)]]
-- [Optimize inventory levels to minimize costs](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-B)#1-how-can-we-optimize-inventory-levels-to-minimize-costs-while-ensuring-product-availability)
-- [Pricing strategies to maximize revenue](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-B)#2-what-pricing-strategies-can-we-implement-to-maximize-revenue)
+- [Optimise inventory levels to minimise costs](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-B)#1-how-can-we-optimise-inventory-levels-to-minimise-costs-while-ensuring-product-availability)
+- [Pricing strategies to maximise revenue](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-B)#2-what-pricing-strategies-can-we-implement-to-maximise-revenue)
 - [Improve supply chain efficiency](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-B)#3-how-can-we-improve-the-efficiency-of-our-supply-chain)
 
 [[Recommendations]]
