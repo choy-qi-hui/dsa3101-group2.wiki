@@ -3,7 +3,7 @@ We used a [dataset from Harvard Dataverse](https://dataverse.harvard.edu/dataset
 
 1. `amazon-purchases.csv` contains purchases data crowdsourced through an online survey from 5027 Amazon.com users in the US, spanning 2018 through 2022. 
 2. `survey.csv` includes demographic data and other consumer level variables for each user that was collected through the online survey. 
-3. `fields.csv` describes the columns in the survey.csv file, where fields/survey columns correspond to survey questions. 
+3. `fields.csv` describes the columns in the `survey.csv` file, where fields/survey columns correspond to survey questions. 
 
 Survey participants were recruited via online research platforms, and had to meet the following requirements: 18 years or older, U.S. resident and English speaker, have an active Amazon account that they could sign into during the survey and which they had been using since 2018. \
 For our project, we will only be using `amazon-purchases.csv`. 
@@ -58,6 +58,7 @@ The original delivery dataset contained some missing values, specifically 54 row
 Additionally, we converted the date and time columns to appropriate formats to facilitate easier analysis. The "Order_Date" column was transformed into a datetime format, while "Order_Time" and "Pickup_Time" were converted to datetime objects with a specific time format (%H:%M:%S). This standardization ensures that the dataset is ready for time-based calculations and analysis.
 
 # Feature engineering and Simulation
+### For Purchases Data
 ## Prime Membership
 We generated a column 'Prime' by random sampling 65% of our customers and assigning them to be Prime members. This is because we found that 65% of U.S. Amazon shoppers were Prime members from this [source by Contimod](https://www.contimod.com/amazon-prime-statistics/). 
 
@@ -69,12 +70,13 @@ Discounts given during sales period were higher (up to 50%) and discounts on typ
 ![](https://drive.google.com/uc?export=view&id=1OhhCSSTIKqRQh9j3IxG2YDG_1d8Xy45-)
 ![](https://drive.google.com/uc?export=view&id=19hzrvbpbnTFx9oIn3FlfE6V57cPH0YYB)
 
+## Express Shipping 
+We generated a column 'Express Shipping' to indicate if a non-Prime customer paid for express shipping when purchasing an item (All Prime members would have been indicated to have paid for Express Shipping as Prime membership includes express shipping perks). Express shipping refers to [Amazon's expedited shipping option](https://www.amazon.com/gp/help/customer/display.html?nodeId=GY5PQ68HDYSUCY6R), which includes one-day and two-day deliveries. We used a binomial distribution with mean 0.47 to generate, according to this [source](https://www.dropoff.com/blog/retail-delivery-consumer-survey-shoptalk-2018/). 
+
+### For Customers Dataset
 ## CTC (Click-to-Conversion) Rates
 We also simulated the CTC Rates for 5 different types of advertisements: email, display, video, search engine and social media ads. For all of the types, we simulated the data using a beta distribution with mean of 0.047, 0.02, 0.01, 0.025, 0.015 for email, display, video, search engine and social media ads respectively, based on this [source](https://storage.pardot.com/229492/1681250816I9zKAZev/BRB_Traffic_Insights_Guide_3_10_2023.pdf) from Amazon on their traffic insights. We also obtained the average CTC rates for each customer by averaging over all the 5 types of CTC rates.  
 For CTC rates that are very low (less than 0.02, 0.01, 0.005, 0.02, 0.01, 0.02 for email, display, video, search engine, social media and average CTC respectively - threshold for low was based on ChatGPT), we decided to set them to 0 for better data visualization in later parts. 
-
-## Express Shipping 
-We generated a column 'Express Shipping' to indicate if a non-Prime customer paid for express shipping when purchasing an item (All Prime members would have been indicated to have paid for Express Shipping as Prime membership includes express shipping perks). Express shipping refers to [Amazon's expedited shipping option](https://www.amazon.com/gp/help/customer/display.html?nodeId=GY5PQ68HDYSUCY6R), which includes one-day and two-day deliveries. We used a binomial distribution with mean 0.47 to generate, according to this [source](https://www.dropoff.com/blog/retail-delivery-consumer-survey-shoptalk-2018/). 
 
 ## Cart Abandonment Rate
 We simulated the cart abandonment rate of our customers using 2 different beta distributions, each with mean 0.85 and 0.7 to simulate for more hesitant customers and the average customer respectively (source: [this site](https://www.shopify.com/sg/blog/shopping-cart-abandonment) and ChatGPT). 
