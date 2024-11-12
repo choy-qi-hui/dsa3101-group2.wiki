@@ -48,7 +48,8 @@ Each row in `amazon_delivery.csv` corresponds to a unique Amazon order and conta
 The original purchases data had 1.8k categories as it classifies each item using detailed sub-categories. We chose to re-assign them to [Amazon's main product categories](https://www.ecomengine.com/amazon-categories) by asking ChatGPT to match the current sub-categories into a corresponding main category. 
 ![](https://drive.google.com/uc?export=view&id=1XzrEgYf9TDLCxduNGKBRipMTIKzQhgsC)
 
-Since the data was collected from U.S. customers who have had an active Amazon account since 2018, we noticed that most of them were active shoppers. In order to reduce skewness of our data and not miss out on our less active customers, we decided to simulate this by sampling out a portion of orders from the original purchases date to be omitted. \
+Since the data was collected from U.S. customers who have had an active Amazon account since 2018, we noticed that most of them were active shoppers. In order to reduce skewness of our data and not miss out on our less active customers, we decided to simulate this by sampling out a portion of orders from the original purchases date to be omitted. 
+
 As 20% of Amazon's customer base may not be highly active (Source: ChatGPT), we chose to sample out 20% of our customers and randomly generate a 'last purchase date' for these customers i.e. any purchases they made after this date in the original data will be omitted. 
 
 ### For `amazon_delivery.csv`
