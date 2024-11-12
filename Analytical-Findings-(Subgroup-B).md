@@ -90,6 +90,6 @@ For each specific product, we will restock an amount equivalent to the `EOQ` (ro
 
 # 2. What pricing strategies can we implement to maximise revenue?
 
-While the inventory optimisation seeks to minimise costs to help maximise
+While the inventory optimisation seeks to minimise costs to help maximise revenue, the other variable in the equation we can manipulate is the price of the products sold to increase our top line. However, it is important to know the consumers' spending behaviour with regards to the products, or we will risk losing more sales as prices increase. This is where the concept of price elasticity of demand comes in to help us price our products at an optimal level that maximises revenue.
 
 # 3. How can we improve the efficiency of our supply chain? 
