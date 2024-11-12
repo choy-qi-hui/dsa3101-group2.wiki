@@ -1,8 +1,11 @@
 # What are the key factors influencing customer purchasing behavior?
 ## EDA
+------ deb this part is for u thank u ! --------
+
+
 
 ## Customer segments
-In order to improve our performance, enhance customer satisfaction and increase revenue, we need to know our customer base well. After EDA on potential factors that could influence customer purchasing behaviour, We have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, highly engaged customers, monetarily high value customers and frequency high value customers. 
+In order to improve our performance, enhance customer satisfaction and increase revenue, we need to know our customer base well. After EDA on potential factors that could influence customer purchasing behaviour, We have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, engaged customers, monetarily high value customers and frequency high value customers. 
 
 Each customer can potentially fall into more than one of these categories (i.e. a customer can be both an indecisive and price sensitive). 
 
@@ -35,11 +38,34 @@ Metrics:
 - looks at the product page for 7 mins or more on average before adding an item to cart ('Time on Page' >= 7)
 - items in their cart will be checked out after 30 mins on average ('Time in Cart' >= 30) 
 
+
 ### 4. Category-driven customers
-These customers 
+These customers have a preferred product category they like to purchase from on Amazon, and they purchase from this category more than half of the time. About 13% of our customers fall into this category. 
 
 Metrics: 
-- 
+- has a particular category that appears in more than 50% of all items bought by the customer ('Category' not null) 
+
+
+### 5. Price-sensitive customers
+This group of customers prioritize affordability and will attempt to maximize savings while shopping by utilizing discounts as often as they can. About 70% of our customers fall into this category. 
+
+Metrics: 
+- More than 40% of their total items were bought with discounts ('Pct Discount' >= 0.4)
+
+
+### 6. Engaged customers
+Engaged customers demonstrate a higher likelihood of purchasing after interacting with at least one type of promotion or advertisement (either by email, display ads, video ads, search engine ads or social media ads), making them highly responsive to various advertising formats. About 87% of our customers fall into this category. 
+
+Metrics:
+As long as they fulfill any one or more of the following:
+- Likely to make a purchase after receiving a promotional email ('Email CTC' >= 0.02) 
+- Likely to make a purchase after viewing a display ad ('Display Ad CTC' >= 0.01)
+- Likely to make a purchase after watching a video ad ('Display Ad CTC' >= 0.005)
+- Likely to make a purchase after viewing a search engine ad ('Search Engine Ad CTC' >= 0.02)
+- Likely to make a purchase after viewing a social media ad ('Social Media Ad CTC' >= 0.01)
+
+
+### 7. High value customers (monetary) 
 
 
 
