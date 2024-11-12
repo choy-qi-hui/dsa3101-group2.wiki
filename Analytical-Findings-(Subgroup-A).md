@@ -137,7 +137,7 @@ For clarity and better plot visibility, the number of purchases was split by:
 - May to August  
 - September to December  
 
-**January to April**
+**January to April**  
 Sales in this date range:
 1 Jan: New Year's Day  
 3 - 13 Feb: Super Bowl  
