@@ -116,16 +116,14 @@ As for the overall churn over the 4 years, about 61% of our current customers ar
 
 We identified the top 3 categories of buyers with the highest churn rate and decent size: Urgent buyers, Indecisive buyers and Impulsive buyers. 
 
-1. *Urgent buyers* (Churn rate: 28%)    
+1. **Urgent customers** (Churn rate: 28%)    
 Urgent customers prioritize speed and convenience, and are more dependent on the punctuality of the delivery of their items, hence same-day and next-day deliveries are preferred as it allows them to obtain what they need quickly without having to go through the uncertain and time-consuming process of heading down to a physical store. However, despite offering convenience, such express shipping options might not be as reliable since it can easily be affected by a multitude of logistical challenges e.g. traffic levels, weather conditions, inventory shortages etc. When we fail to deliver to these customers within their expected timeframe, it can lead to dissatisfaction and loss of trust in turning to us for purchases, and hence churn. 
 
-2. *Indecisive buyers* (Churn rate: 23%)
+2. **Indecisive customers** (Churn rate: 23%)
 These customers are likely to do extensive research and take considerations seriously before making their purchases. They may tend to browse extensively for different product options, and look at product descriptions and reviews more thoroughly. However, this can potentially result in [decision paralysis](https://www.linkedin.com/pulse/overcoming-decision-paralysis-buying-property-saira-b-sarwar/) where they become overwhelmed from all the options and are afraid of making a wrong decision in purchasing the product. The more customers hesitate in buying a product, the more likely they are to abandon their carts altogether ([source](https://blog.salsita.ai/stop-losing-sales-how-conversational-commerce-tackles-choice-paralysis/)). Over time, this pattern of hesitation in customers can lead to churn. 
 
-3. 
-
-
-
+3. **Impulsive customers** (Churn rate: 13%)
+Purchases made by impulsive customers are often driven by emotion or promotional tactics, without consideration on whether they actually need these items. However, impulsive purchases can often result in [buyer's remorse](https://www.forbes.com/sites/traversmark/2024/02/28/a-psychologist-reveals-4-ways-to-avoid-post-purchase-remorse/), where customers start regretting their purchases after the excitement wears off, and thus higher refund rates. The frustration from refunds and being hit with post-purchase regret can lead to these customers churning. 
 
 
 
