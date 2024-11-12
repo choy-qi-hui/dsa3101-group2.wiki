@@ -6,11 +6,28 @@
 
 ## Customer segments
 In order to improve our performance, enhance customer satisfaction and increase revenue, we need to know our customer base well. Previously, we have identified the following key factors that influence customer purchasing behaviour: 
-- Urgency of delivery of order 
-    - We assess this by looking at the percentage of transactions by the customer where express shipping was paid for 
-- 
 
-By setting thresholds on the different key factors, we have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, engaged customers, monetarily high value customers and frequency high value customers. Each customer can potentially fall into more than one of these categories (i.e. a customer can be both an indecisive and price sensitive). 
+- Affordability of products 
+    - Availability of discounts for customers 
+    - Pricing of products 
+- Convenience of purchasing process
+    - Whether it is easy for customers to feel incentivized to add products to cart and check out 
+    - Efficiency in delivery process to reach customers as soon as possible 
+- Necessity of item 
+    - Shipping speed: Whether the customer would be willing to pay to receive the item faster 
+- Level of concern over quality 
+    - Duration the customer spends on a product page assessing the item, checking reviews 
+- Level of hesitation in decision-making
+    - Duration of items being left in carts but not being checked out 
+    - Likelihood of refunding items after purchase
+- Category of product
+    - Whether it is a perishable necessity e.g. groceries or seasonal items like clothing etc. 
+- Engagement potential of marketing channels and promotions 
+   - Customers' preferred form of promotional outreach and advertisements 
+   - Period of sales and special events  
+
+
+By setting thresholds on different metrics we derived from the key factors, we have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, engaged customers, monetarily high value customers and frequency high value customers. Each customer can potentially fall into more than one of these categories (i.e. a customer can be both an indecisive and price sensitive). 
 
 ### 1. Urgent customers
 Urgent customers are more inclined to pay for express shipping and tend to complete purchases quickly without leaving items in their carts over extended periods of time. About 23% of our customers fall into this category. 
@@ -69,7 +86,7 @@ As long as they fulfill any one or more of the following:
 
 
 ### 7. High value customers (Monetary) 
-This group of high value customers are huge spenders that spend ____________(fill in aft brandon checks quantile level). They contribute significantly to revenue generation due to their large spending that is much greater than the average customer. About 25% of our customers fall into this category.  
+This group of high value customers are huge spenders that have an Average Order Value (AOV) of $65 and above. They contribute significantly to revenue generation due to their large spending that is much greater than the average customer. About 25% of our customers fall into this category.  
 
 Metrics: 
 - Has a high score (i.e. 3) for Monetary in their RFM score (RFM == "_ _ 3", where the _ can be any number from 1 to 3 for Recency and Frequency)
