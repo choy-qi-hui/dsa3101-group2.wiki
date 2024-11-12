@@ -1,10 +1,51 @@
-# 1. What are the key factors influencing customer purchasing behavior?
+# What are the key factors influencing customer purchasing behavior?
+## EDA
+
+## Customer segments
+In order to improve our performance, enhance customer satisfaction and increase revenue, we need to know our customer base well. After EDA on potential factors that could influence customer purchasing behaviour, We have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, highly engaged customers, monetarily high value customers and frequency high value customers. 
+
+Each customer can potentially fall into more than one of these categories (i.e. a customer can be both an indecisive and price sensitive). 
+
+### 1. Urgent customers
+Urgent customers are more inclined to pay for express shipping and tend to complete purchases quickly without leaving items in their carts over extended periods of time. About 23% of our customers fall into this category. 
+
+Metrics:
+- paid for express shipping for over half of their orders ('Express Shipping' >= 0.5) 
+- items in their cart will be checked out within 20 mins on average ('Time in Cart' <= 20)   
+
+We chose to omit Prime members from this category as Prime membership already includes express shipping by default, hence customers would not need to pay additional costs for express shipping. 
+
+
+### 2. Impulsive customers
+This group of customers exhibit fast purchasing behaviour with limited product evaluation before checking out, and are more likely to refund their purchases due to post-purchase regret. About 36% of our customers fall into this category. 
+
+Metrics:
+- items in their cart will be checked out within 20 mins on average ('Time in Cart' <= 20)  
+- only looks at the product page for 2.5 mins or less on average before adding an item to cart ('Time on Page' <= 2.5)
+- do not check product reviews before purchasing an item ('Check Review' == 0) 
+- have a high refund rate of more than 0.05 ('Refund Rate' > 0.05)
+
+
+### 3. Indecisive customers
+Indecisive customers are more cautious, with a tendency to delay making their purchases or even abandon their carts altogether. They hesitate before finalizing purchases, and will make more informed purchasing decisions by relying on other customer feedback. About 13% of our customers fall into this category. 
+
+Metrics:
+- High cart abandonment rate of more than 0.75 i.e. more likely to abandon their carts without checking out ('Cart Abandonment Rate' >= 0.75)
+- check product reviews before purchasing an item ('Check Review' == 1)
+- looks at the product page for 7 mins or more on average before adding an item to cart ('Time on Page' >= 7)
+- items in their cart will be checked out after 30 mins on average ('Time in Cart' >= 30) 
+
+### 4. Category-driven customers
+These customers 
+
+Metrics: 
+- 
 
 
 
 
-# 2. How can we improve customer retention and lifetime value?
+# How can we improve customer retention and lifetime value?
 
 
 
-# 3. What are the most effective marketing channels and campaigns? 
+# What are the most effective marketing channels and campaigns? 
