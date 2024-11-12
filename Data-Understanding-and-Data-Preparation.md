@@ -226,6 +226,10 @@ This is the main dataset we will be using, with 'Survey ResponseID' as the prima
 
 
 ## Amazon Delivery Data
+![](https://drive.google.com/uc?export=view&id=1-bqkESx8o-3Bpy-A9BcI5wXu2OUrUfiD)
+![](https://drive.google.com/uc?export=view&id=12SRVTyXBy8wHuEQ81HkBVAbbBVIVJAQN)
+![](https://drive.google.com/uc?export=view&id=1GAaZFffD2w6Au0OvtVLcBFIdtOX-T4FA)
+
 - **Order_ID**: Unique identifier for each order.
 - **Agent_Age**: Age of the delivery agent assigned to the order.
 - **Agent_Rating**: Rating or performance score for the delivery agent.
