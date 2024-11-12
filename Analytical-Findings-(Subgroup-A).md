@@ -103,6 +103,35 @@ Note that a customer can be both high value for frequency and monetary.
 
 # How can we improve customer retention and lifetime value?
 
+## Churn Rates
+We will use the score for Recency (i.e. the first number in the RFM score) to determine if a customer is:
+- "Active": customer's most recent purchase was less than a month ago (Recency == 3)
+- "At Risk": customer's most recent purchase was within the past year (Recency == 2)
+- "Churned": customer's most recent purchase was over a year ago (Recency == 1)
+
+Each customer segment has their own distinct behaviors, thus we analyzed their churn rate information as a stepping stone to improve our operations and minimize customer attrition amongst the at-risk customers. Here are the churn rates for each segment: 
+ 
+![image](https://github.com/user-attachments/assets/5494f400-f7a7-4a98-9c4e-fc3108bdde1f)  
+As for the overall churn over the 4 years, about 61% of our current customers are active, 22% are at risk and 17% have churned. 
+
+We identified the top 3 categories of buyers with the highest churn rate and decent size: Urgent buyers, Indecisive buyers and Impulsive buyers. 
+
+1. *Urgent buyers* (Churn rate: 28%)    
+Urgent customers prioritize speed and convenience, and are more dependent on the punctuality of the delivery of their items, hence same-day and next-day deliveries are preferred as it allows them to obtain what they need quickly without having to go through the uncertain and time-consuming process of heading down to a physical store. However, despite offering convenience, such express shipping options might not be as reliable since it can easily be affected by a multitude of logistical challenges e.g. traffic levels, weather conditions, inventory shortages etc. When we fail to deliver to these customers within their expected timeframe, it can lead to dissatisfaction and loss of trust in turning to us for purchases, and hence churn. 
+
+2. *Indecisive buyers* (Churn rate: 23%)
+These customers are likely to do extensive research and take considerations seriously before making their purchases. They may tend to browse extensively for different product options, and look at product descriptions and reviews more thoroughly. However, this can potentially result in [decision paralysis](https://www.linkedin.com/pulse/overcoming-decision-paralysis-buying-property-saira-b-sarwar/) where they become overwhelmed from all the options and are afraid of making a wrong decision in purchasing the product. The more customers hesitate in buying a product, the more likely they are to abandon their carts altogether ([source](https://blog.salsita.ai/stop-losing-sales-how-conversational-commerce-tackles-choice-paralysis/)). Over time, this pattern of hesitation in customers can lead to churn. 
+
+3. 
+
+
+
+
+
+
+## Current retention strategies 
+
+----- nadia from here onwards is for u thank u!-----
 
 
 # What are the most effective marketing channels and campaigns? 
