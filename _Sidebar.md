@@ -20,8 +20,8 @@
 
 [[Analytical Findings (Subgroup A)]]
 - [Key Factors Influencing Customer Purchasing Behavior](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#what-are-the-key-factors-influencing-customer-purchasing-behavior)
-- [Improving Customer Retention and Lifetime Value](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#what-are-the-key-factors-influencing-customer-purchasing-behavior)
-- [Most Effective Marketing Channels and Campaigns](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#what-are-the-key-factors-influencing-customer-purchasing-behavior)
+- [Improving Customer Retention and Lifetime Value](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#how-can-we-improve-customer-retention-and-lifetime-value)
+- [Most Effective Marketing Channels and Campaigns](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-A)#what-are-the-most-effective-marketing-channels-and-campaigns)
 
 [[Analytical Findings (Subgroup B)]]
 - [Optimize Inventory Levels to Minimize Costs](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-B)#1-how-can-we-optimise-inventory-levels-to-minimise-costs-while-ensuring-product-availability)
