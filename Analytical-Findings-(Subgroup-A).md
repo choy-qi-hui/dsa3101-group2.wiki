@@ -186,7 +186,7 @@ National Puppy Day: Pet supplies and accessory items
 - Plausible reasoning: 2021 has seen significant number of increases in purchases in March, such as on St. Patrick's Day and March Madness. Customers have already purchases items they wanted in that sale, less people incentivised by any April Fools' Day sales.
 
 
-**May to August**
+**May to August**  
 Sales in this date range:  
 5 May: Cinco de Mayo  
 8 - 13 May: Mother's Day  
@@ -220,7 +220,7 @@ Sales in this date range:
 
 21 - 22 June Amazon Prime Day 2021
 - Insights: Very significant increase in number of purchases in 2021
-- Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year, many people delayed their purchases waiting for this sale, many may also make impulse purchases as the deals are available on a first-come-first-served basis: https://www.cnbc.com/2021/06/18/amazon-prime-day-starts-soon-here-are-the-top-deals.html
+- Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year, many people delayed their purchases waiting for this sale, many may also make impulse purchases as the deals are available on a [first-come-first-served basis](https://www.cnbc.com/2021/06/18/amazon-prime-day-starts-soon-here-are-the-top-deals.html)
 
 4 July: Fourth of July  
 - Insights: No significant increase in number of purchases
@@ -228,14 +228,14 @@ Sales in this date range:
 
 12 - 13 July: Amazon Prime Day 2022
 - Insights: Largest increase in number of purchases in 2022 and in the whole dataset
-- Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year. The 2022 rendition was the biggest Prime Day event in Amazon's history: https://www.aboutamazon.sg/news/amazon-prime/the-history-of-prime-day-celebrating-9-years-of-amazons-biggest-deal-event
+- Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year. The 2022 rendition was the [biggest Prime Day event](https://www.aboutamazon.sg/news/amazon-prime/the-history-of-prime-day-celebrating-9-years-of-amazons-biggest-deal-event) in Amazon's history.
 
 15 - 17 July: Amazon Prime Day 2018/2019 (16 - 17 July for 2018, 15 - 16 July for 2019)
 - Insights: Significant increase in number of purchases in 2018 and 2019
 - Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year, similar trends to other years as stated above.
 
 
-**September to December**
+**September to December**  
 Sales in this date range:  
 1 Sep: Labor Day  
 11 - 12 Oct: Amazon Prime Early Access Sale 2022 (Prime Big Deals Days)  
@@ -251,12 +251,11 @@ Sales in this date range:
 
 11 - 12 Oct: Amazon Prime Early Access Sale 2022 (Prime Big Deals Days)
 - Insights: Significant increase in number of purchases
-- Plausible reasoning: It is an occation promoting Black Friday caliber deals, will expect very good discounts that will incentivise more customers to purchase during this period: https://advertising.amazon.com/library/guides/2022-prime-early-access-sale-tips   
-It also provides early access to holiday deals: https://press.aboutamazon.com/2022/9/introducing-amazons-prime-early-access-sale-a-new-holiday-shopping-event-for-members-to-save-big-october-11-and-october-12
+- Plausible reasoning: It is an [occasion promoting Black Friday caliber deals](https://advertising.amazon.com/library/guides/2022-prime-early-access-sale-tips), will expect very good discounts that will incentivise more customers to purchase during this period. It also provides [early access to holiday deals](https://press.aboutamazon.com/2022/9/introducing-amazons-prime-early-access-sale-a-new-holiday-shopping-event-for-members-to-save-big-october-11-and-october-12).
 
 13 - 14 Oct: Amazon Prime Day 2020
 - Insights: Very significant increase in number of purchases
-- Plausible reasoning: As similar to other Prime Days, it is the largest sale event in Amazon: https://www.cnbc.com/2020/10/15/amazon-announces-prime-day-2020-results.html Since it was pushed back due to Covid, many more people may seek our virtual ways to purchase their necessities due to social distancing measures
+- Plausible reasoning: As similar to other Prime Days, it is the [largest sale event](https://www.cnbc.com/2020/10/15/amazon-announces-prime-day-2020-results.html) in Amazon. Since it was pushed back due to Covid, many more people may seek our virtual ways to purchase their necessities due to social distancing measures
 
 31 Oct: Halloween
 - Insights: No increase in number of purchases, even a slight dip in number of purchases for most years
@@ -273,8 +272,6 @@ It also provides early access to holiday deals: https://press.aboutamazon.com/20
 24 - 25 Dec: Christmas Eve & Christmas Day
 - Insights: No significant increase in number of purchases on both event days
 - Plausible reasoning: Likely that people are travelling to family events or spending time with family, not looking out for sales and deals. Any Christmas gifts will be bought in advance of the event. This can be seen in an increase in sales around 15 Dec for all years, which could have been the peak period to buy gifts
-
-still editing~
 
 
 # What are the most effective marketing channels and campaigns? 
