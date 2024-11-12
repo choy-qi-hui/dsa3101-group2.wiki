@@ -6,7 +6,7 @@ The Inventory Optimisation algorithm is designed to predict and manage the optim
 
 The algorithm incorporates advanced forecasting techniques to predict future demand for each product. This includes considering factors such as holidays, weekends, and seasonality, which affect product demand patterns. The forecast is updated on a monthly to reflect the most recent sales data.
 
-[Qihui insert here? adjust accordingly bah!]
+**[Qihui insert here? adjust accordingly bah!]**
 
 ## Inventory Optimisation
 ### Algorithm considerations
@@ -23,6 +23,12 @@ In considering these goals, there are some factors that we think could potential
 * Shelf life
 
 Thus, our algorithm would need ideally take these factors into account when predicting the optimal ordering quantity and stock levels.
+
+### Lead times and shelf lives
+Lead times and shelf lives are defined for each product category using dictionaries. This information is crucial for determining when products should be reordered and how long they can be stored.
+
+**[citation needed]**
+
 
 ### Economic Order Quantity
 When restocking products, the quantity ordered should be considered such that we do not overstock and incur higher holding costs, while also not ordering too little and risk stockouts. The Economic Order Quantity thus helps to determine the optimal order quantity that minimises the sum of ordering costs and holding costs. By considering factors like order costs and inventory holding costs, EOQ helps businesses find the ideal order size for each product.
@@ -56,22 +62,18 @@ Where:
 The Reorder Point helps us calculate when and to reorder, taking into account forecasted demand, lead time, and safety stock. 
 
 $$
-ROP = (Avg. Monthly Demand \times Lead Time) + Safety Stock
+ROP = (Avg. \ Monthly \ Demand \times Lead \ Time) + Safety \ Stock
 $$
 
 ---
 
 ### Total Cost
 
-The Total Cost (TC) can be calculated using the following formula:
+The Total Cost (TC) is the sum of the Ordering Cost, Holding Cost and the Stockout Cost. The goal is thus to minimise this value through using the MOQ formula. It can be calculated using the following formula:
 
 $$
-Total \ Cost = \left( \frac{EOQ}{2} \times Holding \, Cost \right) + \left( \frac{Annual \, Demand}{EOQ} \times Ordering \, Cost \right)
+Total \ Cost = \left( \frac{EOQ}{2} \times Holding \ Cost \right) + \left( \frac{Annual \ Demand}{EOQ} \times Ordering \ Cost \right)
 $$
-
-## Processing Products
-
-The script loops through all the products, calculates EOQ, safety stock, reorder points, and total costs for each product, and stores the results in a dataframe.
 
 ### Set Parameters
 Before we can begin the calculations, several key parameters are set for the inventory optimisation:
