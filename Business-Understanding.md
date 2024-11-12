@@ -34,11 +34,12 @@ What are the stages that most of our customers go through?
 
 2. How should we minimise cost?
   - (Subgroup B Q1) How can we optimize inventory levels to minimize costs while ensuring product availability? 
-    - What is the sales trend like across the year?
-    - What are the main factors affecting product sales?
-    - 
-    - 
-    - 
+    - What are the sales trend throughout the year?
+    - What key factors influence product sales?
+    - Which demand forecasting model would be the most suitable for predicting product sales over different time frames (e.g., monthly, annually)?
+    - What metrics should we use to evaluate the accuracy of our demand forecasts?
+    - What aspects should we take into account when developing our inventory optimization algorithm?
+    - What safety stock levels should we maintain to mitigate stockouts?
   - (Subgroup B Q2) 
     - To be filled by whoever did the qn
   - (Subgroup B Q3) How can we improve the efficiency of our supply chain?
