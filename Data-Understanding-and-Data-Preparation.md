@@ -1,4 +1,4 @@
-# Data sources and collection methods 
+# Data Sources and Collection Methods 
 We used a [dataset from Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGLYDY). The entire dataset consists of 3 separate csv files: `amazon-purchases.csv`, `survey.csv` and `fields.csv`. 
 
 1. `amazon-purchases.csv` contains purchases data crowdsourced through an online survey from 5027 Amazon.com users in the US, spanning 2018 through 2022. 
@@ -57,8 +57,9 @@ The original delivery dataset contained some missing values, specifically 54 row
 
 Additionally, we converted the date and time columns to appropriate formats to facilitate easier analysis. The "Order_Date" column was transformed into a datetime format, while "Order_Time" and "Pickup_Time" were converted to datetime objects with a specific time format (%H:%M:%S). This standardization ensures that the dataset is ready for time-based calculations and analysis.
 
-# Feature engineering and Simulation
-### For Purchases Data
+# Feature Engineering and Simulation 
+## For Purchases Data
+
 ## Prime Membership
 We generated a column 'Prime' by random sampling 65% of our customers and assigning them to be Prime members. This is because we found that 65% of U.S. Amazon shoppers were Prime members from this [source by Contimod](https://www.contimod.com/amazon-prime-statistics/). 
 
@@ -73,7 +74,8 @@ Discounts given during sales period were higher (up to 50%) and discounts on typ
 ## Express Shipping 
 We generated a column 'Express Shipping' to indicate if a non-Prime customer paid for express shipping when purchasing an item (All Prime members would have been indicated to have paid for Express Shipping as Prime membership includes express shipping perks). Express shipping refers to [Amazon's expedited shipping option](https://www.amazon.com/gp/help/customer/display.html?nodeId=GY5PQ68HDYSUCY6R), which includes one-day and two-day deliveries. We used a binomial distribution with mean 0.47 to generate, according to this [source](https://www.dropoff.com/blog/retail-delivery-consumer-survey-shoptalk-2018/). 
 
-### For Customers Dataset
+## For Customers Dataset
+
 ## CTC (Click-to-Conversion) Rates
 We also simulated the CTC Rates for 5 different types of advertisements: email, display, video, search engine and social media ads. For all of the types, we simulated the data using a beta distribution with mean of 0.047, 0.02, 0.01, 0.025, 0.015 for email, display, video, search engine and social media ads respectively, based on this [source](https://storage.pardot.com/229492/1681250816I9zKAZev/BRB_Traffic_Insights_Guide_3_10_2023.pdf) from Amazon on their traffic insights. We also obtained the average CTC rates for each customer by averaging over all the 5 types of CTC rates.  
 For CTC rates that are very low (less than 0.02, 0.01, 0.005, 0.02, 0.01, 0.02 for email, display, video, search engine, social media and average CTC respectively - threshold for low was based on ChatGPT), we decided to set them to 0 for better data visualization in later parts. 
@@ -100,8 +102,24 @@ We obtained the RFM (Recency, Frequency and Monetary value) for every customer. 
 - Monetary: How much the customer has spent in total on Amazon (high monetary if in top 25%, low monetary if in bottom 50%)
 
 ## Frequent Category
-We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favourite category indicated when they have only made 1 purchase over the span of the 4 years. 
- 
+We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favorite category indicated when they have only made 1 purchase over the span of the 4 years. 
+
+## For Orders Dataset
+This dataset was originally `amazon_purchases.csv` and adapted to fit Subgroup B Question 1's requirements. \
+Simple data cleaning in the form of dropping the unneeded "Survey ResponseID" column and removing all null values was done.  
+
+## Year-Month
+The Year-Month pair was extracted from the "Order Date" column to group the data to determine monthly sales.
+
+## Year
+The year was extracted from the "Order Date" column to facilitate the calculation of number of holidays per quarter for the EDA.
+
+## Quarter
+The quarter that each order date belongs to was extracted from the "Order Date" column so that quarterly aggregation of sales volume can be done for the EDA, where we want to see if there is a quarterly seasonality trend for sales.
+
+## Region
+
+
 # Dataset Structure & Data Dictionary
 Below, we have the final datasets we will be using for analysis.  
 ## Purchases Data
