@@ -1,21 +1,21 @@
 # Data sources and collection methods 
 We used a [dataset from Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGLYDY). The entire dataset consists of 3 separate csv files: amazon-purchases.csv, survey.csv and fields.csv. 
 
-1. _amazon-purchases.csv_ contains purchases data crowdsourced through an online survey from 5027 Amazon.com users in the US, spanning 2018 through 2022. 
+1. `amazon-purchases.csv` contains purchases data crowdsourced through an online survey from 5027 Amazon.com users in the US, spanning 2018 through 2022. 
 2. survey.csv includes demographic data and other consumer level variables for each user that was collected through the online survey. 
 3. fields.csv describes the columns in the survey.csv file, where fields/survey columns correspond to survey questions. 
 
 Survey participants were recruited via online research platforms, and had to meet the following requirements: 18 years or older, U.S. resident and English speaker, have an active Amazon account that they could sign into during the survey and which they had been using since 2018. \
-For our project, we will only be using amazon-purchases.csv. 
+For our project, we will only be using `amazon-purchases.csv`. 
 
 
-We also used a [dataset sourced from Kaggle](https://www.kaggle.com/datasets/sujalsuthar/amazon-delivery-dataset), uploaded by Sujal Suthar, specifically focusing on Amazon delivery data in the United States. The dataset is available as a single CSV file: amazon_delivery.csv.
+We also used a [dataset sourced from Kaggle](https://www.kaggle.com/datasets/sujalsuthar/amazon-delivery-dataset), uploaded by Sujal Suthar, specifically focusing on Amazon delivery data in the United States. The dataset is available as a single CSV file: `amazon_delivery.csv`.
 
-_amazon_delivery.csv_ contains data on Amazon delivery orders, including order times, delivery dates, and customer feedback. This dataset reflects real-world delivery information, including delivery times, ratings, and details on order fulfillment. It offers insights into customer satisfaction, delivery punctuality, and potential logistic challenges faced by Amazon in the U.S. region.
+`amazon_delivery.csv` contains data on Amazon delivery orders, including order times, delivery dates, and customer feedback. This dataset reflects real-world delivery information, including delivery times, ratings, and details on order fulfillment. It offers insights into customer satisfaction, delivery punctuality, and potential logistic challenges faced by Amazon in the U.S. region.
 
 Survey participants are not specifically mentioned in the dataset documentation, and details on sampling or recruitment methods are not available, as this dataset is primarily observational and derived from Amazon’s recorded delivery information rather than a user survey.
 
-For our project, we will use amazon_delivery.csv exclusively for Subgroup B question 3.
+For our project, we will use `amazon_delivery.csv` exclusively for Subgroup B Question 3.
 
 ## amazon-purchases.csv
 ![](https://drive.google.com/uc?export=view&id=1ju-N1TIpBfz6aaPckPpJNcbPW-BKolqW)
