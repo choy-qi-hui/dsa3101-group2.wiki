@@ -132,6 +132,65 @@ Purchases made by impulsive customers are often driven by emotion or promotional
 For current retention strategies, we have looked into two strategies, event sales discounts and Amazon Prime membership.
 
 1. **Event sales discounts**
+For clarity and better plot visibility, the number of purchases was split by:  
+- January to April  
+- May to August  
+- September to December  
+
+### January to April
+Sales in this date range:
+1 Jan: New Year's Day  
+3 - 13 Feb: Super Bowl  
+14 Feb: Valentine's Day  
+8 Mar: International Women's Day  
+17 Mar: St. Patrick's Day  
+10 - 20 Mar: March Madness  
+25 Mar - 22 Apr: Easter  
+1 Apr: April Fools' Day  
+
+1 Jan: New Year's Day
+- Insights: No significant increase in number of purchases
+- Plausible reasoning: From research, seems like people have already made their purchases at the end of the year from many event sales (Christmas Day, Last day of the year, etc.), hence may cause cooling off of purchasing items on New Year's Day. An article by Amazon encouraging sellers to focus on maximising year-end sales, shows the acknowledgement of the year end sale's importance: https://sell.amazon.com.sg/blog/maximize-sales-year-end
+  
+3-13 Feb: Super Bowl  
+- Insights: No significant increase in number of purchases
+- Plausible reasoning: Some spikes in number of purchases, but since the sale lasts for some time, hard to conclude since any spike in number of purchases during this event will be spread across a few days. Possible that some days garnered more purchases due to better sales on more desirable items.
+
+14 Feb: Valentine's Day  
+- Insights: No significant increase in number of purchases
+- Plausible reasoning: Since it is likely that gifts bought on the day of the event itself will not arrive on the same day. It is more reasonable that the sale started earlier than 14 Feb, as can be seen by an increase right before Valentine's Day, followed by a significant dip on the day itself.
+
+8 Mar: International Women's Day
+- Insights: No significant increase in number of purchases
+- Plausible reasoning: Not that big of an event for customers to consider purchasing items just because there is a sale
+
+17 Mar: St. Patrick's Day
+- Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, slight increase in number of purchases for 2020 and 2022.
+- Plausible reasoning: Ramp up in sales from 2020 onwards. Abnormally large discounts in the 2021 event: https://www.buyandship.today/en/blog/2021/03/15/st-patricks-day-2021-sales-directory-deals-promo-codes/ after realisation of customers being receptive to St. Patrick's Day sales in 2020. Also coincides with March Madness sales.
+
+10 - 20 Mar: March Madness  
+- Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, some days of increased nunber of purchases for 2020 and 2022. There is a consistent increase in number of purchases on 13 - 14 March for years 2020, 2021, 2022.
+- Plausible reasoning: March Madness only became a bigger event from 2021 onwards. 13 - 14 March may be the start date of St. Patrick's Day sales, as many event sales start at an earlier date. For a possible justification of general increase in number of purchases, it also coincides with other events that can have sales for specific items such as:  
+St. Patrick's Day (17 March): Festive items  
+Spring Equinox (20 March): Home, gardening, outdoor items  
+National Nutrition Month (March): Health, wellness and fitness items  
+National Women's History Month (March): History and educational items  
+National Puppy Day: Pet supplies and accessory items  
+
+25 Mar - 2 Apr: Easter  
+- Insights: Some spikes in number of purchases within the range
+- Plausible reasoning: Very large event period variation. Upon splitting by exact dates of Easter sale by each year (commented code), still could not find a consistent trend to support a conclude that any spike in purchases is due to Easter. Spikes can be due to other sales and events. Coincides with April Fools' Day.
+
+
+1 Apr: April Fools' Day  
+- Insights: Significant increase in number of purchases for 2018, 2019, 2020, 2022. No significant increase in number of purchases for 2021.
+- Plausible reasoning: 2021 has seen significant number of increases in purchases in March, such as on St. Patrick's Day and March Madness. Customers have already purchases items they wanted in that sale, less people incentivised by any April Fools' Day sales.
+
+
+
+
+
+
 
 
 still editing~
