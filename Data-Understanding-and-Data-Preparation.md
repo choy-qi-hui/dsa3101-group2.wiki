@@ -104,11 +104,14 @@ We obtained the RFM (Recency, Frequency and Monetary value) for every customer. 
     - 2: Over a month but less than a year
     - 3: Less than a month
 - Frequency: How often the customer makes purchases on Amazon
-    - 1: About once every 2 months
-    - 2: About once every 2 weeks
-    - 3: Once or more every week 
-- Monetary: How much the customer has spent in total on Amazon
-    - KIV brandon response
+    - 1: Less than once per month
+    - 2: At least once per month
+    - 3: At least once per week
+- Monetary: Average order value (AOV) of the customer (i.e. Average value of an order by the customer on Amazon)  
+    - 1: below $35
+    - 2: $35 to below $65
+    - 3: Above $65
+
 
 ### Frequent Category
 We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favorite category indicated when they have only made 1 purchase over the span of the 4 years. 
