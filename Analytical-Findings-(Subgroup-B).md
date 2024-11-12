@@ -38,6 +38,40 @@ Where:
 - S = Ordering cost per order
 - H = Holding cost per unit per period
 
+### Safety Stock
+Safety stock is the buffer inventory held to protect against demand fluctuations and supply delays. It's calculated using:
+
+$$
+SS = Z \times \sigma \times \sqrt{LT}
+$$
+
+Where:
+- SS = Safety Stock
+- Z = Z-score (service factor, representing the desired service level)
+- 𝜎 = Standard deviation of demand
+- LT = Lead time (in the same time units as demand)
+
+### Reorder Point
+
+The Reorder Point helps us calculate when and to reorder, taking into account forecasted demand, lead time, and safety stock. 
+
+$$
+ROP = (Avg. \, Monthly \, Demand \times Lead \, Time) + Safety \, Stock
+$$
+
+---
+
+### Total Cost
+
+The Total Cost (TC) can be calculated using the following formula:
+
+$$
+Total \, Cost = \left( \frac{EOQ}{2} \times Holding \, Cost \right) + \left( \frac{Annual \, Demand}{EOQ} \times Ordering \, Cost \right)
+$$
+
+## Processing Products
+
+The script loops through all the products, calculates EOQ, safety stock, reorder points, and total costs for each product, and stores the results in a dataframe.
 
 ### Set Parameters
 Before we can begin the calculations, several key parameters are set for the inventory optimisation:
