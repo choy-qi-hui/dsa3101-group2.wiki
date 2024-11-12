@@ -56,7 +56,7 @@ Where:
 The Reorder Point helps us calculate when and to reorder, taking into account forecasted demand, lead time, and safety stock. 
 
 $$
-ROP = (Avg. \, Monthly \, Demand \times Lead \, Time) + Safety \, Stock
+ROP = (Avg. Monthly Demand \times Lead Time) + Safety Stock
 $$
 
 ---
