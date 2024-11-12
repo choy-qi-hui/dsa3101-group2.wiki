@@ -74,6 +74,7 @@ Discounts given during sales period were higher (up to 50%) and discounts on typ
 ### Express Shipping 
 We generated a column 'Express Shipping' to indicate if a non-Prime customer paid for express shipping when purchasing an item (All Prime members would have been indicated to have paid for Express Shipping as Prime membership includes express shipping perks). Express shipping refers to [Amazon's expedited shipping option](https://www.amazon.com/gp/help/customer/display.html?nodeId=GY5PQ68HDYSUCY6R), which includes one-day and two-day deliveries. We used a binomial distribution with mean 0.47 to generate, according to this [source](https://www.dropoff.com/blog/retail-delivery-consumer-survey-shoptalk-2018/). 
 
+
 ## For Customers Dataset
 
 ### CTC (Click-to-Conversion) Rates
@@ -112,20 +113,22 @@ We obtained the RFM (Recency, Frequency and Monetary value) for every customer. 
 ### Frequent Category
 We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favorite category indicated when they have only made 1 purchase over the span of the 4 years. 
 
+
 ## For Orders Dataset
 This dataset was originally `amazon_purchases.csv` and adapted to fit Subgroup B Question 1's requirements. \
-Simple data cleaning in the form of dropping the unneeded "Survey ResponseID" column and removing all null values was done.  
+Simple data cleaning in the form of dropping the unneeded "Survey ResponseID" column and removing all null values was done prior to feature engineering.  
 
 ### Year-Month
-The Year-Month pair was extracted from the "Order Date" column to group the data to determine monthly sales.
+The Year-Month pair was extracted from the "Order Date" column in order to group the data to determine monthly sales for the demand forecasting model.
 
 ### Year
-The year was extracted from the "Order Date" column to facilitate the calculation of number of holidays per quarter for the EDA.
+The year was extracted from the "Order Date" column to facilitate the calculation of number of holidays per quarter for the EDA (more details below).
 
 ### Quarter
 The quarter that each order date belongs to was extracted from the "Order Date" column so that quarterly aggregation of sales volume can be done for the EDA, where we want to see if there is a quarterly seasonality trend for sales.
 
 ### Region
+All the US states based on "Shipping Address State" column were grouped into one of the five main regions (Northeast, West, Midwest, Southwest and Southeast) so that the demand forecasting model can predict sales for each product-region combination.
 
 
 # Dataset Structure & Data Dictionary
