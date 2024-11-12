@@ -1,12 +1,16 @@
 # 1. How can we optimise inventory levels to minimise costs while ensuring product availability? 
 
-The Inventory Optimisation algorithm is designed to predict and manage the optimal inventory levels of products across various categories. By leveraging historical data, sales forecasts, and seasonal trends, the algorithm ensures that the right amount of stock is available to meet demand while minimising excess inventory and associated holding costs.
+Our exploratory data analysis (EDA) revealed consistent trends across several key factors: sales tend to peak in the fourth quarter (Q4) of each year across all regions, driven by major holidays (e.g., Thanksgiving, Christmas) and significant shopping days (e.g., Black Friday, Cyber Monday). Interestingly, while all regions experience this Q4 boost, the Southwest region has about half the sales volume compared to other regions.
+
+When examining the top five product categories — Clothing, Shoes & Jewellery, Electronics, Grocery, Health, Household & Personal Care, and Home — we observed a notable surge in Grocery sales starting in Q4 2019, along with significant increases in Health, Household & Personal Care, and Home categories. This trend aligns with the heightened demand for home essentials during the COVID-19 pandemic.
+
+These findings highlight that sales are heavily influenced by quarter, region, and category. In response, our demand forecasting model, based on the Prophet framework, integrates these factors by accounting for quarterly seasonality, region, and category-specific trends. This approach enables us to more accurately predict sales for each product-region combination.
 
 ## Demand Forecasting
 
-The algorithm incorporates advanced forecasting techniques to predict future demand for each product. This includes considering factors such as holidays, weekends, and seasonality, which affect product demand patterns. The forecast is updated on a monthly to reflect the most recent sales data.
+Our demand forecasting model is central to our inventory optimization strategy. By analyzing historical data, seasonal patterns, and sales forecasts, our inventory optimization algorithm determines optimal stock levels across various categories. The algorithm is designed to meet demand while minimizing excess inventory and related holding costs, ensuring the right products are available at the right time.
 
-**[Qihui insert here? adjust accordingly bah!]**
+Our model incorporates advanced techniques to account for factors like holidays, weekends, and seasonality, updating forecasts monthly to reflect recent sales trends. This enables Amazon to anticipate demand more effectively, reduce stockouts during peak times, and optimize costs.
 
 ## Inventory Optimisation
 ### Algorithm considerations
