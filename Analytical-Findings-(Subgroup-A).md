@@ -134,7 +134,7 @@ For current retention strategies, we have looked into two strategies, event sale
 1. **Event sales discounts**
 
 
-# editing
+still editing~
 
 
 # What are the most effective marketing channels and campaigns? 
