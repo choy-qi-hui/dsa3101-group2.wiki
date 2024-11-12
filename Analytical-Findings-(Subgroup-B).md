@@ -123,6 +123,13 @@ However, certain factors may cause elasticity values to be impossibly high or lo
 
 Due to these reasons, we eliminated the elasticity values that are less than the 5th percentile and more than the 95th percentile to have a more representative dataset when analysing the trends.
 
+## Dynamic Pricing Model
+Through understanding the price elasticity of the products and how sensitive customers are to the price changes, this helps us in developing a dynamic pricing model can help maximise revenue.
+
+### Dynamic Pricing
+Dynamic pricing is a pricing strategy where the cost of a product is adjusted in real time based on various factors that influence demand and supply. Dynamic pricing strategy allows businesses to set prices based on changing market conditions. 
+
+
 ## Findings
 
 # 3. How can we improve the efficiency of our supply chain? 
