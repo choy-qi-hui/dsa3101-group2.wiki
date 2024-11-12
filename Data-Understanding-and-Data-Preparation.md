@@ -125,7 +125,7 @@ Simple data cleaning in the form of dropping the unneeded "Survey ResponseID" co
 The Year-Month pair was extracted from the "Order Date" column in order to group the data to determine monthly sales for the demand forecasting model.
 
 ### Year
-The year was extracted from the "Order Date" column to facilitate the calculation of number of holidays per quarter for the EDA (more details below).
+The year was extracted from the "Order Date" column to facilitate the calculation of number of holidays from 2018 to 2021 for the EDA (more details below).
 
 ### Quarter
 The quarter that each order date belongs to was extracted from the "Order Date" column so that quarterly aggregation of sales volume can be done for the EDA, where we want to see if there is a quarterly seasonality trend for sales.
@@ -140,10 +140,10 @@ Below, we have the final datasets we will be using for analysis.
 This is the main dataset we will be using, with 'Survey ResponseID' as the primary key linking it to the customer data. 
 ![image](https://github.com/user-attachments/assets/4d8c9920-5271-40b0-9f6b-3c5e446b2e91)
 
-- **Order date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
-- **Purchase price per unit**: The price of purchasing 1 of the item. 
+- **Order Date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
+- **Purchase Price Per Unit**: The price of purchasing 1 of the item. 
 - **Quantity**: The total number of the item bought by the customer on that day. 
-- **Shipping address state**: The U.S. state the item was delivered to. 
+- **Shipping Address State**: The U.S. state the item was delivered to. 
 - **Title**: The product name as shown on Amazon.com .
 - **ASIN/ISBN (Product Code)**: Amazon Standard Identification Number, a unique block of 10-character code to identify an Amazon product.
 - **Survey ResponseID**: Unique customer identification number that links a customer's purchasing behaviour in the customers data to their Amazon purchases in this data. 
@@ -174,3 +174,19 @@ This is the main dataset we will be using, with 'Survey ResponseID' as the prima
 - **RFM**: The RFM score of a customer (a score consisting of 3 numbers between 1 to 3 that correspond to Recency, Frequency and Monetary in order). For each R, F and M, 1 indicates a low score, 2 indicates medium and 3 indicates high. 
 - **Pct Discount**: The percentage of items the customer has bought using discounts. 
 - **Category**: The most frequently purchased from category of the customer (null if they do not have any). 
+
+
+## Orders Data
+
+- **Order Date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
+- **Purchase Price Per Unit**: The price of purchasing 1 of the item. 
+- **Quantity**: The total number of the item bought by the customer on that day. 
+- **Shipping Address State**: The U.S. state the item was delivered to. 
+- **Title**: The product name as shown on Amazon.com .
+- **ASIN/ISBN (Product Code)**: Amazon Standard Identification Number, a unique block of 10-character code to identify an Amazon product.
+- **Survey ResponseID**: Unique customer identification number that links a customer's purchasing behaviour in the customers data to their Amazon purchases in this data. 
+- **Category**: The category the product belongs in. 
+- **Year-Month**: The year and month that the item was purchased on Amazon.
+- **Year**: The year that the item was purchased on Amazon.
+- **Month**: The month that the item was purchased on Amazon.
+- **Region**: The US region that the item was delivered to.
