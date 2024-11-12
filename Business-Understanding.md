@@ -34,6 +34,12 @@ What are the stages that most of our customers go through?
 
 2. How should we minimise cost?
   - (Subgroup B Q1) How can we optimize inventory levels to minimize costs while ensuring product availability? 
+    - What is the sales trend like across the year?
+    - What are the main factors affecting product sales?
+    - 
+    - 
+    - 
+  - (Subgroup B Q2) 
     - To be filled by whoever did the qn
   - (Subgroup B Q3) How can we improve the efficiency of our supply chain?
     - To be filled by whoever did the qn
