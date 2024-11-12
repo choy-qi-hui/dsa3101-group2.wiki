@@ -129,7 +129,12 @@ Purchases made by impulsive customers are often driven by emotion or promotional
 
 ## Current retention strategies 
 
------ nadia from here onwards is for u thank u!-----
+For current retention strategies, we have looked into two strategies, event sales discounts and Amazon Prime membership.
+
+1. **Event sales discounts**
+
+
+# editing
 
 
 # What are the most effective marketing channels and campaigns? 
