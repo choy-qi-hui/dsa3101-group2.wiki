@@ -81,6 +81,13 @@ Before we can begin the calculations, several key parameters are set for the inv
 * `holding_cost_rate`: Percentage of the purchase price representing the annual holding cost. We used 20% for our calculations.
 * `service_level_z`: Z-score corresponding to the desired service level, which we set to 95% in this case to have a consistent service level with minimal stockouts, which are more heavily penalised than overstocking. [citation needed]
 
+The algorithm will then iterate through each product, obtaining the necessary values like forecasted demand, shelf life, lead time, et cetera to calculate the optimal inventory values.
+
+<img width="845" alt="Screenshot 2024-11-10 at 12 43 42 PM" src="https://github.com/user-attachments/assets/4a4e280b-3f8d-4d8d-8ae2-76b16d8ff77e">
+
+### Interpreting values
+For each specific product, we will restock an amount equivalent to the `EOQ` (rounded to the closest pack size from the supplier) once the current stock in the inventory reaches the `Reorder Point`. 
+
 # 2. What pricing strategies can we implement to maximise revenue?
 
 While the inventory optimisation seeks to minimise costs to help maximise
