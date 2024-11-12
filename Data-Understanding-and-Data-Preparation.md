@@ -17,22 +17,22 @@ Survey participants are not specifically mentioned in the dataset documentation,
 
 For our project, we will use `amazon_delivery.csv` exclusively for Subgroup B Question 3.
 
-## amazon-purchases.csv
+## `amazon-purchases.csv`
 ![](https://drive.google.com/uc?export=view&id=1ju-N1TIpBfz6aaPckPpJNcbPW-BKolqW)
 
 Each row in this file corresponds to an Amazon order. Each such row has the following columns:
-- **Survey ResponseID**: links a user's survey responses (in _survey.csv_) to their Amazon purchases (in _amazon-purchases.csv_). Randomly generated at the time of data collection
+- **Survey ResponseID**: links a user's survey responses (in `survey.csv`) to their Amazon purchases (in `amazon-purchases.csv`). Randomly generated at the time of data collection
 - **Order date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
 - **Shipping address state**: The state the item was delivered to. 
 - **Purchase price per unit**: The price of purchasing 1 of the item. 
 - **Quantity**: The total number of the item bought by the customer on that day. 
-- **ASIN/ISBN (Product Code)**: Amazon Standard Identification Number, a unique block of 10-character code to identify an Amazon product
-- **Title**: The product name as shown on Amazon.com 
+- **ASIN/ISBN (Product Code)**: Amazon Standard Identification Number, a unique block of 10-character code to identify an Amazon product.
+- **Title**: The product name as shown on Amazon.com. 
 - **Category**: The category the product belongs in. 
 
-## amazon_delivery.csv
+## `amazon_delivery.csv`
 
-Each row in amazon_delivery.csv corresponds to a unique Amazon order and contains the following key columns:
+Each row in `amazon_delivery.csv` corresponds to a unique Amazon order and contains the following key columns:
 - **Order_ID**: Unique identifier for each order.
 - **Agent_Age**: Age of the delivery agent assigned to the order.
 - **Agent_Rating**: Rating or performance score for the delivery agent.
@@ -43,15 +43,15 @@ Each row in amazon_delivery.csv corresponds to a unique Amazon order and contain
 
 
 
-# Data cleaning 
-### for amazon-purchases.csv
+# Data Cleaning 
+### For `amazon-purchases.csv`
 The original purchases data had 1.8k categories as it classifies each item using detailed sub-categories. We chose to re-assign them to [Amazon's main product categories](https://www.ecomengine.com/amazon-categories) by asking ChatGPT to match the current sub-categories into a corresponding main category. 
 ![](https://drive.google.com/uc?export=view&id=1XzrEgYf9TDLCxduNGKBRipMTIKzQhgsC)
 
 Since the data was collected from U.S. customers who have had an active Amazon account since 2018, we noticed that most of them were active shoppers. In order to reduce skewness of our data and not miss out on our less active customers, we decided to simulate this by sampling out a portion of orders from the original purchases date to be omitted. \
 As 20% of Amazon's customer base may not be highly active (Source: ChatGPT), we chose to sample out 20% of our customers and randomly generate a 'last purchase date' for these customers i.e. any purchases they made after this date in the original data will be omitted. 
 
-### for amazon_delivery.csv
+### For `amazon_delivery.csv`
 The original delivery dataset contained some missing values, specifically 54 rows with missing values in the "Agent_Rating" column. To address this, we removed these rows using the dropna() method, as they represented less than 1% of the total data, minimizing the impact on our analysis.
 
 Additionally, we converted the date and time columns to appropriate formats to facilitate easier analysis. The "Order_Date" column was transformed into a datetime format, while "Order_Time" and "Pickup_Time" were converted to datetime objects with a specific time format (%H:%M:%S). This standardization ensures that the dataset is ready for time-based calculations and analysis.
@@ -75,16 +75,16 @@ For CTC rates that are very low (less than 0.02, 0.01, 0.005, 0.02, 0.01, 0.02 f
 ## Express Shipping 
 We generated a column 'Express Shipping' to indicate if a non-Prime customer paid for express shipping when purchasing an item (All Prime members would have been indicated to have paid for Express Shipping as Prime membership includes express shipping perks). Express shipping refers to [Amazon's expedited shipping option](https://www.amazon.com/gp/help/customer/display.html?nodeId=GY5PQ68HDYSUCY6R), which includes one-day and two-day deliveries. We used a binomial distribution with mean 0.47 to generate, according to this [source](https://www.dropoff.com/blog/retail-delivery-consumer-survey-shoptalk-2018/). 
 
-## Cart abandonment rate
+## Cart Abandonment Rate
 We simulated the cart abandonment rate of our customers using 2 different beta distributions, each with mean 0.85 and 0.7 to simulate for more hesitant customers and the average customer respectively (source: [this site](https://www.shopify.com/sg/blog/shopping-cart-abandonment) and ChatGPT). 
 
-## Checks product reviews
+## Checks Product Reviews
 We simulated a column 'Check Review' which indicates if a customer tends to check product reviews before making a purchase, using 3 different uniform distributions with p = 0.3, 0.8 and 0.6 (thresholds from ChatGPT) so that our customer data will have sufficient variation. 
 
-## Refund rate
+## Refund Rate
 We simulated the average refund rate for each customer using 2 different beta distributions with means 0.2 and 0.05 for more varied refund rates between customers that refund more often and a typical customer based on these sources: [source](https://tracefuse.ai/blog/amazon-return-policy/#:~:text=Let%27s%20discuss%20Amazon%27s%20return%20policy,are%20returned%20to%20Amazon%20daily) and ChatGPT). 
 
-## Time in cart
+## Time in Cart
 We generated a column 'Time in Cart' which indicates the average time a product sits in a customers cart before they check it out by using 2 different exponential distributions with mean 35 and 25 to cover both more hesitant buyers and the general customer. (Distribution derived from ChatGPT). 
 
 ## Time on Page
@@ -99,10 +99,9 @@ We obtained the RFM (Recency, Frequency and Monetary value) for every customer. 
 ## Frequent category
 We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favourite category indicated when they have only made 1 purchase over the span of the 4 years. 
  
-# Dataset structure & data dictionary
-Below, we have the final datasets
- we will be using for analysis. 
-## purchases data
+# Dataset Structure & Data Dictionary
+Below, we have the final datasets we will be using for analysis.  
+## Purchases Data
 This is the main dataset we will be using, with 'Survey ResponseID' as the primary key linking it to the customer data. 
 ![image](https://github.com/user-attachments/assets/4d8c9920-5271-40b0-9f6b-3c5e446b2e91)
 
@@ -119,7 +118,7 @@ This is the main dataset we will be using, with 'Survey ResponseID' as the prima
 - **Express Shipping**: Whether the customer paid for express shipping for the item to be delivered. (1 for 'Yes', 0 for 'No') 
 
 
-## customers data
+## Customers Data
 ![image](https://github.com/user-attachments/assets/1ac0eef6-4a03-4dee-865f-60c55c4c99ad)
 
 - **Survey ResponseID**: Unique customer identification number that links a customer in this data to their Amazon purchases data. 
