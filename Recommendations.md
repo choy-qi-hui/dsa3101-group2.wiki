@@ -35,7 +35,7 @@ High potential: Explore optimization of search engine marketing (highest revenue
 - Use dynamic route adjustments based on real-time traffic data.  
 - Group deliveries going to similar areas to reduce the number of trips.  
   
-Expected Outcome:  
+  Expected Outcome:  
 - Reduce travel time and fuel costs.  
 - Improve delivery efficiency for long-distance routes.  
 
@@ -45,7 +45,7 @@ Expected Outcome:
 - Increase the number of available agents during peak traffic hours.  
 - Pre-schedule deliveries during off-peak hours where possible to avoid delays.  
   
-Expected Outcome:  
+  Expected Outcome:  
 - Minimize delays caused by congestion or weather.  
 - Reduce idle time for agents during off-peak periods.  
 
@@ -55,7 +55,7 @@ Expected Outcome:
 - Introduce automated notifications to alert agents when orders are ready for pickup.  
 - Pre-pack orders to minimize waiting time at the store.  
   
-Expected Outcome:  
+  Expected Outcome:  
 - Marginal improvements in delivery time.  
 - Better customer experience by minimizing avoidable delays.  
 
