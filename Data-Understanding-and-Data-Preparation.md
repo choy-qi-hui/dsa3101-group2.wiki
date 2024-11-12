@@ -98,9 +98,16 @@ We also generated a column 'Time on Page' which indicates the average time a cus
 ### RFM 
 We obtained the RFM (Recency, Frequency and Monetary value) for every customer. Every customer will have a 3-character RFM score, with the 1st character indicating Recency, 2nd indicating Frequency and last character indicating Monetary. A score of 1 indicates low, 2 indicates medium and 3 indicates high for each category of Recency, Frequency and Monetary. For example, a RFM score of 123 means that customer has low recency, medium frequency and high monetary value. 
 
-- Recency: How long it has been since the last purchase made by the customer (high recency if less than 30 days, low recency if more than a year)
-- Frequency: How often the customer makes purchases on Amazon (high frequency if in top 25%, low frequency if in bottom 50%)
-- Monetary: How much the customer has spent in total on Amazon (high monetary if in top 25%, low monetary if in bottom 50%)
+- Recency: How long it has been since the last purchase made by the customer 
+    - 1: Over a year
+    - 2: Over a month but less than a year
+    - 3: Less than a month
+- Frequency: How often the customer makes purchases on Amazon
+    - 1: About once every 2 months
+    - 2: About once every 2 weeks
+    - 3: Once or more every week 
+- Monetary: How much the customer has spent in total on Amazon
+    - KIV brandon response
 
 ### Frequent Category
 We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favorite category indicated when they have only made 1 purchase over the span of the 4 years. 
