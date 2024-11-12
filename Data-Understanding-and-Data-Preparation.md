@@ -60,65 +60,65 @@ Additionally, we converted the date and time columns to appropriate formats to f
 # Feature Engineering and Simulation 
 ## For Purchases Data
 
-## Prime Membership
+### Prime Membership
 We generated a column 'Prime' by random sampling 65% of our customers and assigning them to be Prime members. This is because we found that 65% of U.S. Amazon shoppers were Prime members from this [source by Contimod](https://www.contimod.com/amazon-prime-statistics/). 
 
 We also generated a column 'Free Trial' to indicate if customers continued on with their Prime subscription even after the 30-day free trial upon initial sign-up. We assigned all customers that are already Prime (i.e. 'Prime'==1) to have continued on after the free trial, and for the non-Prime customers, we assigned some of them to have continued with Prime after the trial using a uniform variable with threshold 0.3, in order to ensure that our overall distribution of customers that continue on with Prime after the 30-day trial would be around 70% (as according to this [source](https://www.retaildive.com/news/study-91-of-first-time-amazon-prime-subscribers-renew-for-a-second-year/420225/).
 
-## Discounts 
+### Discounts 
 We simulated a 'Discounts' column, indicating the percentage discount each item was bought with, and varying the discount percentage by when the order was placed (whether it was during an event period i.e Prime Day, Black Friday etc. or not).  
 Discounts given during sales period were higher (up to 50%) and discounts on typical days were lower (up to 20%). We based the probability of different percentages of discounts given out from a handful of different sources, which we have included under references.  
 ![](https://drive.google.com/uc?export=view&id=1OhhCSSTIKqRQh9j3IxG2YDG_1d8Xy45-)
 ![](https://drive.google.com/uc?export=view&id=19hzrvbpbnTFx9oIn3FlfE6V57cPH0YYB)
 
-## Express Shipping 
+### Express Shipping 
 We generated a column 'Express Shipping' to indicate if a non-Prime customer paid for express shipping when purchasing an item (All Prime members would have been indicated to have paid for Express Shipping as Prime membership includes express shipping perks). Express shipping refers to [Amazon's expedited shipping option](https://www.amazon.com/gp/help/customer/display.html?nodeId=GY5PQ68HDYSUCY6R), which includes one-day and two-day deliveries. We used a binomial distribution with mean 0.47 to generate, according to this [source](https://www.dropoff.com/blog/retail-delivery-consumer-survey-shoptalk-2018/). 
 
 ## For Customers Dataset
 
-## CTC (Click-to-Conversion) Rates
+### CTC (Click-to-Conversion) Rates
 We also simulated the CTC Rates for 5 different types of advertisements: email, display, video, search engine and social media ads. For all of the types, we simulated the data using a beta distribution with mean of 0.047, 0.02, 0.01, 0.025, 0.015 for email, display, video, search engine and social media ads respectively, based on this [source](https://storage.pardot.com/229492/1681250816I9zKAZev/BRB_Traffic_Insights_Guide_3_10_2023.pdf) from Amazon on their traffic insights. We also obtained the average CTC rates for each customer by averaging over all the 5 types of CTC rates.  
 For CTC rates that are very low (less than 0.02, 0.01, 0.005, 0.02, 0.01, 0.02 for email, display, video, search engine, social media and average CTC respectively - threshold for low was based on ChatGPT), we decided to set them to 0 for better data visualization in later parts. 
 
-## Cart Abandonment Rate
+### Cart Abandonment Rate
 We simulated the cart abandonment rate of our customers using 2 different beta distributions, each with mean 0.85 and 0.7 to simulate for more hesitant customers and the average customer respectively (source: [this site](https://www.shopify.com/sg/blog/shopping-cart-abandonment) and ChatGPT). 
 
-## Checks Product Reviews
+### Checks Product Reviews
 We simulated a column 'Check Review' which indicates if a customer tends to check product reviews before making a purchase, using 3 different uniform distributions with p = 0.3, 0.8 and 0.6 (thresholds from ChatGPT) so that our customer data will have sufficient variation. 
 
-## Refund Rate
+### Refund Rate
 We simulated the average refund rate for each customer using 2 different beta distributions with means 0.2 and 0.05 for more varied refund rates between customers that refund more often and a typical customer based on these sources: [source](https://tracefuse.ai/blog/amazon-return-policy/#:~:text=Let%27s%20discuss%20Amazon%27s%20return%20policy,are%20returned%20to%20Amazon%20daily) and ChatGPT). 
 
-## Time in Cart
+### Time in Cart
 We generated a column 'Time in Cart' which indicates the average time a product sits in a customers cart before they check it out by using 2 different exponential distributions with mean 35 and 25 to cover both more hesitant buyers and the general customer. (Distribution derived from ChatGPT). 
 
-## Time on Page
+### Time on Page
 We also generated a column 'Time on Page' which indicates the average time a customer spends on a product page before adding it to their cart. We generated the data using 3 different exponential distributions with means 1, 5 and 10, to ensure that we cover the browsing habits of a wide range of customers, based on ChatGPT. 
 
-## RFM 
+### RFM 
 We obtained the RFM (Recency, Frequency and Monetary value) for every customer. Every customer will have a 3-character RFM score, with the 1st character indicating Recency, 2nd indicating Frequency and last character indicating Monetary. A score of 1 indicates low, 2 indicates medium and 3 indicates high for each category of Recency, Frequency and Monetary. For example, a RFM score of 123 means that customer has low recency, medium frequency and high monetary value. 
 
 - Recency: How long it has been since the last purchase made by the customer (high recency if less than 30 days, low recency if more than a year)
 - Frequency: How often the customer makes purchases on Amazon (high frequency if in top 25%, low frequency if in bottom 50%)
 - Monetary: How much the customer has spent in total on Amazon (high monetary if in top 25%, low monetary if in bottom 50%)
 
-## Frequent Category
+### Frequent Category
 We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favorite category indicated when they have only made 1 purchase over the span of the 4 years. 
 
 ## For Orders Dataset
 This dataset was originally `amazon_purchases.csv` and adapted to fit Subgroup B Question 1's requirements. \
 Simple data cleaning in the form of dropping the unneeded "Survey ResponseID" column and removing all null values was done.  
 
-## Year-Month
+### Year-Month
 The Year-Month pair was extracted from the "Order Date" column to group the data to determine monthly sales.
 
-## Year
+### Year
 The year was extracted from the "Order Date" column to facilitate the calculation of number of holidays per quarter for the EDA.
 
-## Quarter
+### Quarter
 The quarter that each order date belongs to was extracted from the "Order Date" column so that quarterly aggregation of sales volume can be done for the EDA, where we want to see if there is a quarterly seasonality trend for sales.
 
-## Region
+### Region
 
 
 # Dataset Structure & Data Dictionary
