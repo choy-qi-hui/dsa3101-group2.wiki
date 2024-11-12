@@ -12,10 +12,10 @@ The algorithm incorporates advanced forecasting techniques to predict future dem
 ### Algorithm considerations
 Fundamentally, the algorithm has various goals that it should try and achieve to achieve optimal inventory levels. These are namely to minimise:
 
-Stockouts - The occurrence when demand exceeds inventory levels, leading to missed sales opportunities.
-Overstock - When there is more inventory than needed, which results in excessive holding costs.
-Holding Costs - The cost of storing excess inventory, including warehousing, insurance, and opportunity costs.
-Ordering Costs - The costs associated with ordering inventory, such as procurement and shipping costs.
+* Stockouts - The occurrence when demand exceeds inventory levels, leading to missed sales opportunities.
+* Overstock - When there is more inventory than needed, which results in excessive holding costs.
+* Holding Costs - The cost of storing excess inventory, including warehousing, insurance, and opportunity costs.
+* Ordering Costs - The costs associated with ordering inventory, such as procurement and shipping costs.
 
 In considering these goals, there are some factors that we think could potentially significantly impact the approach in optimisation:
 Forecasted product demand
