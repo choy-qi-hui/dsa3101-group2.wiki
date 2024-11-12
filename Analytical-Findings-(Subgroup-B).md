@@ -96,14 +96,12 @@ While the inventory optimisation seeks to minimise costs to help maximise revenu
 Price elasticity of demand (PED) measures the degree of responsiveness of quantity demanded of a good to changes in its own price. Generally, elasticity values are negative, indicating that percentage change of price and quantity are inversely related.
 
 $$
-\text{PED} = \frac{\frac{\Delta Q}{Q}}{\frac{\Delta P}{P}}
+\text{Price Elasticity of Demand (PED)} = \frac{\frac{\Delta Q}{Q}}{\frac{\Delta P}{P}}
 $$
 
 Where:
-
-- \text{PED}: Price Elasticity of Demand
-- \Delta Q: Change in Quantity Demanded
-- \Delta P \): Change in Price
+- ΔQ: Change in Quantity Demanded
+- ΔP: Change in Price
 - Q: Initial Quantity Demanded
 - P: Initial Price
 
