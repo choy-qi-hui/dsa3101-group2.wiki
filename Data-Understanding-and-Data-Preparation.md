@@ -96,7 +96,8 @@ We generated a column 'Time in Cart' which indicates the average time a product 
 We also generated a column 'Time on Page' which indicates the average time a customer spends on a product page before adding it to their cart. We generated the data using 3 different exponential distributions with means 1, 5 and 10, to ensure that we cover the browsing habits of a wide range of customers, based on ChatGPT. 
 
 ## RFM 
-We obtained the RFM (Recency, Frequency and Monetary value) for every customer. Every customer will have a 3-character RFM score, with the 1st character indicating Recency, 2nd indicating Frequency and last character indicating Monetary. 
+We obtained the RFM (Recency, Frequency and Monetary value) for every customer. Every customer will have a 3-character RFM score, with the 1st character indicating Recency, 2nd indicating Frequency and last character indicating Monetary. A score of 1 indicates low, 2 indicates medium and 3 indicates high for each category of Recency, Frequency and Monetary. For example, a RFM score of 123 means that customer has low recency, medium frequency and high monetary value. 
+
 - Recency: How long it has been since the last purchase made by the customer (high recency if less than 30 days, low recency if more than a year)
 - Frequency: How often the customer makes purchases on Amazon (high frequency if in top 25%, low frequency if in bottom 50%)
 - Monetary: How much the customer has spent in total on Amazon (high monetary if in top 25%, low monetary if in bottom 50%)
