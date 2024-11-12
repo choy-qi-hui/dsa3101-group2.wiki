@@ -31,6 +31,8 @@ Each row in this file corresponds to an Amazon order. Each such row has the foll
 - **Category**: The category the product belongs in. 
 
 ## `amazon_delivery.csv`
+![](https://drive.google.com/uc?export=view&id=1SJzauBw7Ap3h7TOs5RZVGwzDRKsQ4U98)
+![](https://drive.google.com/uc?export=view&id=1uosDkV_2VhVbDU1PkW4bMTu1stFCRXY1)
 
 Each row in `amazon_delivery.csv` corresponds to a unique Amazon order and contains the following key columns:
 - **Order_ID**: Unique identifier for each order.
