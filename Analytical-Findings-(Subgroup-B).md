@@ -4,7 +4,7 @@ Our exploratory data analysis (EDA) revealed consistent trends across several ke
 
 When examining the top five product categories — Clothing, Shoes & Jewellery, Electronics, Grocery, Health, Household & Personal Care, and Home — we observed a notable surge in Grocery sales starting in Q4 2019, along with significant increases in Health, Household & Personal Care, and Home categories. This trend aligns with the heightened demand for home essentials during the COVID-19 pandemic.
 
-These findings highlight that sales are heavily influenced by quarter, region, and category. In response, our demand forecasting model, based on the Prophet framework, integrates these factors by accounting for quarterly seasonality, region, and category-specific trends. This approach enables us to more accurately predict sales for each product-region combination.
+These findings highlight that sales are heavily influenced by quarter, region, and category. In response, our demand forecasting model, based on the Prophet model, integrates these factors by accounting for quarterly seasonality, region, and category-specific trends. This approach enables us to more accurately predict sales for each product-region combination.
 
 ## Demand Forecasting
 
