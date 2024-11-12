@@ -131,13 +131,13 @@ Purchases made by impulsive customers are often driven by emotion or promotional
 
 For current retention strategies, we have looked into two strategies, event sales discounts and Amazon Prime membership.
 
-1. **Event sales discounts**
+### Event sales discounts
 For clarity and better plot visibility, the number of purchases was split by:  
 - January to April  
 - May to August  
 - September to December  
 
-### January to April
+**January to April**
 Sales in this date range:
 1 Jan: New Year's Day  
 3 - 13 Feb: Super Bowl  
