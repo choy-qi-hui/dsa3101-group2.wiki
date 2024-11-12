@@ -150,7 +150,7 @@ Sales in this date range:
 
 1 Jan: New Year's Day
 - Insights: No significant increase in number of purchases
-- Plausible reasoning: From research, seems like people have already made their purchases at the end of the year from many event sales (Christmas Day, Last day of the year, etc.), hence may cause cooling off of purchasing items on New Year's Day. An article by Amazon encouraging sellers to focus on maximising year-end sales, shows the acknowledgement of the year end sale's importance: https://sell.amazon.com.sg/blog/maximize-sales-year-end
+- Plausible reasoning: From research, seems like people have already made their purchases at the end of the year from many event sales (Christmas Day, Last day of the year, etc.), hence may cause cooling off of purchasing items on New Year's Day. [Amazon encourages sellers to focus on maximising year-end sales](https://sell.amazon.com.sg/blog/maximize-sales-year-end), shows the acknowledgement of the year end sale's importance.
   
 3-13 Feb: Super Bowl  
 - Insights: No significant increase in number of purchases
@@ -166,7 +166,7 @@ Sales in this date range:
 
 17 Mar: St. Patrick's Day
 - Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, slight increase in number of purchases for 2020 and 2022.
-- Plausible reasoning: Ramp up in sales from 2020 onwards. Abnormally large discounts in the 2021 event: https://www.buyandship.today/en/blog/2021/03/15/st-patricks-day-2021-sales-directory-deals-promo-codes/ after realisation of customers being receptive to St. Patrick's Day sales in 2020. Also coincides with March Madness sales.
+- Plausible reasoning: Ramp up in sales from 2020 onwards. There were [abnormally large discounts in the 2021 event](https://www.buyandship.today/en/blog/2021/03/15/st-patricks-day-2021-sales-directory-deals-promo-codes/) after realisation of customers being receptive to St. Patrick's Day sales in 2020. Also coincides with March Madness sales.
 
 10 - 20 Mar: March Madness  
 - Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, some days of increased nunber of purchases for 2020 and 2022. There is a consistent increase in number of purchases on 13 - 14 March for years 2020, 2021, 2022.
