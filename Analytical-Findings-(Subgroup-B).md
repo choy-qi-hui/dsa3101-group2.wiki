@@ -1,4 +1,4 @@
-# 1. How can we optimize inventory levels to minimize costs while ensuring product availability? 
+# 1. How can we optimise inventory levels to minimise costs while ensuring product availability? 
 
 The Inventory Optimisation algorithm is designed to predict and manage the optimal inventory levels of products across various categories. By leveraging historical data, sales forecasts, and seasonal trends, the algorithm ensures that the right amount of stock is available to meet demand while minimising excess inventory and associated holding costs.
 
@@ -25,10 +25,9 @@ In considering these goals, there are some factors that we think could potential
 Thus, our algorithm would need ideally take these factors into account when predicting the optimal ordering quantity and stock levels.
 
 ### Lead times and shelf lives
-Lead times and shelf lives are defined for each product category using dictionaries. This information is crucial for determining when products should be reordered and how long they can be stored.
+Lead times and shelf lives are defined for each product category using dictionaries. This information is crucial for determining when products should be reordered and how long they can be stored. The values used are average categorical shelf lives and lead times and actual times may differ from the exact values used. However, they can be used as a good gauge for the algorithm as most of these values are more conservative estimates to minimise wastage from overstocking.
 
 **[citation needed]**
-
 
 ### Economic Order Quantity
 When restocking products, the quantity ordered should be considered such that we do not overstock and incur higher holding costs, while also not ordering too little and risk stockouts. The Economic Order Quantity thus helps to determine the optimal order quantity that minimises the sum of ordering costs and holding costs. By considering factors like order costs and inventory holding costs, EOQ helps businesses find the ideal order size for each product.
@@ -78,10 +77,12 @@ $$
 ### Set Parameters
 Before we can begin the calculations, several key parameters are set for the inventory optimisation:
 
-`ordering_cost`: Fixed cost per order.
-`holding_cost_rate`: Percentage of the purchase price representing the annual holding cost.
-`service_level_z`: Z-score corresponding to the desired service level (95% in this case).
+* `ordering_cost`: For simplifying the calculations, we pegged this at a fixed value of $50.
+* `holding_cost_rate`: Percentage of the purchase price representing the annual holding cost. We used 20% for our calculations.
+* `service_level_z`: Z-score corresponding to the desired service level, which we set to 95% in this case to have a consistent service level with minimal stockouts, which are more heavily penalised than overstocking. [citation needed]
 
-# 2. What pricing strategies can we implement to maximize revenue?
+# 2. What pricing strategies can we implement to maximise revenue?
+
+While the inventory optimisation seeks to minimise costs to help maximise
 
 # 3. How can we improve the efficiency of our supply chain? 
