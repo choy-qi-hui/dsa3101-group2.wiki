@@ -1,9 +1,9 @@
 # Data sources and collection methods 
-We used a [dataset from Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGLYDY). The entire dataset consists of 3 separate csv files: amazon-purchases.csv, survey.csv and fields.csv. 
+We used a [dataset from Harvard Dataverse](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGLYDY). The entire dataset consists of 3 separate csv files: `amazon-purchases.csv`, `survey.csv` and `fields.csv`. 
 
 1. `amazon-purchases.csv` contains purchases data crowdsourced through an online survey from 5027 Amazon.com users in the US, spanning 2018 through 2022. 
-2. survey.csv includes demographic data and other consumer level variables for each user that was collected through the online survey. 
-3. fields.csv describes the columns in the survey.csv file, where fields/survey columns correspond to survey questions. 
+2. `survey.csv` includes demographic data and other consumer level variables for each user that was collected through the online survey. 
+3. `fields.csv` describes the columns in the survey.csv file, where fields/survey columns correspond to survey questions. 
 
 Survey participants were recruited via online research platforms, and had to meet the following requirements: 18 years or older, U.S. resident and English speaker, have an active Amazon account that they could sign into during the survey and which they had been using since 2018. \
 For our project, we will only be using `amazon-purchases.csv`. 
@@ -21,7 +21,7 @@ For our project, we will use `amazon_delivery.csv` exclusively for Subgroup B Qu
 ![](https://drive.google.com/uc?export=view&id=1ju-N1TIpBfz6aaPckPpJNcbPW-BKolqW)
 
 Each row in this file corresponds to an Amazon order. Each such row has the following columns:
-- **Survey ResponseID**: links a user's survey responses (in `survey.csv`) to their Amazon purchases (in `amazon-purchases.csv`). Randomly generated at the time of data collection
+- **Survey ResponseID**: links a user's survey responses (in `survey.csv`) to their Amazon purchases (in `amazon-purchases.csv`). Randomly generated at the time of data collection.
 - **Order date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
 - **Shipping address state**: The state the item was delivered to. 
 - **Purchase price per unit**: The price of purchasing 1 of the item. 
@@ -96,7 +96,7 @@ We obtained the RFM (Recency, Frequency and Monetary value) for every customer. 
 - Frequency: How often the customer makes purchases on Amazon (high frequency if in top 25%, low frequency if in bottom 50%)
 - Monetary: How much the customer has spent in total on Amazon (high monetary if in top 25%, low monetary if in bottom 50%)
 
-## Frequent category
+## Frequent Category
 We engineered a column for 'Category' for each customer, to indicate if a customer has a particular category they frequently purchase from and what category it is. We only looked at customers that have had a total of at least more than 5 items bought, to prevent cases of customers of being wrongly labelled for having a favourite category indicated when they have only made 1 purchase over the span of the 4 years. 
  
 # Dataset Structure & Data Dictionary
@@ -109,8 +109,8 @@ This is the main dataset we will be using, with 'Survey ResponseID' as the prima
 - **Purchase price per unit**: The price of purchasing 1 of the item. 
 - **Quantity**: The total number of the item bought by the customer on that day. 
 - **Shipping address state**: The U.S. state the item was delivered to. 
-- **Title**: The product name as shown on Amazon.com 
-- **ASIN/ISBN (Product Code)**: Amazon Standard Identification Number, a unique block of 10-character code to identify an Amazon product
+- **Title**: The product name as shown on Amazon.com .
+- **ASIN/ISBN (Product Code)**: Amazon Standard Identification Number, a unique block of 10-character code to identify an Amazon product.
 - **Survey ResponseID**: Unique customer identification number that links a customer's purchasing behaviour in the customers data to their Amazon purchases in this data. 
 - **Category**: The category the product belongs in. 
 - **Prime**: Whether the customer that bought this item is a Prime member. (1 for 'Prime', 0 for 'Not Prime') 
