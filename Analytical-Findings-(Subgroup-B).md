@@ -66,7 +66,7 @@ $$
 The Total Cost (TC) can be calculated using the following formula:
 
 $$
-Total \, Cost = \left( \frac{EOQ}{2} \times Holding \, Cost \right) + \left( \frac{Annual \, Demand}{EOQ} \times Ordering \, Cost \right)
+Total \ Cost = \left( \frac{EOQ}{2} \times Holding \, Cost \right) + \left( \frac{Annual \, Demand}{EOQ} \times Ordering \, Cost \right)
 $$
 
 ## Processing Products
