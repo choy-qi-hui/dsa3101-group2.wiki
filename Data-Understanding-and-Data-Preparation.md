@@ -177,6 +177,7 @@ This is the main dataset we will be using, with 'Survey ResponseID' as the prima
 
 
 ## Orders Data
+![image](https://github.com/user-attachments/assets/63501e48-5a28-4f17-a998-91462f98cc8b)
 
 - **Order Date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
 - **Purchase Price Per Unit**: The price of purchasing 1 of the item. 
