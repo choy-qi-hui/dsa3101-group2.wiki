@@ -3,13 +3,19 @@
 - Expected impact of each recommendation
 
 
-# General Recommendations 
-to overall boost sales, when to hold sales etc. for general customers 
-or generally when to stock items, how to prioritize delivery 
+# Improving customer value through operations management 
 
-# Targeted recommendations
-recommendations on marketing, retaining customner value etc
-(i was thinking can target certain reccs to the existing customer segments that we have -> can ref to subgroup A first Q in the wiki for the segments!) 
-for specific categories how to restock, etc 
+recommendations for: 
+Demand forecast 
+Optimising inventory levels
+Price elasticity of products 
++ link to cust segments
 
+
+# Market strategy optimization
+Targeted: Use preferred channel for more engaged customers
+Cost effective: Use cost effective email marketing for less engaged customers 
+High potential: Explore optimization of search engine marketing (highest revenue channel) to reduce cost 
+
+# Minimizing churn 
 
