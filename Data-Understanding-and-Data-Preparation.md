@@ -40,6 +40,12 @@ Each row in `amazon_delivery.csv` corresponds to a unique Amazon order and conta
 - **Drop_Latitude and Drop_Longitude**: Geographic coordinates of the delivery location.
 - **Order_Date and Order_Time**: Date and time when the order was placed.
 - **Pickup_Time**: Time when the order was picked up for delivery.
+- **Weather**: Indicates the weather conditions at the time of the delivery.
+- **Traffic**: Represents the level of traffic during the delivery period. 
+- **Vehicle**: Specifies the type of vehicle used by the delivery agent.
+- **Area**: Describes the type of area in which the delivery occurred.
+- **Delivery_Time**: The total time taken for the delivery, likely measured in minutes. 
+- **Category**: Specifies the category of the item being delivered.
 
 
 
@@ -134,6 +140,27 @@ The quarter that each order date belongs to was extracted from the "Order Date" 
 All the US states based on "Shipping Address State" column were grouped into one of the five main regions (Northeast, West, Midwest, Southwest and Southeast) so that the demand forecasting model can predict sales for each product-region combination.
 
 
+## For Amazon Delivery Data
+
+### Order_Pickup_Lag
+We generated a column to capture the time difference between when an order was placed and when it was picked up for delivery. This feature was created by combining the order date and time as well as the pickup time to calculate the total lag in minutes. 
+
+### Distance_km
+Using the Haversine formula, we created a column that calculates the distance between the store and the delivery location based on latitude and longitude coordinates. 
+
+### Order_Hour: Extracted the hour from the order timestamp to analyze order timing within the day.
+
+### Order_DayOfWeek: Represents the day of the week on which the order was placed, providing insights into weekly ordering patterns. 
+
+### Part_of_Day: Categorizes each order by the time of day it was placed: Morning, Afternoon, Evening, or Night. 
+
+### Is_Peak_Hour
+We introduced an "Is_Peak_Hour" column to indicate whether an order was placed during peak hours (defined as 10 AM to 8 PM). 
+
+### Pickup Lag Categories
+To facilitate analysis of delivery times based on pickup delays, we categorized the "Order_Pickup_Lag" into bins, creating a new column, "Pickup_Lag_Category," with labels such as 0-5 min, 5-10 min, 10-30 min, etc.
+
+
 # Dataset Structure & Data Dictionary
 Below, we have the final datasets we will be using for analysis.  
 ## Purchases Data
@@ -191,3 +218,25 @@ This is the main dataset we will be using, with 'Survey ResponseID' as the prima
 - **Year**: The year that the item was purchased on Amazon.
 - **Month**: The month that the item was purchased on Amazon.
 - **Region**: The US region that the item was delivered to.
+
+
+## Amazon Delivery Data
+- **Order_ID**: Unique identifier for each order.
+- **Agent_Age**: Age of the delivery agent assigned to the order.
+- **Agent_Rating**: Rating or performance score for the delivery agent.
+- **Store_Latitude and Store_Longitude**: Geographic coordinates of the Amazon store where the order originated.
+- **Drop_Latitude and Drop_Longitude**: Geographic coordinates of the delivery location.
+- **Order_Date and Order_Time**: Date and time when the order was placed.
+- **Pickup_Time**: Time when the order was picked up for delivery.
+- **Weather**: Indicates the weather conditions at the time of the delivery.
+- **Traffic**: Represents the level of traffic during the delivery period. 
+- **Vehicle**: Specifies the type of vehicle used by the delivery agent.
+- **Area**: Describes the type of area in which the delivery occurred.
+- **Delivery_Time**: The total time taken for the delivery, likely measured in minutes. 
+- **Category**: Specifies the category of the item being delivered.
+- **Order-Pickup Lag**: Time difference (in minutes) between order placement and pickup, used to analyze pickup efficiency.
+- **Geographical Distance**: Distance (in km) between store and delivery location, calculated to assess distance impact on delivery time.
+- **Time-Based Features**: Extracted order hour, day of the week, and part of the day to understand order timing patterns.
+- **Peak Hours**: Indicates if an order was placed during peak times (10 AM to 8 PM) to analyze demand and delivery timing.
+- **Day of the Week Analysis**: Average delivery time by day of the week to reveal trends and performance variances.
+- **Pickup Lag Categories**: Binned pickup lag times (e.g., 0-5 min, 5-10 min) to analyze delivery times relative to pickup delays.
