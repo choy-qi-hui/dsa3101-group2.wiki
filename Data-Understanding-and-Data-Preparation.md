@@ -148,11 +148,14 @@ We generated a column to capture the time difference between when an order was p
 ### Distance_km
 Using the Haversine formula, we created a column that calculates the distance between the store and the delivery location based on latitude and longitude coordinates. 
 
-### Order_Hour: Extracted the hour from the order timestamp to analyze order timing within the day.
+### Order_Hour
+Extracted the hour from the order timestamp to analyze order timing within the day.
 
-### Order_DayOfWeek: Represents the day of the week on which the order was placed, providing insights into weekly ordering patterns. 
+### Order_DayOfWeek
+Represents the day of the week on which the order was placed, providing insights into weekly ordering patterns. 
 
-### Part_of_Day: Categorizes each order by the time of day it was placed: Morning, Afternoon, Evening, or Night. 
+### Part_of_Day
+Categorizes each order by the time of day it was placed: Morning, Afternoon, Evening, or Night. 
 
 ### Is_Peak_Hour
 We introduced an "Is_Peak_Hour" column to indicate whether an order was placed during peak hours (defined as 10 AM to 8 PM). 
