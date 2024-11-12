@@ -18,14 +18,25 @@ Fundamentally, the algorithm has various goals that it should try and achieve to
 * Ordering Costs - The costs associated with ordering inventory, such as procurement and shipping costs.
 
 In considering these goals, there are some factors that we think could potentially significantly impact the approach in optimisation:
-Forecasted product demand
-Lead time
-Shelf life
+* Forecasted product demand
+* Lead time
+* Shelf life
 
 Thus, our algorithm would need ideally take these factors into account when predicting the optimal ordering quantity and stock levels.
 
 ### Economic Order Quantity
-With demand forecasted, and key considerations outlined, we chose the following methods to optimise our inventory.
+When restocking products, the quantity ordered should be considered such that we do not overstock and incur higher holding costs, while also not ordering too little and risk stockouts. The Economic Order Quantity thus helps to determine the optimal order quantity that minimises the sum of ordering costs and holding costs. By considering factors like order costs and inventory holding costs, EOQ helps businesses find the ideal order size for each product.
+
+EOQ is calculated using the formula:
+
+$$
+EOQ = \sqrt{\frac{2DS}{H}}
+$$
+
+Where:
+- D = Demand rate (units per period)
+- S = Ordering cost per order
+- H = Holding cost per unit per period
 
 
 ### Set Parameters
