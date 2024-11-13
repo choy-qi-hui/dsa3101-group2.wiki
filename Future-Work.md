@@ -1,7 +1,7 @@
 # Clustering Techniques for Efficient Short-Distance Delivery
-To increase the number of short-distance deliveries by clustering, the goal is to strategically group deliveries that would otherwise be handled separately over long distances. By applying clustering strategies, we are able to minimize the average travel distance per delivery, converting what would have been long-distance deliveries into a series of short-distance ones within clusters.he choice of clustering algorithm depends on the characteristics of your data and the specific goals of your delivery optimization. Here’s a guide to help you select an appropriate clustering method, along with the types of columns that would be useful for clustering delivery data.
+To increase the number of short-distance deliveries by clustering, the goal is to strategically group deliveries that would otherwise be handled separately over long distances. By applying clustering strategies, we are able to minimize the average travel distance per delivery, converting what would have been long-distance deliveries into a series of short-distance ones within clusters. The choice of clustering algorithm depends on the characteristics of your data and the specific goals of your delivery optimization. Here’s a guide to help you select an appropriate clustering method, along with the types of columns that would be useful for clustering delivery data.
 
-## We suggested 2 ways of clustering, depending on future delivery characteristics
+### We suggested 2 ways of clustering, depending on future delivery characteristics
 
 ### 1. K-Means Clustering
 **Best For:** A large number of delivery points and want a fixed number of clusters.  
