@@ -83,5 +83,5 @@ Group B KPIs
   - Demand forecasting model
     - Predicts sales quantity of product-region combination accurately, with a tolerance range of 2 under-predictions and 5 over-predictions per product-region
   - Delivery Efficiency
-    - Predict a 20% Overall Reduction in Average Delivery Time from the combined impact of improvements across agent assignment, traffic scheduling, clustering, and time-of-day optimization.
-    - Consistent Reduction in Delivery Time Variance: Ensuring more reliable delivery times under varying conditions, targeting a 15-20% reduction in delivery time variability.
+    - Predict a 20% Overall Reduction in Average Delivery Time from the combined impact of improvements across agent assignment, traffic scheduling, clustering, and distance tools optimization.
+    - Targeting a 15-20% reduction in Delivery Time Variance, ensuring more reliable delivery times under varying conditions
