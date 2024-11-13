@@ -29,6 +29,8 @@ Electronics has a relatively high holding cost with respect to the other categor
 
 Grocery however has comparatively no holding cost proportionally to ordering and stockout costs. This could be due to the extremely short shelf-life of perishable food items, causing there to be lesser holding costs. Conversely, due to the short shelf-life, ordering cost would be relatively higher due to the need to constantly reorder in smaller quantities.
 
+Health, Household & Personal Care has the highest proportion of stockout costs, which may indicate that it is more prone to running out of stock, possibly due to unpredictable demand. Thus, we can adjust our stocking practices accordingly to anticipate these factors.
+
 ### EOQ analysis
 ![image](https://github.com/user-attachments/assets/69f03e26-dd15-4bec-805e-a9921a724d2d)
 
@@ -36,9 +38,9 @@ Generally it can be seen that a higher monthly demand correlates to a higher EOQ
 
 ![image](https://github.com/user-attachments/assets/ed353008-4e59-4560-a59a-78df09937c44)
 
-Grocery, as expected, has the lowest EOQ values due to the issue regarding their extremely short shelf life as previously mentioned.
+Grocery, as expected, has the lowest EOQ values due to the issue regarding their extremely short shelf life as previously mentioned. Frequent orders are made in smaller batches, ensuring a faster turnover rate and reducing the chance of excess inventory.
 
-Health, Household & Personal Care products has moderate EOQ values, which is inline with their medium-term shelf life.
+Electronics can be seen to have the highest general EOQ values, even at low monthly demand. This could be due to the need to order larger quantities to reduce the per-unit ordering cost. However, this might also lead to higher holding costs for those categories, as we observed previously.
 
 # 2. What pricing strategies can we implement to maximise revenue?
 
