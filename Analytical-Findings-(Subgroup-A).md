@@ -365,7 +365,8 @@ By understanding the differences between the sales events, it is logical why the
 In conclusion, Black Friday and Cyber Monday sales are the most effective retention strategies in regards to event sales, showing higher rates of returning customers overall. Meanwhile, many newer or occasional customers may not yet find the subscription cost of Prime justified until they expect to make more frequent purchases on Amazon.  
 
 To support the reasoning outlined above, we checked for the proportion of purchases completed by Prime members during Amazon Prime Days:  
-![image](https://github.com/user-attachments/assets/5e980dc5-5b7d-457f-8f65-5d300119bc47)
+![image](https://github.com/user-attachments/assets/5e980dc5-5b7d-457f-8f65-5d300119bc47)  
+
 With a high 93.43% of purchases being from Prime members during Amazon Prime Day sales, it further strengthens the reasoning outlines above as to why the return rate of churn customers is rather low for Amazon Prime Day.  
 
 #### 4. Trends on discount usage
