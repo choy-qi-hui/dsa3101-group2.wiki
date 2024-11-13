@@ -64,7 +64,6 @@ What are the stages that most of our customers go through?
   - Interests
     - What are the key factors influencing customer purchasing behaviour? (A1)
     - What are the most effective marketing channels and campaigns? (A3)
-    - 
 3. **Business Analysts**
   - Aim: Maximise profits, minimise cost and financial stability
   - Interests
