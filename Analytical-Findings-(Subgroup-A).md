@@ -327,6 +327,7 @@ The most effective marketing channels by return on investment (ROI) would be ema
 We will investigate the insights behind the ranking of ROI as follows:
 The cost of the channels in ascending order: Email, social media, display, video, search engine
 ![cost graph](https://github.com/user-attachments/assets/267f2c84-313f-4ce5-a88a-ddeafa259800)
+
 The revenue of the channels in ascending order: Email, social media, display, video, search engine
 ![rev graph](https://github.com/user-attachments/assets/2f311db4-8fed-4fb5-9261-e7f62de04fe4)
 
