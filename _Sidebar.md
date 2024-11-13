@@ -6,6 +6,7 @@
 - [Success Criteria](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#success-criteria)
 
 [[Company Analysis]]
+
 [[Industry Analysis and Competitor Landscape]]
 
 [[Data Understanding and Data Preparation]]
