@@ -47,6 +47,13 @@ Electronics can be seen to have the highest general EOQ values, even at low mont
 While the inventory optimisation seeks to minimise costs to help maximise revenue, the other variable in the equation we can manipulate is the price of the products sold to increase our top line. However, it is important to know the consumers' spending behaviour with regards to the products, or we will risk losing more sales as prices increase. This is where the concept of price elasticity of demand comes in to help us price our products at an optimal level that maximises revenue.
 
 ## Price elasticity
+Calculating quarterly price elasticity yields very different results for the different categories, showing different customer behaviour and spending patterns for different product types.
+
+<img width="862" alt="Screenshot 2024-11-13 at 3 13 12 PM" src="https://github.com/user-attachments/assets/a8e5c565-32b0-4205-9fe2-21a7a1aa2175">
+
+From this graph, we can see that the price elasticity of Electronics is much higher in general than that of Grocery. This could be due to the simple fact that Electronics customers can easily switch between brands or wait for a better deal whereas Grocery items are typically more inelastic because consumers still need them even if prices rise.
+
+We can also see potential seasonal trends in price elasticity. For example, the price elasticity of Electronics generally hit a local minimum in the 3rd quarter of each year (approximately in July). This could present an opportunity for more targeted campaigns to potentially stimulate sales.
 
 ## Dynamic Pricing Model
 Dynamic pricing is a pricing strategy where the cost of a product is adjusted in real time based on various factors that influence demand and supply. Dynamic pricing strategy allows businesses to set prices based on changing market conditions, potentially increasing revenue. 
