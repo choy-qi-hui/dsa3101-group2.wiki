@@ -364,23 +364,29 @@ By understanding the differences between the sales events, it is logical why the
 
 In conclusion, Black Friday and Cyber Monday sales are the most effective retention strategies in regards to event sales, showing higher rates of returning customers overall. Meanwhile, many newer or occasional customers may not yet find the subscription cost of Prime justified until they expect to make more frequent purchases on Amazon.  
 
+To support the reasoning outlined above, we checked for the proportion of purchases completed by Prime members during Amazon Prime Days:  
+![image](https://github.com/user-attachments/assets/5e980dc5-5b7d-457f-8f65-5d300119bc47)
+With a high 93.43% of purchases being from Prime members during Amazon Prime Day sales, it further strengthens the reasoning outlines above as to why the return rate of churn customers is rather low for Amazon Prime Day.  
+
 #### 4. Trends on discount usage
  
 Offering discounts alone does not provide sufficient insight, so we wanted to explore this aspect further. Discounts can vary widely, and this variation in types of discounts undoubtedly influences customer purchasing decisions. We aimed to compare both the quantity and quality of discounts (e.g. 15% versus 50% discount) on regular non-event days versus large event sales days to determine whether this factor also impacts customer retention rates.  For the large event sales dates, we will be using Amazon Prime Days and Black Friday and Cyber Monday sales.  
 
-These are the results for event days for quantity of discounts utilized:
+These are the results for event days for quantity of discounts utilized:  
 ![image](https://github.com/user-attachments/assets/b467ee48-1e50-4977-a2d2-0dde59b43295)
 
-These are the results for non-event days for quantity of discounts utilized:
+These are the results for non-event days for quantity of discounts utilized:  
 ![image](https://github.com/user-attachments/assets/bacc5712-c05d-44fa-9c7c-bfabba181b8d)
 
-These are the results for the discount distribution for event days:
+These are the results for the discount distribution for event days:  
 ![image](https://github.com/user-attachments/assets/79c394be-4217-4b0a-a237-42ccb28f3c8c)
 
-These are the results for the discount distribution for non-event days:
+These are the results for the discount distribution for non-event days:  
 ![image](https://github.com/user-attachments/assets/0f0c3067-7294-4412-93f8-d91d963915c0)
 
-From 
+From the results, it is shown that event days have greater quantity of purchases using discounts, and typically feature larger discounts such as 40% off compared to the usual no discount or 5% discount on regular non-event days. This is not surprising as these larger discounts will make purchasing items more attractive to customers, who will have a stronger incentive to purchase an item. There is a perceived value of a larger discount where customers feel like they are getting more for their money. Hence, with the combination of increased sense of value of purchasing with higher discounts and the fact that these sales are time-limited, drives customers to purchase more during sales events.  
+
+
 
 # What are the most effective marketing channels and campaigns? 
 To analyze the effectiveness of marketing channels, we look at the return on investment which is calculated by:
