@@ -41,14 +41,16 @@ High potential: Explore optimization of search engine marketing (highest revenue
       - Reduce travel time and fuel costs.  
       - Improve delivery efficiency for long-distance routes.  
 
-3. Traffic and Weather
-  - Adjust Staffing and Delivery Schedules Based on Traffic and Weather  
-  - Monitor real-time traffic and weather conditions to adjust delivery schedules.  
-  - Increase the number of available agents during peak traffic hours.  
-  - Pre-schedule deliveries during off-peak hours where possible to avoid delays.  
-  Expected Outcome:  
-    - Minimize delays caused by congestion or weather.  
-    - Reduce idle time for agents during off-peak periods.  
+**3. Traffic and Weather**
+  - **Objective:** To minimize delays caused by traffic congestion or adverse weather conditions
+  - **Implementation:**
+    - Adjust Staffing and Delivery Schedules Based on Traffic and Weather  
+    - Monitor real-time traffic and weather conditions to adjust delivery schedules.  
+    - Increase the number of available agents during peak traffic hours.  
+    - Pre-schedule deliveries during off-peak hours where possible to avoid delays.  
+  - **Expected Outcome:** 
+      - Minimize delays caused by congestion or weather.  
+      - Reduce idle time for agents during off-peak periods.  
 
 4. Pickup Lag
   - Focus on Reducing Pickup Lag Where Possible  
