@@ -31,14 +31,15 @@ High potential: Explore optimization of search engine marketing (highest revenue
     - Improve customer satisfaction by reducing delays.  
     - Ensure faster delivery for high-priority orders.  
 
-2. Distance
-  - Use Route Optimization for Longer Distances  
-  - Implement route optimization tools (e.g., Google Maps API, GPS tracking) to minimize travel distances.  
-  - Use dynamic route adjustments based on real-time traffic data.  
-  - Group deliveries going to similar areas to reduce the number of trips.  
-  Expected Outcome:  
-    - Reduce travel time and fuel costs.  
-    - Improve delivery efficiency for long-distance routes.  
+**2. Distance**
+  - **Objective:** Optimize routes for efficient long-distance deliveries.
+  - **Implementation:**
+    - Use route optimization tools (e.g., Google Maps API, GPS tracking) to minimize travel distances.  
+    - Implement dynamic route adjustments based on real-time traffic data.  
+    - Group deliveries going to similar areas to reduce the number of trips.  
+  - **Expected Outcome:** 
+      - Reduce travel time and fuel costs.  
+      - Improve delivery efficiency for long-distance routes.  
 
 3. Traffic and Weather
   - Adjust Staffing and Delivery Schedules Based on Traffic and Weather  
