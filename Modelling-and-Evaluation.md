@@ -64,8 +64,6 @@ $$
 ROP = (Avg. \ Monthly \ Demand \times Lead \ Time) + Safety \ Stock
 $$
 
----
-
 ### Total Cost
 
 The Total Cost (TC) is the sum of the Ordering Cost, Holding Cost and the Stockout Cost. The goal is thus to minimise this value through using the MOQ formula. It can be calculated using the following formula:
@@ -87,6 +85,26 @@ The algorithm will then iterate through each product, obtaining the necessary va
 
 ### Interpreting values
 For each specific product, we will restock an amount equivalent to the `EOQ` (rounded to the closest pack size from the supplier) once the current stock in the inventory reaches the `Reorder Point`. 
+
+### Evaluation
+Comparing the baseline inventory costs against the optimised inventory costs, there is approximately a 40% decrease in cost.
+
+Total Baseline Cost: 222725.993
+Total Optimised Cost: 132171.99000000002
+Overall Cost Reduction (%): 40.657132910391816
+
+### Limitations of the current approach
+However, it is important to note that portions of the current optimisation model rely on predicted values and generalised assumptions. This is largely due to a lack of access to precise business data for many of the key costs. For example, actual costs of restocking products (i.e. product costs, ordering costs, holding costs) are inaccessible for the whole dataset. Thus, we used reasonable values in place to estimate these costs in our evaluation.
+
+The algorithm also does not account for real-world supply chain constraints like supplier minimum order quantities, or lead time and shelf-life variability. The algorithm does not differentiate between products at different stages of their life cycle (e.g., newly launched vs. mature products), which may have varying demand patterns and associated costs due to a lack of information on product characteristics given the dataset is consumer-reported. Thus, these could also affect the algorithms performance in predicting demand and optimising stocks.
+
+### Suggestions for model improvements
+Integrating supplier-specific MOQs into the model will help better reflect actual purchasing requirements. This would make ordering quantities more realistic and reduce potential overstock.
+
+Instead of a single holding cost rate, we could also try applying variable rates based on product category or turnover rate, since fast-moving items incur different costs than slow-moving ones.
+
+We could potentially differentiate between products in different lifecycle stages (e.g., new launches, growing, mature, declining) to adjust demand forecasts accordingly. Techniques like clustering or time-series decomposition could identify patterns specific to each stage.
+
 
 # 2. What pricing strategies can we implement to maximise revenue?
 
@@ -118,22 +136,3 @@ Thus, we used the mean price per quarter to calculate price change, and the sum 
 However, certain factors may cause elasticity values to be impossibly high or low (i.e. over a million in absolute value). This could be because of extremely small mean price changes, resulting in an extremely small denominator in the calculation. Another factor could be reporting bias, where the sample of responders have unusual spending behaviour that is not representative of the population, resulting in large changes in quantities purchased.
 
 Due to these reasons, we eliminated the elasticity values that are less than the 5th percentile and more than the 95th percentile to have a more representative dataset when analysing the trends.
-
-### Evaluation
-Comparing the baseline inventory costs against the optimised inventory costs, there is approximately a 40% decrease in cost.
-
-Total Baseline Cost: 222725.993
-Total Optimised Cost: 132171.99000000002
-Overall Cost Reduction (%): 40.657132910391816
-
-### Limitations of the current approach
-However, it is important to note that portions of the current optimisation model rely on predicted values and generalised assumptions. This is largely due to a lack of access to precise business data for many of the key costs. For example, actual costs of restocking products (i.e. product costs, ordering costs, holding costs) are inaccessible for the whole dataset. Thus, we used reasonable values in place to estimate these costs in our evaluation.
-
-The algorithm also does not account for real-world supply chain constraints like supplier minimum order quantities, or lead time and shelf-life variability. The algorithm does not differentiate between products at different stages of their life cycle (e.g., newly launched vs. mature products), which may have varying demand patterns and associated costs due to a lack of information on product characteristics given the dataset is consumer-reported. Thus, these could also affect the algorithms performance in predicting demand and optimising stocks.
-
-### Suggestions for model improvements
-Integrating supplier-specific MOQs into the model will help better reflect actual purchasing requirements. This would make ordering quantities more realistic and reduce potential overstock.
-
-Instead of a single holding cost rate, we could also try applying variable rates based on product category or turnover rate, since fast-moving items incur different costs than slow-moving ones.
-
-We could potentially differentiate between products in different lifecycle stages (e.g., new launches, growing, mature, declining) to adjust demand forecasts accordingly. Techniques like clustering or time-series decomposition could identify patterns specific to each stage.
