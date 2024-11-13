@@ -55,30 +55,33 @@ What are the stages that most of our customers go through?
     - Are there regions where delivery delays are common, and how can we address these specific challenges?
 
 
-# Key stakeholders and their needs 
-1. **Ecommerce specialists**
+# Key Stakeholders and their Needs 
+1. **E-Commerce Specialists**
   - Aim: Enhancing customer experience, product availability and sales
   - Interests
     - What are the key factors influencing customer purchasing behaviour? (A1)
     - How can we improve customer retention rates? (A2)
     - How can we optimise inventory levels to ensure product availability? (B1)
-2. **Marketing team**
+2. **Marketing Team**
   - Aim: Boosting campaign effectiveness, driving traffic and increasing sales
   - Interests
     - What are the key factors influencing customer purchasing behaviour? (A1)
     - What are the most effective marketing channels and campaigns? (A3)
     - 
-3. **Business analysts**
+3. **Business Analysts**
   - Aim: Maximise profits, minimise cost and financial stability
   - Interests
     - How to improve customer value? (A2)
     - How can we optimise inventory levels to minimise costs? (B1)
     - What pricing strategies can we implement to maximise revenue? (B2)
     - How can we improve the efficiency of our supply chain? (B3)
-# Success criteria
+# Success Criteria
 Group A KPIs
   - Churn rate reduction
     - Current annual churn rate ~ 4.5%
-    - Reducing current churn rate by atleast 10% in the following year
+    - Reducing current churn rate by at least 10% in the following year
   - Revenue growth from marketing channel ads
-    - Increase in revenue generated from marketing channel ads by atleast 10% in the next year
+    - Increase in revenue generated from marketing channel ads by at least 10% in the next year
+Group B KPIs
+  - Demand forecasting model
+    - Predicts sales quantity of product-region combination accurately, with a tolerance range of 2 under-predictions and 5 over-predictions per product-region
