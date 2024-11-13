@@ -55,6 +55,10 @@ From this graph, we can see that the price elasticity of Electronics is much hig
 
 We can also see potential seasonal trends in price elasticity. For example, the price elasticity of Electronics generally hit a local minimum in the 3rd quarter of each year (approximately in July). This could present an opportunity for more targeted campaigns to potentially stimulate sales.
 
+<img width="484" alt="Screenshot 2024-11-12 at 11 45 00 PM" src="https://github.com/user-attachments/assets/925f3734-a74a-47b7-9f42-77a4070002e8">
+
+Additionally looking at this graph, we can see the prices elasticity values when revenue is at a maximum.
+
 ## Dynamic Pricing Model
 Dynamic pricing is a pricing strategy where the cost of a product is adjusted in real time based on various factors that influence demand and supply. Dynamic pricing strategy allows businesses to set prices based on changing market conditions, potentially increasing revenue. 
 
