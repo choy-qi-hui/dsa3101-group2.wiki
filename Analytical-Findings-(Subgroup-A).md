@@ -1,7 +1,7 @@
 # What are the key factors influencing customer purchasing behavior?
 ## EDA
 65% of customers are Prime Users
-![](https://drive.google.com/file/d/1q0Y0PrJ659FJbgaMGtsYJrnr8mnsJix8/view?usp=drive_link)
+![1](https://github.com/user-attachments/assets/e0e67f3b-61f2-457f-b586-f2ed698f0779)
 Cart abandonment rate peaks around 0.72. It has a slightly left skewed distribution graph. 
 
 51.0% of customers check reviews
