@@ -52,6 +52,8 @@ Each row in `amazon_delivery.csv` corresponds to a unique Amazon order and conta
 
 
 # Data Cleaning 
+We did not use SQL for any of the data cleaning or transformation steps as we found that doing it Python using packages like Pandas, Numpy etc. was sufficient. 
+
 ### For `amazon-purchases.csv`
 The original purchases data had 1.8k categories as it classifies each item using detailed sub-categories. We chose to re-assign them to [Amazon's main product categories](https://www.ecomengine.com/amazon-categories) by asking ChatGPT to match the current sub-categories into a corresponding main category. 
 ![](https://drive.google.com/uc?export=view&id=1XzrEgYf9TDLCxduNGKBRipMTIKzQhgsC)
