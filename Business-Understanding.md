@@ -1,6 +1,6 @@
 # Context
 As our data is from Amazon, our context will be as a data scientist team in Amazon.
-# Customer lifecycle
+# Customer Lifecycle
 What are the stages that most of our customers go through?
 1. Customer Acquisition (Customer registers an account with Amazon)
 2. Conversion to active customer (Customer makes their first purchase)
@@ -9,7 +9,7 @@ What are the stages that most of our customers go through?
 5. Re-engagement of customer to retain him/her (Retention strategies)
 6. Customer stops purchasing for a prolonged period (Customer churned)
 
-# Business problem 
+# Business Problem 
 **How might we maximise profit?**
 1. How should we improve customer value? 
   - (Subgroup A Q1) What are the key factors influencing customer purchasing behavior?
