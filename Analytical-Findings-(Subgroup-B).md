@@ -72,33 +72,7 @@ To improve the efficiency of our supply chain, we can focus on two critical area
 
 In parallel, optimizing the order fulfillment process is essential to reduce delivery times and improve customer satisfaction. This can be achieved by streamlining workflows, leveraging automation, and implementing real-time tracking systems that enhance visibility and responsiveness. By focusing on these areas, we can build a more agile and efficient supply chain that minimizes delays and costs, ultimately supporting faster and more reliable delivery to our customers.
 
-## Models used to determine the importance of various features affecting delivery time
-
-### Linear Regression
-Linear Regression is straightforward, interpretable, and effective for identifying relationships between variables in datasets with a linear trend. It was chosen for predicting continuous variables (e.g., delivery time) where relationships are relatively linear. Linear Regression helps to understand the impact of each feature on the target variable and serves as a good baseline model.
-
-### Decision Tree
-Decision Tree is able to capture non-linear relationships and is effective for handling categorical and continuous variables alike. We selected decision tree model to improve predictive accuracy by capturing complex interactions between features, such as time-based patterns or geographic clusters. Decision Trees offer flexibility and can handle a variety of feature types, allowing us to model more complex patterns in the supply chain data.
-
-### Exclusion of Other Models:
-Models like Random Forests and Neural Networks were not chosen due to their higher complexity and longer training times, which may not be necessary for this problem given the dataset size and objectives.
-
-## Model Training and Evaluation
-We separate the data into training and test sets for evaluating model performance. We used an 80-20 split for training and testing, ensuring that the model learns from a large enough sample while being tested on unseen data.This approach helps prevent overfitting and provides a robust measure of the model’s generalizability.
-
-- Linear Regression: Trained on the full feature set, evaluating the relationship between features and the target variable.
-- Decision Tree: Trained with a depth parameter to avoid overfitting while capturing complex patterns.
-We used evaluation Metrics like Mean Absolute Error (MAE) and Root Mean Squared Error (RMSE) to assess model performance, focusing on error magnitude and variance. MAE and RMSE provide insights into the model's predictive accuracy and reliability, helping us compare models objectively.
-
 ## Conclusion 
-### Results and Interpretation
-- Linear Regression Results: Provided a good baseline but showed limitations in capturing non-linear relationships.
-- Decision Tree Results: Improved accuracy by handling non-linear patterns, especially with features like Distance_km and Order_Pickup_Lag.
-
-Feature Importance (for Decision Tree):
-Identified key features such as Distance_km, Order_Pickup_Lag, and Part_of_Day as strong predictors. Feature importance helps prioritize areas for improvement within the supply chain.
-
-
 ### Importance of features
 1. Agent_Rating:
 Linear Regression: Strong negative effect (higher rating = shorter delivery times).  
