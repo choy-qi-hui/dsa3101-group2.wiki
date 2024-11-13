@@ -336,4 +336,4 @@ By revenue, we see that search engine channel outperforms the other channels, bu
 
 By costs, we see that email channel is extremely cost effective. Therefore, in spite of it having the lowest revenue, it is able to have the highest ROI costs. 
 
-From our results, we propose the following directions for future marketing plans [here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Recommendations#market-strategy-optimisation). 
+From our results, we propose the following directions for future marketing plans [here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Recommendations#market-strategy-optimization). 
