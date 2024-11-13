@@ -1,28 +1,49 @@
 # What are the key factors influencing customer purchasing behavior?
 ## EDA
+The monthly revenue graph shows 
+![month rev](https://github.com/user-attachments/assets/a3c2cfe9-b457-458f-bcb7-4e4882910b6d)
+
+Revenue growth graph for the first 10 months show that 
+![sales](https://github.com/user-attachments/assets/e66cf22e-2fa2-45c0-ae08-9f9064d9da25)
+
+Order value graph shows 
+![order](https://github.com/user-attachments/assets/89d30e94-88a9-4c63-88ea-bde3db0c88df)
+
 65% of customers are Prime Users
 ![1](https://github.com/user-attachments/assets/e0e67f3b-61f2-457f-b586-f2ed698f0779)
+
 Cart abandonment rate peaks around 0.72. It has a slightly left skewed distribution graph. 
+![cart](https://github.com/user-attachments/assets/024734c8-d25a-4173-aff9-d16c309b7467)
 
 51.0% of customers check reviews
+![rev](https://github.com/user-attachments/assets/97876f7f-16d0-495d-b009-293e5b86432e)
 
 89.5% of customers have used free trial 
+![trial](https://github.com/user-attachments/assets/dec6aaee-1949-4d47-9e8c-4a7e500b65cc)
 
 Percentage of discounted items bought peaks around 0.4
+![disc](https://github.com/user-attachments/assets/c3f0226f-1f66-4c23-83d8-92f6de003de5)
 
 Refund rate peaks around 0.2. It has a right skewed distribution graph.
+![refund](https://github.com/user-attachments/assets/e0354204-cc00-4631-a3ab-72b539e86a7a)
 
 Top 3 categories that appear in more than half of customers’ transactions are electronics, “health, household personal care” and “clothing, shoes and jewellery”.
+![cat](https://github.com/user-attachments/assets/e469413f-3056-4265-80d5-d5d5ecd97301)
 
 Number of transactions with customers paying for express shipping peak at around 0.5.
+![express](https://github.com/user-attachments/assets/2f45c0f4-a80e-4f84-9b0b-c5d9691a4081)
 
 All CTC values are right skewed. 
+![ctc](https://github.com/user-attachments/assets/cf0ef2bf-65c7-4057-9ee1-61b57980aae9)
+
+Time in cart is a right skewed distribution and peaks around 10.
+![tic](https://github.com/user-attachments/assets/291e7a3b-ffde-4840-b7e7-c4cf8fab06d1)
 
 Time on page is a right skewed distribution and peaks around 2.
+![top](https://github.com/user-attachments/assets/4b280201-35bb-456f-b5fb-e74fdf60fea1)
 
-Most of our customers who make monthly orders have an average order value of 35 and above
-
-
+Most of our customers who make monthly orders have an average order value of 35 and above.
+![fm](https://github.com/user-attachments/assets/6b1d6c08-e7ec-478c-a4cf-57fff3ca78f0)
 
 ## Customer segments
 In order to improve our performance, enhance customer satisfaction and increase revenue, we need to know our customer base well. Previously, we have identified the following key factors that influence customer purchasing behaviour: 
