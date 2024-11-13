@@ -34,8 +34,8 @@ High potential: Explore optimization of search engine marketing (highest revenue
   - Use dynamic route adjustments based on real-time traffic data.  
   - Group deliveries going to similar areas to reduce the number of trips.  
   Expected Outcome:  
-  - Reduce travel time and fuel costs.  
-  - Improve delivery efficiency for long-distance routes.  
+    - Reduce travel time and fuel costs.  
+    - Improve delivery efficiency for long-distance routes.  
 
 3. Traffic and Weather
   - Adjust Staffing and Delivery Schedules Based on Traffic and Weather  
@@ -43,8 +43,8 @@ High potential: Explore optimization of search engine marketing (highest revenue
   - Increase the number of available agents during peak traffic hours.  
   - Pre-schedule deliveries during off-peak hours where possible to avoid delays.  
   Expected Outcome:  
-  - Minimize delays caused by congestion or weather.  
-  - Reduce idle time for agents during off-peak periods.  
+    - Minimize delays caused by congestion or weather.  
+    - Reduce idle time for agents during off-peak periods.  
 
 4. Pickup Lag
   - Focus on Reducing Pickup Lag Where Possible  
@@ -52,10 +52,10 @@ High potential: Explore optimization of search engine marketing (highest revenue
   - Introduce automated notifications to alert agents when orders are ready for pickup.  
   - Pre-pack orders to minimize waiting time at the store.  
   Expected Outcome:  
-  - Marginal improvements in delivery time.  
-  - Better customer experience by minimizing avoidable delays.  
+    - Marginal improvements in delivery time.  
+    - Better customer experience by minimizing avoidable delays.  
 
 5. Continuous improvements
-  - Monitor Key Metrics and Improve Continuously  
-  - Track metrics such as delivery time, order-pickup lag, agent performance, and on-time delivery rates.  
+    - Monitor Key Metrics and Improve Continuously  
+    - Track metrics such as delivery time, order-pickup lag, agent performance, and on-time delivery rates.  
 
