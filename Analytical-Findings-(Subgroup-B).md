@@ -19,6 +19,10 @@ Our model incorporates advanced techniques to account for factors like holidays,
 
 ## Inventory Optimisation
 
+# 2. What pricing strategies can we implement to maximise revenue?
+
+While the inventory optimisation seeks to minimise costs to help maximise revenue, the other variable in the equation we can manipulate is the price of the products sold to increase our top line. However, it is important to know the consumers' spending behaviour with regards to the products, or we will risk losing more sales as prices increase. This is where the concept of price elasticity of demand comes in to help us price our products at an optimal level that maximises revenue.
+
 ## Dynamic Pricing Model
 Through understanding the price elasticity of the products and how sensitive customers are to the price changes as well as other factors such as the demand for products and competitors' price, this will help us in developing a dynamic pricing model that can maximise revenue. 
 
