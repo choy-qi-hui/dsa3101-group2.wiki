@@ -1,4 +1,4 @@
-Our strategy will focus on optimizing operations, refining marketing, and minimizing churn. This is expected to improve our customer value, reduce costs and retain customers' loyalty to Amazon. By tackling different segments within our e-commerce from product level up to customer level, this approach ensures that our operational efficiency will be capable of supporting our sales, marketing efforts are targeted and data-driven, and customer retention remains high.
+Our strategy will focus on optimizing operations and refining marketing, and minimizing churn. This is expected to improve our customer value, reduce costs and retain customers' loyalty to Amazon. By tackling different segments within our e-commerce from product level up to customer level, this approach ensures that our operational efficiency will be capable of supporting our sales, marketing efforts are targeted and data-driven, and customer retention remains high.
 
 
 # Optimizing our operations efficiency 
