@@ -65,13 +65,13 @@ Most of our customers who make monthly orders have an average order value of 35 
 
 ## Customer segments
 
-By setting thresholds on different metrics we derived from the key factors, we have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, engaged customers, monetarily high value customers and frequency high value customers. Each customer can potentially fall into more than one of these categories (i.e. a customer can be both an indecisive and price sensitive). 
+By setting thresholds on different metrics we measured from the questions, we have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, engaged customers, monetarily high value customers and frequency high value customers. Each customer can potentially fall into more than one of these categories (i.e. a customer can be both an indecisive and price sensitive). 
 
 ### 1. Urgent customers
 Urgent customers are more inclined to pay for express shipping and tend to complete purchases quickly without leaving items in their carts over extended periods of time. About 23% of our customers fall into this category. 
 
 Metrics:
-- paid for express shipping for over half of their orders ('Express Shipping' >= 0.5) 
+- paid for express shipping for over half of their orders ('Express Shipping' == 1) 
 - items in their cart will be checked out within 20 mins on average ('Time in Cart' <= 20)   
 
 We chose to omit Prime members from this category as Prime membership already includes express shipping by default, hence customers would not need to pay additional costs for express shipping. 
