@@ -81,7 +81,8 @@ Group A KPIs
     - Current annual churn rate ~ 4.5%
     - Reducing current churn rate by at least 10% in the following year
   - Revenue growth from marketing channel ads
-    - Increase in revenue generated from marketing channel ads by at least 10% in the next year  
+    - Increase in revenue generated from marketing channel ads by at least 10% in the next year
+
 Group B KPIs
   - Demand forecasting model
     - Predicts sales quantity of product-region combination accurately, with a tolerance range of 2 under-predictions and 5 over-predictions per product-region
