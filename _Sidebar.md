@@ -35,5 +35,3 @@
 [[Lessons Learned]]
 
 [[References]]
-
-[[Appendices]]
