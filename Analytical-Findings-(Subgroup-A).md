@@ -1,9 +1,9 @@
 # What are the key factors influencing customer purchasing behavior?
 ## EDA
-The monthly revenue graph shows 
+The monthly revenue graph shows a general increase from 2018 to 2021 but revenue stagnates after 2021. 
 ![month rev](https://github.com/user-attachments/assets/a3c2cfe9-b457-458f-bcb7-4e4882910b6d)
 
-Revenue growth graph for the first 10 months show that 
+Revenue growth graph for the first 10 months across 2019 to 2022. Note that only the first 10 months are used as there is no data after October 2022. There is a large growth of revenue from 2019 to 2020, probably due to the coronavirus where more people are staying home and purchasing via ecommerce platforms. Revenue growth is negative in 2022. 
 ![sales](https://github.com/user-attachments/assets/e66cf22e-2fa2-45c0-ae08-9f9064d9da25)
 
 65% of customers are Prime Users
@@ -316,7 +316,7 @@ Sales in this date range:
 To analyze the effectiveness of marketing channels, we look at the return on investment which is calculated by:
 
 $$
-\text{ROI} = \frac{\text{Net Profit}}{\text{Cost of Investment}} \times 100
+\text{ROI} = \frac{\text{Revenue}}{\text{Cost of Investment}} \times 100
 $$
 
 A marketing channel with high effectiveness will have high ROI as it maximizes the returns of the platform while minimizing cost. In our research, we look at the following channels: Email, social media, display, search engine and video. Note that the display channel refers to online advertising in the form of banners, images. The video channel refers to online advertising in the form of videos. 
