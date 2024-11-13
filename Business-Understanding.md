@@ -45,6 +45,7 @@ What are the stages that most of our customers go through?
     - How does price elasticity help achieve optimal revenue?
     - What dynamic pricing models can optimise revenue in real-time?
     - How can we implement dynamic pricing strategies that adjust to demand and competition?
+    - What metrics can we use to evaluate the predicted price of our dynamic pricing model?
   - (Subgroup B Q3) How can we improve the efficiency of our supply chain?
     - How reliable are our suppliers in terms of on-time delivery?
     - Which stages in the order fulfillment process experience the most significant delays or bottlenecks?
