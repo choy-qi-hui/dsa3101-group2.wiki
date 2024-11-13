@@ -1,8 +1,13 @@
 # 1. How can we optimise inventory levels to minimise costs while ensuring product availability? 
 
-Our exploratory data analysis (EDA) revealed consistent trends across several key factors: sales tend to peak in the fourth quarter (Q4) of each year across all regions, driven by major holidays (e.g., Thanksgiving, Christmas) and significant shopping days (e.g., Black Friday, Cyber Monday). Interestingly, while all regions experience this Q4 boost, the Southwest region has about half the sales volume compared to other regions.
+Our exploratory data analysis (EDA) revealed consistent trends across several key factors: sales tend to peak in the fourth quarter (Q4) of each year across all regions, driven by major holidays (e.g., Thanksgiving, Christmas) and significant shopping days (e.g., Black Friday, Cyber Monday). 
+![image](https://github.com/user-attachments/assets/32cfdf0f-92a6-4b94-bf87-742e25829efb)
+
+Interestingly, while all regions experience this Q4 boost, the Southwest region has about half the sales volume compared to other regions.
+![image](https://github.com/user-attachments/assets/d4d20331-1d53-4fd5-b881-b27d8854bf4c)
 
 When examining the top five product categories — Clothing, Shoes & Jewellery, Electronics, Grocery, Health, Household & Personal Care, and Home — we observed a notable surge in Grocery sales starting in Q4 2019, along with significant increases in Health, Household & Personal Care, and Home categories. This trend aligns with the heightened demand for home essentials during the COVID-19 pandemic.
+![image](https://github.com/user-attachments/assets/ae8c17b8-6b25-43c3-aac1-d1b506fb34d6)
 
 These findings highlight that sales are heavily influenced by quarter, region, and category. In response, our demand forecasting model, based on the Prophet model, integrates these factors by accounting for quarterly seasonality, region, and category-specific trends. This approach enables us to more accurately predict sales for each product-region combination.
 
