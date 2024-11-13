@@ -38,10 +38,37 @@ For example, members can only be upgraded to Silver if they spend above $150 per
 For Basic Prime members, they will still retain access to all current available benefits for Prime members. As for Silver members, possible rewards include exclusive Birthday discounts and monthly store credits of $10 to participating stores. Gold members will be eligible for all perks from tiers below it, and will have early access to sale promotions which can guarantee them availability of items, as well as access to free Same-Day delivery without having to hit the minimum spend threshold. 
 
 
-### For Impatient customers 
+### For Impulsive customers 
 
 We want these customers to continue checking out their carts fast and make quick impulse purchases, but not ask for refunds as often. 
 87% of impulsive customers are also easily engaged by ads -> Display more popup ads for impulsive customers, especially those with countdown timers that alert them of limited time deals that are ending soon to invoke a sense of urgency in them and encourage them to checkout these products asap before the timer runs out on the deals
 Amazon US currently only accepts Apple Pay, Visa Checkout and Masterpass -> Most popular mobile wallets in North America as of 2024 are Apple Pay, Google Pay and Paypal. Of the 3, Amazon currently only offers support for Apple pay. By expanding support to other mobile wallet options like Paypal and Google Pay which reduces the time-consuming steps in the payment procedure, it offers a more seamless checkout process for impulsive buyers to act on their buying instinct. Customers incentivised to check out their carts more easily because of the hassle-free payment process. 
 
 Reduce refund window: currently Amazon has a relatively long 30-day refund window, can shrink to a medium-length refund window of 2 weeks to allow enough time for customers to inspect item but keeps refunds limited to genuine issues, rather than post-purchase regret
+
+# Improving customer retention rate
+
+### For indecisive customers (Next highest churn rate customer category with 23% churn rate)
+
+The reason why indecisive customers use Amazon could be the convenience of comparing multiple products at once or comparing different versions of the same product.
+
+A possible reason for high churn rate from this customer category is due to Amazon having a widespread of products to view and compare, leading to unending comparisons and too many choices to decide on what to buy, resulting in inactivity.
+
+To reduce churning of these group of customers, we should "make" the decision for them and tell them "you should buy this". We can identify the product to suggest to them by using personalised product recommendation.
+
+1. we want to identify products that are similar to products they have queued into cart by using cosine similarity and recommend to them the product they will most likely buy. 
+2. Market basket analysis will be used to identify what product they will most likely buy based on past transaction history of all our customers.
+3. With the recommendation algorithm implemented, we are able to reduce the churn rate of our indecisive customers by helping them form their decisions faster.
+
+### For impulsive customers (Big customer base of 36% and 13% churn rate)
+
+The reason why impulsive customers use Amazon could be the instant gratification they get from the impulsive purchases.
+
+This could lead to them regretting their purchases and refunding it afterwards, reducing future impulsive purchase behaviour and stops using Amazon.
+
+We want to support this impulsive purchasing behaviour while at the same time ensure that our customers purchase the right items that would not result in a refund.
+
+We can start by collecting open ended text about reasons on why our impulsive customers refund the items.
+After data collection, we can use thematic and sentiment analysis to pick out features on what are some common trends across reasons for refunding.
+Depending on the reasons, we can apply fixes to eradicate the issues.
+
