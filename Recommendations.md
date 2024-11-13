@@ -53,12 +53,14 @@ High potential: Explore optimization of search engine marketing (highest revenue
       - Reduce idle time for agents during off-peak periods.  
 
 4. Pickup Lag
-  - Focus on Reducing Pickup Lag Where Possible  
-  - Streamline the pickup process by ensuring agents arrive at the store on time.  
-  - Introduce automated notifications to alert agents when orders are ready for pickup.  
-  - Pre-pack orders to minimize waiting time at the store.  
-  Expected Outcome:  
-    - Marginal improvements in delivery time.  
+  - **Objective:** Reduce the time agents spend waiting during pickups to improve delivery speed and customer satisfaction.
+  - **Implementation:**
+    - Pre-pack orders to minimize waiting time at the store.  
+    - Introduce automated notifications to alert agents when orders are ready for pickup. 
+    - Streamline the pickup process by ensuring agents arrive at the store on time.  
+    - Focus on Reducing Pickup Lag Where Possible
+  - **Expected Outcome:**  
+      - Marginal improvements in delivery time.  
     - Better customer experience by minimizing avoidable delays.  
 
 5. Continuous improvements
