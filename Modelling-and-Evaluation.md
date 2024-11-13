@@ -1,14 +1,4 @@
-do yall want to ans the following for each of ur own indiv models? (@grp B) 
-- Modelling techniques
-- Model selection criteria
-- Detailed description of the chosen model(s)
-- Model performance metrics and interpretation
-
-- Evaluation of model performance against business objectives
-- Limitations of the current approach
-- Suggestions for model improvements
-
-## Demand Forecasting Model
+# Demand Forecasting Model
 The selection of the model for demand forecasting was driven by several critical factors:
 1. Handling of Time Series Data: The model must be capable of capturing temporal patterns and trends in the sales data.
 2. Handling of Seasonality: Our exploratory data analysis (EDA) revealed clear seasonal trends, especially during peak periods like Q4, which must be accounted for in the model.
@@ -55,7 +45,7 @@ Despite the model's strengths, there are some limitations:
 
 In conclusion, while Prophet performs well for our demand forecasting needs, incorporating additional features and experimenting with hybrid modeling techniques could lead to even more accurate and robust predictions, further optimizing inventory management and sales strategies.
 
-## Inventory Optimisation Algorithm
+# Inventory Optimisation Algorithm
 ### Algorithm considerations
 Fundamentally, the algorithm has various goals that it should try and achieve to achieve optimal inventory levels. These are namely to minimise:
 
@@ -153,7 +143,7 @@ Instead of a single holding cost rate, we could also try applying variable rates
 We could potentially differentiate between products in different lifecycle stages (e.g., new launches, growing, mature, declining) to adjust demand forecasts accordingly. Techniques like clustering or time-series decomposition could identify patterns specific to each stage.
 
 
-## Price elasticity
+# Price elasticity
 Price elasticity of demand (PED) measures the degree of responsiveness of quantity demanded of a good to changes in its own price. Generally, elasticity values are negative, indicating that percentage change of price and quantity are inversely related.
 
 $$
