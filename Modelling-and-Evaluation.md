@@ -132,3 +132,16 @@ Thus, we used the mean price per quarter to calculate price change, and the sum 
 However, certain factors may cause elasticity values to be impossibly high or low (i.e. over a million in absolute value). This could be because of extremely small mean price changes, resulting in an extremely small denominator in the calculation. Another factor could be reporting bias, where the sample of responders have unusual spending behaviour that is not representative of the population, resulting in large changes in quantities purchased.
 
 Due to these reasons, we eliminated the elasticity values that are less than the 5th percentile and more than the 95th percentile to have a more representative dataset when analysing the trends.
+
+## Dynamic Pricing Model
+There are various machine learning techniques that can be implemented in developing a dynamic pricing model:
+- Gradient Boosting: An ensemble of decision trees sequentially, where each new tree corrects the errors made by the previous ones, optimising for better predictive accuracy.
+- Random Forest: An ensemble learning algorithm that constructs a collection of decision trees and combines their predictions to improve accuracy and reduce overfitting.
+- Neural Networks: Consists of interconnected layers of nodes that process data, learn patterns, and make predictions or decisions through training on large datasets.
+
+Preliminary research on the various machine learning techniques above on dynamic pricing models shows that the Gradient Boosting Machines (GBM) emerges as the best performing model due to its ability to capture complex relationships and provide accurate predictions, achieving a low MSE of 0.012 and a high R2 score of 0.92 on the validation set. (DOI: [10.1109/ICICS60529.2023.10330541]) 
+
+<description of model>
+<model perform and accuracy>
+<model evaluation>
+<limitations and improvements>
