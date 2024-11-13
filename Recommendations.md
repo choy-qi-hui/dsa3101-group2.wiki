@@ -1,9 +1,8 @@
-- Prioritized list of recommendations
-- Implementation roadmap
-- Expected impact of each recommendation
+Our strategy will focus on optimizing operations, refining marketing, and minimizing churn. This is expected to improve our customer value, reduce costs and retain customers' loyalty to Amazon. By tackling different segments within our e-commerce from product level up to customer level, this approach ensures that our operational efficiency will be capable of supporting our sales, marketing efforts are targeted and data-driven, and customer retention remains high.
 
 
-# Improving customer value through operations management 
+# Optimizing our operations efficiency 
+With more efficient operations, we expect to drive sales and customer satisfaction. 
 
 Recommendations for: 
 Demand forecast 
@@ -12,12 +11,16 @@ Price elasticity of products
 + link to cust segments
 
 
-# Market strategy optimisation
-Targeted: Use preferred channel for more engaged customers
-Cost effective: Use cost effective email marketing for less engaged customers 
-High potential: Explore optimization of search engine marketing (highest revenue channel) to reduce cost 
+# Market strategy optimization
+We want to focus on targeted, cost effective and high potential marketing. 
+1. Targeted marketing refers to marketing via the preferred channel of more engaged customers. 
+2. Cost effective marketing refers to marketing via the most cost effective platform of email channel for less engaged customers whom we do not have information regarding their preferred channel.
+3. High potential marketing refers to working on optimizing cost effectiveness of our high potential search engine channel. In particular, high potential marketing can be broken down into short term and long term plans. 
+    - High potential marketing short term plan includes further investigating the click rate on our search engines. We can consider surveys to find out the reason behind conversion or the lack thereof, for instance: Asking the customer for the reason behind clicking on the ad but not purchasing the item. 
+    - High potential marketing long term plan includes tracking search engine marketing costs and allocate our marketing budget respectively should the costs of search engine marketing decrease. On top of that, we will work on optimizing our search engine marketing to reduce cost through methods like keyword optimization. Keyword optimization would entail refining our keyword strategy to focus on high converting and low cost keywords. We should also work on negative keywords to identify irrelevant keywords for which the ads will not be shown, reducing unnecessary cost. 
 
-# Minimising churn 
+# Minimizing churn for different customer segments
+
 
 
 
