@@ -30,7 +30,7 @@ The dataset was first aggregated to calculate total monthly sales ("Quantity") b
 
 For initial predictions, we reduced the dataset size by focusing on the top 100 products from the top 5 categories based on sales volume. The dataset was then split into training and testing subsets, with the testing set consisting of products sold in October 2022—the last available month in the dataset.
 
-Prophet was then fitted for each product-region combination, incorporating Q4 seasonality using the parameter `yearly_seasonality=True` and the function `add_seasonality`. To expedite the modeling process, parallel processing was employed to run multiple Prophet models simultaneously, and the resulting forecasts were combined into a final dataframe for comparison with actual sales data.
+Prophet was then fitted for each product-region combination, incorporating Q4 seasonality using the parameter `yearly_seasonality=True` and the function `add_seasonality`. To expedite the modelling process, parallel processing was employed to run multiple Prophet models simultaneously, and the resulting forecasts were combined into a final dataframe for comparison with actual sales data.
 
 To ensure that predictions align with real-world sales, the forecasted values were rounded to the nearest whole number, as product sales are inherently discrete. The predictions were then grouped by product-region combination to facilitate comparison with actual sales for model evaluation.
 
