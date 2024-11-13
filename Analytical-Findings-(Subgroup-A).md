@@ -366,8 +366,21 @@ In conclusion, Black Friday and Cyber Monday sales are the most effective retent
 
 #### 4. Trends on discount usage
  
+Offering discounts alone does not provide sufficient insight, so we wanted to explore this aspect further. Discounts can vary widely, and this variation in types of discounts undoubtedly influences customer purchasing decisions. We aimed to compare both the quantity and quality of discounts (e.g. 15% versus 50% discount) on regular non-event days versus large event sales days to determine whether this factor also impacts customer retention rates.  For the large event sales dates, we will be using Amazon Prime Days and Black Friday and Cyber Monday sales.  
 
+These are the results for event days for quantity of discounts utilized:
+![image](https://github.com/user-attachments/assets/b467ee48-1e50-4977-a2d2-0dde59b43295)
 
+These are the results for non-event days for quantity of discounts utilized:
+![image](https://github.com/user-attachments/assets/bacc5712-c05d-44fa-9c7c-bfabba181b8d)
+
+These are the results for the discount distribution for event days:
+![image](https://github.com/user-attachments/assets/79c394be-4217-4b0a-a237-42ccb28f3c8c)
+
+These are the results for the discount distribution for non-event days:
+![image](https://github.com/user-attachments/assets/0f0c3067-7294-4412-93f8-d91d963915c0)
+
+From 
 
 # What are the most effective marketing channels and campaigns? 
 To analyze the effectiveness of marketing channels, we look at the return on investment which is calculated by:
