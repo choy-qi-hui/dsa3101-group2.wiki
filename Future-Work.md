@@ -39,3 +39,9 @@ For Basic Prime members, they will still retain access to all current available 
 
 
 ### For Impatient customers 
+
+We want these customers to continue checking out their carts fast and make quick impulse purchases, but not ask for refunds as often. 
+87% of impulsive customers are also easily engaged by ads -> Display more popup ads for impulsive customers, especially those with countdown timers that alert them of limited time deals that are ending soon to invoke a sense of urgency in them and encourage them to checkout these products asap before the timer runs out on the deals
+Amazon US currently only accepts Apple Pay, Visa Checkout and Masterpass -> Most popular mobile wallets in North America as of 2024 are Apple Pay, Google Pay and Paypal. Of the 3, Amazon currently only offers support for Apple pay. By expanding support to other mobile wallet options like Paypal and Google Pay which reduces the time-consuming steps in the payment procedure, it offers a more seamless checkout process for impulsive buyers to act on their buying instinct. Customers incentivised to check out their carts more easily because of the hassle-free payment process. 
+
+Reduce refund window: currently Amazon has a relatively long 30-day refund window, can shrink to a medium-length refund window of 2 weeks to allow enough time for customers to inspect item but keeps refunds limited to genuine issues, rather than post-purchase regret
