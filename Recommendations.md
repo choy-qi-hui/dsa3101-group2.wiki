@@ -31,7 +31,7 @@ High potential: Explore optimization of search engine marketing (highest revenue
     - Improve customer satisfaction by reducing delays.  
     - Ensure faster delivery for high-priority orders.  
 
-**2. Distance**
+### 2. Distance
   - **Objective:** Optimize routes for efficient long-distance deliveries.
   - **Implementation:**
     - Use route optimization tools (e.g., Google Maps API, GPS tracking) to minimize travel distances.  
@@ -41,7 +41,7 @@ High potential: Explore optimization of search engine marketing (highest revenue
     - Reduce travel time and fuel costs.  
     - Improve delivery efficiency for long-distance routes.  
 
-**3. Traffic and Weather**
+### 3. Traffic and Weather
   - **Objective:** To minimize delays caused by traffic congestion or adverse weather conditions
   - **Implementation:**
     - Adjust Staffing and Delivery Schedules Based on Traffic and Weather  
@@ -52,7 +52,7 @@ High potential: Explore optimization of search engine marketing (highest revenue
     - Minimize delays caused by congestion or weather.  
     - Reduce idle time for agents during off-peak periods.  
 
-**4. Pickup Lag**
+### 4. Pickup Lag
   - **Objective:** Reduce the time agents spend waiting during pickups to improve delivery speed and customer satisfaction.
   - **Implementation:**
     - Pre-pack orders to minimize waiting time at the store.  
@@ -63,7 +63,7 @@ High potential: Explore optimization of search engine marketing (highest revenue
     - Marginal improvements in delivery time.  
     - Better customer experience by minimizing avoidable delays.  
 
-**5. Continuous improvements**
+### 5. Continuous improvements
   - **Objective:** Regularly monitor and refine processes to achieve ongoing performance enhancements.
   - **Implementation:**
     - Monitor Key Metrics and Improve Continuously  
