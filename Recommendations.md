@@ -5,6 +5,7 @@ Our strategy will focus on optimizing operations, refining marketing and improvi
 
 ## Optimization Strategies in Supplier Performance & Delivery Time
 ### 1. Agent Rating
+![](https://drive.google.com/uc?export=view&id=1A8F3iPhGyitnaYyZUcrp6oQjP0724k7W)
   - **Objective:** Prioritize high-rated agents for critical deliveries.
   - **Implementation:**
     - Assign High-Rated Agents to Priority Deliveries
@@ -15,6 +16,7 @@ Our strategy will focus on optimizing operations, refining marketing and improvi
     - Ensure faster delivery for high-priority orders.  
 
 ### 2. Distance
+![](https://drive.google.com/uc?export=view&id=1dpTRMT75mhoThiivqn8_OA222dlwAdAk)
   - **Objective:** Optimize routes for efficient long-distance deliveries.
   - **Implementation:**
     - Use route optimization tools (e.g., Google Maps API, GPS tracking) to minimize travel distances.  
@@ -25,6 +27,10 @@ Our strategy will focus on optimizing operations, refining marketing and improvi
     - Improve delivery efficiency for long-distance routes.  
 
 ### 3. Traffic and Weather
+![](https://drive.google.com/uc?export=view&id=1yFdfiXG7W8iUTHTwJEwlFn6x-TQ0mqr6)
+![](https://drive.google.com/uc?export=view&id=1XgjCB0m5Xs415N12HbYqD1GEp1ZniwS_)
+![](https://drive.google.com/uc?export=view&id=1uz8_QzePpHoGFH2idJ85ltzcQwXqclqC)
+
   - **Objective:** To minimize delays caused by traffic congestion or adverse weather conditions
   - **Implementation:**
     - Adjust Staffing and Delivery Schedules Based on Traffic and Weather  
