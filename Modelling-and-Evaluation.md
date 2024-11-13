@@ -21,6 +21,15 @@ The main models we considered were Random Forest, Gradient Boosting Machine (GBM
 3. Prophet is relatively easy to use, requiring minimal parameter tuning and offering straightforward interpretability. It provides a clear breakdown of the trend, seasonal components, and holiday effects, which helps when explaining the model's behaviour and forecasting outcomes to business stakeholders. Random Forest and GBM are more complex and can be harder to interpret, especially when working with large datasets, as these models are still considered more of a "black box" compared to Prophet, which can be a challenge in a business context where clear explanations are needed.
 4. Prophet is designed to scale easily across many time series (such as product-region combination), and it can be run efficiently even with large datasets, especially when forecasting for multiple products and regions in parallel. Random Forest and GBM models may not scale as efficiently for large numbers of time series or may require more computation resources for training and prediction, particularly when there are a large number of product-region combinations.
 
+The data used in the model is first aggregated to get the total sales by month, product, region and category as the "Quantity" column. "ds" column is created from "Year-Month" and "Quantity" column is renamed to "y" to ensure compatibility for the Prophet model. 
+To reduce the dataset size for preliminary predictions, only the top 100 products from the top 5 categories are included in the dataset to be fitted into the Prophet model.
+For the purposes of model evaluation, the dataset is split into training and testing, with the testing dataset being only products sold in October 2022, the last month of data available in our dataset. The model is then fitted for each product-region combination, and Q4 seasonality is accounted for in the model with the parameter `yearly_seasonality=True` and the function `add_seasonality`. Parallel processing is done to run the Prophet models to make the process more efficient, and the final predictions are added into a new dataframe for comparison against the actual sales quantities.
+The predicted values are rounded off to the nearest whole number since quantities should be in whole numbers, and the predicted values for each product-region combination per month are grouped together for both the actual and predicted sale quantities for evaluation. 
+
+Mean Under-Forecasting Error (MUFE) and Mean Over-Forecasting Model (MOFE) are used as the evaluation metrics, as it penalises if the Demand Forecasting Model under/over-forecasts. This is important in the context of demand forecasting as under-forecasting would result in unwanted stockouts, while over-forecasting will incur storage costs and wastage.
+The model performs well for both metrics, with an under-forecast of less than 2 and an over-forecast of less than 6, when outliers are removed, as some products are only sold in large quantities and would thus skew the mean values. 
+
+
 
 ## Inventory Optimisation Algorithm
 ### Algorithm considerations
