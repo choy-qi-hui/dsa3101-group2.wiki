@@ -1,9 +1,9 @@
 [[Home]]
 
 [[Business Understanding]]
-- [Business problem](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#business-problem)
-- [Key stakeholders](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#key-stakeholders)
-- [Success criteria](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#success-criteria)
+- [Business Problem](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#business-problem)
+- [Key Stakeholders](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#key-stakeholders)
+- [Success Criteria](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#success-criteria)
 
 [[Data Understanding and Data Preparation]]
 - [Data Sources and Collection methods](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Data-Understanding-and-Data-Preparation#data-sources-and-collection-methods)
