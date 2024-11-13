@@ -10,7 +10,7 @@ To increase the number of short-distance deliveries by clustering, the goal is t
 **Best For:** A large number of delivery points and want a fixed number of clusters.  
 **How It Works:** K-Means groups data points into a predefined number of clusters by minimizing the distance between points within each cluster.  
 **Advantages:** Fast and efficient, works well if delivery points are spread out in a way that allows natural grouping.  
-**Drawbacks:** Required to specify the number of clusters beforehand. Not ideal for clusters of varying density or irregularly shaped clusters.
+**Drawbacks:** Required to specify the number of clusters beforehand. Not ideal for clusters of varying density or irregularly shaped clusters.  
 **Columns Needed:**  
 Latitude and Longitude: For geospatial clustering.  
 Distance (optional): If you want to prioritize clustering by approximate delivery distance rather than exact location.  
