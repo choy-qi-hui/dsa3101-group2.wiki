@@ -373,6 +373,8 @@ With a high 93.43% of purchases being from Prime members during Amazon Prime Day
  
 Offering discounts alone does not provide sufficient insight, so we wanted to explore this aspect further. Discounts can vary widely, and this variation in types of discounts undoubtedly influences customer purchasing decisions. We aimed to compare both the quantity and quality of discounts (e.g. 15% versus 50% discount) on regular non-event days versus large event sales days to determine whether this factor also impacts customer retention rates.  For the large event sales dates, we will be using Amazon Prime Days and Black Friday and Cyber Monday sales.  
 
+Note: The percentages inside the pie chart are the proportions, while the percentages outside the pie chart are the discount amounts (e.g. 20% discount)  
+
 These are the results for event days for quantity of discounts utilized:  
 ![image](https://github.com/user-attachments/assets/b467ee48-1e50-4977-a2d2-0dde59b43295)
 
@@ -387,9 +389,22 @@ These are the results for the discount distribution for non-event days:
 
 From the results, it is shown that event days have greater quantity of purchases using discounts, and typically feature larger discounts such as 40% off compared to the usual no discount or 5% discount on regular non-event days. This is not surprising as these larger discounts will make purchasing items more attractive to customers, who will have a stronger incentive to purchase an item. There is a perceived value of a larger discount where customers feel like they are getting more for their money. Hence, with the combination of increased sense of value of purchasing with higher discounts and the fact that these sales are time-limited, drives customers to purchase more during sales events.  
 
+**In final conclusion**, the retention strategy of having sales events, particularly large events such as Black Friday and Cyber Monday is an effective strategy that encourages customers to maintain their shopping habits and behaviors with Amazon.  
+
+### Amazon Prime Membership  
+#### 1. Amazon Prime Membership trial usage and continuation rate  
+
+The next retention strategy would be the use of Amazon Prime Membership trial. Customers who take up this trial are more likely to stay active on Amazon so as to fully utilize the perks of the membership, such as free shipping, exclusive deals, and access to streaming services. By experiencing these benefits, the main goal is for the customer to become more invested in Amazon services and develop a habit of shopping on the platform. Ideally, this convinces customers to convert to full prime membership after the trial period ends and reinforce their shopping behavior and habits.   
+
+We intend to check how effective this retention strategy is by analyzing the Prime continuation rate after trial. In this dataset, we assume that all free trial periods have ended for all customers. From the results, it was found that there was a Prime continuation rate of 72.63%, which is a relatively high rate of full membership conversions. 
+
+**In final conclusion**, the retention strategy of offering free trial for Amazon Prime membership is an effective strategy that encourages customers to increase or maintain their shopping behaviors on the platform.  
+
 
 
 # What are the most effective marketing channels and campaigns? 
+
+## Marketing Channels
 To analyze the effectiveness of marketing channels, we look at the return on investment which is calculated by:
 
 $$
@@ -406,7 +421,7 @@ The cost of the channels in ascending order: Email, social media, display, video
 
 ![cost graph](https://github.com/user-attachments/assets/267f2c84-313f-4ce5-a88a-ddeafa259800)
 
-The revenue of the channels in ascending order: Email, social media, display, video, search engine
+The revenue of the channels in ascending order: Email, social media, display, video, search engine  
 ![rev graph](https://github.com/user-attachments/assets/2f311db4-8fed-4fb5-9261-e7f62de04fe4)
 
 By revenue, we see that search engine channel outperforms the other channels, but due to its high costs, search engine channel does not have high ROI. If it is possible to reduce the costs associated with search engine channel, we believe it has the potential to significantly increase ROI. 
@@ -414,3 +429,26 @@ By revenue, we see that search engine channel outperforms the other channels, bu
 By costs, we see that email channel is extremely cost effective. Therefore, in spite of it having the lowest revenue, it is able to have the highest ROI costs. 
 
 From our results, we propose the following directions for future marketing plans [here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Recommendations#market-strategy-optimization). 
+
+## Marketing Campaigns  
+
+For marketing campaigns, we will analyze the monetary amount earned from campaigns, visualized through a total purchase amount over a time series graph. We will be focusing on year 2021. 
+
+**January to April 2021**  
+![image](https://github.com/user-attachments/assets/7f79b198-c6df-47ce-b7b4-4eacb39abb06)
+
+
+**May to August 2021**  
+![image](https://github.com/user-attachments/assets/ea22d558-1680-4500-be05-5b18e6f7902c)
+
+
+**September to December 2021**  
+![image](https://github.com/user-attachments/assets/570cdd9e-9ec1-492e-af6b-fdcab620f042)
+
+
+From the graph, we can tell that the total monetary purchase amounts closely mirror those for the number of purchases. While there was concern that a high number of purchases might involve very small monetary amounts, the data indicates that this is not the case.
+
+It can be concluded that Amazon Prime Day and the Black Friday and Cyber Monday promotional campaigns have the most significant positive impact on sales. This is evident from the spikes in total purchase amounts during these two sales periods, further validated by the increase in the number of sales transactions shown in the section on retention strategies.  
+
+
+
