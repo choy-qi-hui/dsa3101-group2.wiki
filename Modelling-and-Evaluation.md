@@ -1,5 +1,5 @@
 do yall want to ans the following for each of ur own indiv models? (@grp B) 
-- Modeling techniques
+- Modelling techniques
 - Model selection criteria
 - Detailed description of the chosen model(s)
 - Model performance metrics and interpretation
@@ -7,6 +7,20 @@ do yall want to ans the following for each of ur own indiv models? (@grp B)
 - Evaluation of model performance against business objectives
 - Limitations of the current approach
 - Suggestions for model improvements
+
+## Demand Forecasting Model
+When choosing the model that can be used as a basis for the demand forecasting model, these were the main considerations:
+1. Handling of time series data 
+2. Handling of seasonality - from our EDA (refer to the Analytical Findings section), there are seasonality trends present for sales, which the chosen model has to account for.
+3. Ease of use and interpretability - the chosen model has to be easy to understand how predictions are made from it, such as what parameters are tuned, as well as how the results can be easily explained to business stakeholders.
+4. Scalability and efficiency - the chosen model has to be able to run efficiently with large dataset, especially as it needs to forecast for multiple product-region combinations in parallel.
+
+The main models we considered were Random Forest, Gradient Boosting Machine (GBM) and Prophet, with Prophet being the final chosen model, as it is satisfies all 4 conditions mentioned above:
+1. Prophet is specifically designed for time series forecasting, making it particularly suited for this task. It has built-in capabilities to handle trends, seasonality (e.g., quarterly),  which are crucial for accurately modelling sales data. On the other hand, Random Forest and GBM are general-purpose machine learning models, and while they can be applied to time series forecasting, they do not natively account for the seasonality inherent in time series data. Significant pre-processing (e.g., creating lag features, seasonality indicators) are required to capture such patterns.
+2. Prophet automatically handles different types of seasonality and allows for custom seasonal effects, which is vital for accurately modelling demand during peak periods like the peak holiday season in Q4 identified in our EDA. Random Forest and GBM can capture some seasonality if manual features are created (like months or quarters), but they do not explicitly model seasonality and holidays. Without proper feature engineering, these models might miss important patterns that affect sales, particularly during peak seasons like Q4.
+3. Prophet is relatively easy to use, requiring minimal parameter tuning and offering straightforward interpretability. It provides a clear breakdown of the trend, seasonal components, and holiday effects, which helps when explaining the model's behaviour and forecasting outcomes to business stakeholders. Random Forest and GBM are more complex and can be harder to interpret, especially when working with large datasets, as these models are still considered more of a "black box" compared to Prophet, which can be a challenge in a business context where clear explanations are needed.
+4. Prophet is designed to scale easily across many time series (such as product-region combination), and it can be run efficiently even with large datasets, especially when forecasting for multiple products and regions in parallel. Random Forest and GBM models may not scale as efficiently for large numbers of time series or may require more computation resources for training and prediction, particularly when there are a large number of product-region combinations.
+
 
 ## Inventory Optimisation Algorithm
 ### Algorithm considerations
