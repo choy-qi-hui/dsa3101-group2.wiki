@@ -21,10 +21,12 @@ High potential: Explore optimization of search engine marketing (highest revenue
 
 # Optimization Strategies in Supplier Performance & Delivery Time
 **1. Agent Rating**
-  - Assign High-Rated Agents to Priority Deliveries
-  - Assign high-rated agents to time-sensitive or high-priority deliveries.  
-  - Use a performance-based allocation system to ensure critical deliveries are handled by top-performing agents.  
-  Expected Outcome:  
+  -**Objective:** Prioritize high-rated agents for critical deliveries.
+  -**Implementation:**
+    - Assign High-Rated Agents to Priority Deliveries
+    - Assign high-rated agents to time-sensitive or high-priority deliveries.  
+    - Use a performance-based allocation system to ensure critical deliveries are handled by top-performing agents.  
+  -**Expected Outcome:**  
   - Improve customer satisfaction by reducing delays.  
   - Ensure faster delivery for high-priority orders.  
 
