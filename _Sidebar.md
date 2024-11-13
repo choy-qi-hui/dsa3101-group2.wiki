@@ -5,6 +5,8 @@
 - [Key Stakeholders](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#key-stakeholders)
 - [Success Criteria](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Business-Understanding#success-criteria)
 
+[[Industry Analysis and Competitor Landscape]]
+
 [[Data Understanding and Data Preparation]]
 - [Data Sources and Collection methods](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Data-Understanding-and-Data-Preparation#data-sources-and-collection-methods)
 - [Data Cleaning](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Data-Understanding-and-Data-Preparation#data-cleaning)
@@ -29,6 +31,8 @@
 - [Improve Supply Chain Efficiency](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Analytical-Findings-(Subgroup-B)#3-how-can-we-improve-the-efficiency-of-our-supply-chain)
 
 [[Recommendations]]
+
+[[Ethical Considerations and Impact]]
 
 [[Future Work]]
 
