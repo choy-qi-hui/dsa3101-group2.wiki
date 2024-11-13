@@ -68,7 +68,7 @@ The model will consider existing factors and predict the optimal price for each 
 
 # 3. How can we improve the efficiency of our supply chain? 
 
-To improve the efficiency of our supply chain, we can focus on two critical areas: analyzing supplier performance and optimizing order fulfillment processes. By closely monitoring supplier performance, we can identify and address bottlenecks that may slow down our supply chain. This involves evaluating lead times, on-time delivery rates, and the quality consistency from each supplier to ensure a steady and reliable flow of materials.
+To improve the efficiency of our supply chain, we can focus on two critical areas: analyzing supplier performance and optimizing order fulfillment processes. By closely monitoring supplier performance, we can identify and address [bottlenecks](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Modelling-and-Evaluation#models-used-to-determine-the-importance-of-various-features-affecting-delivery-time) that may slow down our supply chain. This involves evaluating lead times, on-time delivery rates, and the quality consistency from each supplier to ensure a steady and reliable flow of materials.
 
 In parallel, optimizing the order fulfillment process is essential to reduce delivery times and improve customer satisfaction. This can be achieved by streamlining workflows, leveraging automation, and implementing real-time tracking systems that enhance visibility and responsiveness. By focusing on these areas, we can build a more agile and efficient supply chain that minimizes delays and costs, ultimately supporting faster and more reliable delivery to our customers.
 
