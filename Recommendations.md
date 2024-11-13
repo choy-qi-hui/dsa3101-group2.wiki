@@ -12,14 +12,19 @@ Price elasticity of products
 + link to cust segments
 
 
-# Market strategy optimization
+# Market strategy optimisation
 Targeted: Use preferred channel for more engaged customers
 Cost effective: Use cost effective email marketing for less engaged customers 
 High potential: Explore optimization of search engine marketing (highest revenue channel) to reduce cost 
 
-# Minimizing churn 
+# Minimising churn 
 
-# Optimization Strategies in Supplier Performance & Delivery Time
+
+
+# Inventory Optimisation
+
+
+# Optimisation Strategies in Supplier Performance & Delivery Time
 ### 1. Agent Rating
   - **Objective:** Prioritize high-rated agents for critical deliveries.
   - **Implementation:**
