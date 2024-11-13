@@ -178,6 +178,9 @@ For clarity and better plot visibility, the number of purchases was split by:
 - September to December  
 
 **January to April**  
+
+![image](https://github.com/user-attachments/assets/4310f236-803d-46aa-9248-ca65212f0dd3)
+
 Sales in this date range:  
 1 Jan: New Year's Day  
 3 - 13 Feb: Super Bowl  
@@ -227,6 +230,9 @@ National Puppy Day: Pet supplies and accessory items
 
 
 **May to August**  
+
+![image](https://github.com/user-attachments/assets/78ac2d5d-899e-4528-a0cf-345963a60b25)
+
 Sales in this date range:  
 5 May: Cinco de Mayo  
 8 - 13 May: Mother's Day  
@@ -276,6 +282,9 @@ Sales in this date range:
 
 
 **September to December**  
+
+![image](https://github.com/user-attachments/assets/4a857fd9-b060-428b-9384-b04926446b14)
+
 Sales in this date range:  
 1 Sep: Labor Day  
 11 - 12 Oct: Amazon Prime Early Access Sale 2022 (Prime Big Deals Days)  
