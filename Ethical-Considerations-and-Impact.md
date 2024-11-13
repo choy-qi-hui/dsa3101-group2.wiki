@@ -1,0 +1,2 @@
+- Detailed ethical analysis
+- Comprehensive discussion on social and economic impact
