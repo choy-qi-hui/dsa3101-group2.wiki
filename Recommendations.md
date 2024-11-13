@@ -1,16 +1,9 @@
-Our strategy will focus on optimizing operations and refining marketing, and minimizing churn. This is expected to improve our customer value, reduce costs and retain customers' loyalty to Amazon. By tackling different segments within our e-commerce from product level up to customer level, this approach ensures that our operational efficiency will be capable of supporting our sales, marketing efforts are targeted and data-driven, and customer retention remains high.
+Our strategy will focus on optimizing operations, refining marketing and improving customer value. This is expected to improve our profits, reduce costs and retain customers' loyalty to Amazon. By tackling different segments within our e-commerce from product level up to customer level, this approach ensures that our operational efficiency will be capable of supporting our sales, marketing efforts are targeted and data-driven, and customer retention remains high.
 
 
 # Optimizing our operations efficiency 
-With more efficient operations, we expect to drive sales and customer satisfaction. 
 
-Recommendations for: 
-Demand forecast 
-Optimising inventory levels
-Price elasticity of products 
-+ link to cust segments
-
-## Optimisation Strategies in Supplier Performance & Delivery Time
+## Optimization Strategies in Supplier Performance & Delivery Time
 ### 1. Agent Rating
   - **Objective:** Prioritize high-rated agents for critical deliveries.
   - **Implementation:**
@@ -71,10 +64,22 @@ We want to focus on targeted, cost effective and high potential marketing.
     - High potential marketing short term plan includes further investigating the click rate on our search engines. We can consider surveys to find out the reason behind conversion or the lack thereof, for instance: Asking the customer for the reason behind clicking on the ad but not purchasing the item. 
     - High potential marketing long term plan includes tracking search engine marketing costs and allocate our marketing budget respectively should the costs of search engine marketing decrease. On top of that, we will work on optimizing our search engine marketing to reduce cost through methods like keyword optimization. Keyword optimization would entail refining our keyword strategy to focus on high converting and low cost keywords. We should also work on negative keywords to identify irrelevant keywords for which the ads will not be shown, reducing unnecessary cost. 
 
-# Minimizing churn for different customer segments
+
+# Improving customer value 
+For some of our more significant customer segments from the analysis done previously, we will now give recommendations on how to improve their value. 
+
+## For High Value customers 
+Currently, 77% of our customers that belong in the High Value segment are also Amazon Prime members. In order to further incentivize this valuable group of customers to continue spending more and spending frequently, we will be recognizing them for their contributions and reward them accordingly. We plan to do this by offering a tiered rewards system within Prime membership itself, such as splitting it into Basic, Silver and Gold Prime membership. Each tier offers a different range of perks, from standard benefits to exclusive ones for those in higher tiers.   
+For example, members can only be upgraded to Silver if they spend above $150 per month and purchase at least once a week. Similarly, gold tier can only be unlocked if members spend above $300 per month and purchase at least once a week.  
+
+For Basic Prime members, they will still retain access to all current available benefits for Prime members. As for Silver members, possible rewards include exclusive Birthday discounts and monthly store credits of $10 to participating stores. Gold members will be eligible for all perks from tiers below it, and will have early access to sale promotions which can guarantee them availability of items, as well as access to free Same-Day delivery without having to hit the minimum spend threshold. 
+
+
+## For Impatient customers 
 
 
 
 
-# Inventory Optimisation
+
+
 
