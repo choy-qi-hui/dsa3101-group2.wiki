@@ -322,10 +322,13 @@ $$
 A marketing channel with high effectiveness will have high ROI as it maximizes the returns of the platform while minimizing cost. In our research, we look at the following channels: Email, social media, display, search engine and video. Note that the display channel refers to online advertising in the form of banners, images. The video channel refers to online advertising in the form of videos. 
 
 The most effective marketing channels by return on investment (ROI) would be email channel, followed by social media channel, display channel, search engine channel and video channel. 
+![roi graph](https://github.com/user-attachments/assets/8f9d3107-5652-4c33-bfec-066d076536c6)
 
 We will investigate the insights behind the ranking of ROI as follows:
 The cost of the channels in ascending order: Email, social media, display, video, search engine
+![cost graph](https://github.com/user-attachments/assets/267f2c84-313f-4ce5-a88a-ddeafa259800)
 The revenue of the channels in ascending order: Email, social media, display, video, search engine
+![rev graph](https://github.com/user-attachments/assets/2f311db4-8fed-4fb5-9261-e7f62de04fe4)
 
 By revenue, we see that search engine channel outperforms the other channels, but due to its high costs, search engine channel does not have high ROI. If it is possible to reduce the costs associated with search engine channel, we believe it has the potential to significantly increase ROI. 
 
