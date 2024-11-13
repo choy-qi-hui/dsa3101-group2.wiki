@@ -57,7 +57,9 @@ We can also see potential seasonal trends in price elasticity. For example, the 
 
 <img width="484" alt="Screenshot 2024-11-12 at 11 45 00 PM" src="https://github.com/user-attachments/assets/925f3734-a74a-47b7-9f42-77a4070002e8">
 
-Additionally looking at this graph, we can see the prices elasticity values when revenue is at a maximum.
+Additionally looking at this graph, we can see the prices elasticity values and revenue over time. From this, we are able to see if certain times of the year, such as holidays or sales events, correlate with changes in revenue and elasticity. For example, Clothing, Shoes and Jewellery have seasonal peaks in the first quarter of every year, possible indicating better pricing strategies during high-demand periods. 
+
+Understanding how price elasticity impacts revenue can also help in fine-tuning pricing strategies. For example, products with high negative elasticity may benefit from price increases up to a certain point, whereas products with positive elasticity may require price reductions to maximise revenue.
 
 ## Dynamic Pricing Model
 Dynamic pricing is a pricing strategy where the cost of a product is adjusted in real time based on various factors that influence demand and supply. Dynamic pricing strategy allows businesses to set prices based on changing market conditions, potentially increasing revenue. 
