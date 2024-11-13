@@ -175,7 +175,7 @@ For current retention strategies, we have looked into two strategies, event sale
 
 #### 1. General trends in number of purchases  
 
-We began by examining overall trends in the number of purchases through a time series graph, highlighting periods in which there were events that Amazon had historically held sales during, as stated by [site 1](https://advertising.amazon.com/library/guides/global-shopping-events#01) and [site 2](https://www.salesbacker.com/blog/170/The_Amazon_Shopping_Events_Calendar__When_and_How_to_Make_the_Most_of_Amazon_Events#).
+We began by examining overall trends in the number of purchases through a time series graph, highlighting periods in which there were events that Amazon had historically held sales during, as stated by websites [Amazon Ads](https://advertising.amazon.com/library/guides/global-shopping-events#01) and [Sales Backer](https://www.salesbacker.com/blog/170/The_Amazon_Shopping_Events_Calendar__When_and_How_to_Make_the_Most_of_Amazon_Events#).
 
 For clarity and better plot visibility, the number of purchases was split by:  
 - January to April  
