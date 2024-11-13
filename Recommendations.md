@@ -29,7 +29,6 @@ High potential: Explore optimization of search engine marketing (highest revenue
   - **Objective:** Prioritize high-rated agents for critical deliveries.
   - **Implementation:**
     - Assign High-Rated Agents to Priority Deliveries
-    - Assign high-rated agents to time-sensitive or high-priority deliveries.  
     - Use a performance-based allocation system to ensure critical deliveries are handled by top-performing agents.  
 
   - **Expected Outcome:**  
