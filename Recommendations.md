@@ -43,7 +43,7 @@ We want to focus on targeted, cost effective and high potential marketing.
   - **Implementation:**
     - Use route optimization tools (e.g., Google Maps API, GPS tracking) to minimize travel distances.  
     - Implement dynamic route adjustments based on real-time traffic data.  
-    - Group deliveries going to similar areas to reduce the number of trips.  
+    - [Group deliveries](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Future-Work#clustering-techniques-for-efficient-short-distance-delivery) going to similar areas to reduce the number of trips.  
   - **Expected Outcome:** 
     - Reduce travel time and fuel costs.  
     - Improve delivery efficiency for long-distance routes.  
