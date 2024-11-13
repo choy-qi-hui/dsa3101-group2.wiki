@@ -1,4 +1,25 @@
 # What are the key factors influencing customer purchasing behavior?
+In order to improve our performance, enhance customer satisfaction and increase revenue, we need to know our customer base well. We have listed down the following questions we want to find out about our customers and how we are measuring it on the **customer level**:
+
+- How urgent do our customers need the product purchased? 
+    - over 50% of transactions paid for express shipping (0 = No, 1 = Yes)
+- How important are discounts to our customers? 
+    - % of transactions that uses discounts (value between 0 and 1)
+- How important is the quality of the product to our customers? 
+    - Whether customer checks product review of products purchased (0 = No, 1 = Yes)
+    - Time spent before adding product to cart (in minutes)
+- How much consideration does our customers put in before purchasing an item after queuing it into cart?
+    - Time spent between adding to cart and purchase (in minutes)
+    - Number of similar products reviewed (Currently not tracked but can be considered under future work)
+- What is the proportion of products our customers are interested in that were actually purchased?
+    - % of products added to cart that was not purchased (Value between 0 and 1)
+- How often do our customers refund items?
+    - % of products refunded (Value between 0 and 1)
+- Do customers only purchase from 1 category or multiple categories?
+    - Category name if over 50% of products bought belong to this category else null
+- How reactive are our customers to different marketing channel ads?
+    - % of successful purchases out of total view count for each marketing channel ads (eg. Customer A opens 100 ads from youtube, but only bought 5 products => success rate for youtube = 0.05)
+
 ## EDA
 The monthly revenue graph shows a general increase from 2018 to 2021 but revenue stagnates after 2021. 
 ![month rev](https://github.com/user-attachments/assets/a3c2cfe9-b457-458f-bcb7-4e4882910b6d)
@@ -43,27 +64,6 @@ Most of our customers who make monthly orders have an average order value of 35 
 ![fm](https://github.com/user-attachments/assets/6b1d6c08-e7ec-478c-a4cf-57fff3ca78f0)
 
 ## Customer segments
-In order to improve our performance, enhance customer satisfaction and increase revenue, we need to know our customer base well. Previously, we have identified the following key factors that influence customer purchasing behaviour: 
-
-- Affordability of products 
-    - Availability of discounts for customers 
-    - Pricing of products 
-- Convenience of purchasing process
-    - Whether it is easy for customers to feel incentivized to add products to cart and check out 
-    - Efficiency in delivery process to reach customers as soon as possible 
-- Necessity of item 
-    - Shipping speed: Whether the customer would be willing to pay to receive the item faster 
-- Level of concern over quality 
-    - Duration the customer spends on a product page assessing the item, checking reviews 
-- Level of hesitation in decision-making
-    - Duration of items being left in carts but not being checked out 
-    - Likelihood of refunding items after purchase
-- Category of product
-    - Whether it is a perishable necessity e.g. groceries or seasonal items like clothing etc. 
-- Engagement potential of marketing channels and promotions 
-   - Customers' preferred form of promotional outreach and advertisements 
-   - Period of sales and special events  
-
 
 By setting thresholds on different metrics we derived from the key factors, we have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, engaged customers, monetarily high value customers and frequency high value customers. Each customer can potentially fall into more than one of these categories (i.e. a customer can be both an indecisive and price sensitive). 
 
