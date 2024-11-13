@@ -13,11 +13,32 @@ These findings highlight that sales are heavily influenced by quarter, region, a
 
 ## Demand Forecasting
 
-Our demand forecasting model is central to our inventory optimization strategy. By analyzing historical data, seasonal patterns, and sales forecasts, our inventory optimization algorithm determines optimal stock levels across various categories. The algorithm is designed to meet demand while minimizing excess inventory and related holding costs, ensuring the right products are available at the right time.
+Our demand forecasting model is central to our inventory optimisation strategy. By analyzing historical data, seasonal patterns, and sales forecasts, our inventory optimization algorithm determines optimal stock levels across various categories. The algorithm is designed to meet demand while minimizing excess inventory and related holding costs, ensuring the right products are available at the right time.
 
 Our model incorporates advanced techniques to account for factors like holidays, weekends, and seasonality, updating forecasts monthly to reflect recent sales trends. This enables Amazon to anticipate demand more effectively, reduce stockouts during peak times, and optimize costs.
 
 ## Inventory Optimisation
+
+### Cost proportion analysis
+After using historical and forecasted demand, Economic Order Quantity, Safety Stocks, and Reorder Point to optimise inventory and stock levels, we reviewed the proportion of inventory costs for each of the top 5 categories.
+
+<img width="826" alt="Screenshot 2024-11-13 at 2 03 42 PM" src="https://github.com/user-attachments/assets/ead7adfb-8eac-4442-9129-4eb40d5c39a9">
+
+From here, we can see that the proportion of costs for each category is quite different. For example:
+Electronics has a relatively high holding cost with respect to the other categories, while stockout costs are relatively lower. This may be due to factors like a faster depreciation of electronic goods, and also larger storage area due to large devices like TVs and Computers.
+
+Grocery however has comparatively no holding cost proportionally to ordering and stockout costs. This could be due to the extremely short shelf-life of perishable food items, causing there to be lesser holding costs. Conversely, due to the short shelf-life, ordering cost would be relatively higher due to the need to constantly reorder in smaller quantities.
+
+### EOQ analysis
+![image](https://github.com/user-attachments/assets/69f03e26-dd15-4bec-805e-a9921a724d2d)
+
+Generally it can be seen that a higher monthly demand correlates to a higher EOQ value calculated, which is pretty straightforward. However, we can see that even when monthly demand is of similar values, there are general differences in the EOQ value between the categories.
+
+![image](https://github.com/user-attachments/assets/ed353008-4e59-4560-a59a-78df09937c44)
+
+Grocery, as expected, has the lowest EOQ values due to the issue regarding their extremely short shelf life as previously mentioned.
+
+Health, Household & Personal Care products has moderate EOQ values, which is inline with their medium-term shelf life.
 
 # 2. What pricing strategies can we implement to maximise revenue?
 
