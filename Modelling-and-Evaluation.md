@@ -213,6 +213,7 @@ We used evaluation Metrics like Mean Absolute Error (MAE) and Root Mean Squared 
 
 ### Results and Interpretation
 - **Linear Regression Results**: Provided a good baseline but showed limitations in capturing non-linear relationships.
+
 ![](https://drive.google.com/uc?export=view&id=1xkPL7i3RbDltjQw_0JlH2UG4YZlEut4n)
 - **Decision Tree Results**: Improved accuracy by handling non-linear patterns, especially with features like Distance_km and Order_Pickup_Lag.
 ![](https://drive.google.com/uc?export=view&id=1fNLmYr2kfD1HeOPd1JE34fPrRhWPCCVS)
