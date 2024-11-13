@@ -63,7 +63,11 @@ High potential: Explore optimization of search engine marketing (highest revenue
     - Marginal improvements in delivery time.  
     - Better customer experience by minimizing avoidable delays.  
 
-5. Continuous improvements
+**5. Continuous improvements**
+  - **Objective:** Regularly monitor and refine processes to achieve ongoing performance enhancements.
+  - **Implementation:**
     - Monitor Key Metrics and Improve Continuously  
     - Track metrics such as delivery time, order-pickup lag, agent performance, and on-time delivery rates.  
+  - **Expected Outcome:**  
+    - Sustained improvement in delivery efficiency and customer satisfaction over time through proactive adjustments based on performance data.
 
