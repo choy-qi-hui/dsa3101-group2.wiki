@@ -334,6 +334,6 @@ The revenue of the channels in ascending order: Email, social media, display, vi
 
 By revenue, we see that search engine channel outperforms the other channels, but due to its high costs, search engine channel does not have high ROI. If it is possible to reduce the costs associated with search engine channel, we believe it has the potential to significantly increase ROI. 
 
-By costs, we seee that email channel is extremely cost effective. Therefore, in spite of it having the lowest revenue, it is able to have the highest ROI costs. 
+By costs, we see that email channel is extremely cost effective. Therefore, in spite of it having the lowest revenue, it is able to have the highest ROI costs. 
 
 From our results, we propose the following directions for future marketing plans [here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Recommendations#market-strategy-optimisation). 
