@@ -20,7 +20,7 @@ High potential: Explore optimization of search engine marketing (highest revenue
 # Minimizing churn 
 
 # Optimization Strategies in Supplier Performance & Delivery Time
-**1. Agent Rating**
+#### 1. Agent Rating
   - **Objective:** Prioritize high-rated agents for critical deliveries.
   - **Implementation:**
     - Assign High-Rated Agents to Priority Deliveries
