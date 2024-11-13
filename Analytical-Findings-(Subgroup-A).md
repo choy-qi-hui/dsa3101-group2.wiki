@@ -311,6 +311,10 @@ Sales in this date range:
 - Insights: No significant increase in number of purchases on both event days
 - Plausible reasoning: Likely that people are travelling to family events or spending time with family, not looking out for sales and deals. Any Christmas gifts will be bought in advance of the event. This can be seen in an increase in sales around 15 Dec for all years, which could have been the peak period to buy gifts
 
+**Summary of some common trends from sales impact**:
+- Promotional campaigns should be spread out over time to maintain high effectiveness
+- Promotional campaigns should happen before the holiday rather than on the day of the holiday
+
 
 # What are the most effective marketing channels and campaigns? 
 To analyze the effectiveness of marketing channels, we look at the return on investment which is calculated by:
