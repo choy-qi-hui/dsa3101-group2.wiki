@@ -6,9 +6,6 @@ The monthly revenue graph shows
 Revenue growth graph for the first 10 months show that 
 ![sales](https://github.com/user-attachments/assets/e66cf22e-2fa2-45c0-ae08-9f9064d9da25)
 
-Order value graph shows 
-![order](https://github.com/user-attachments/assets/89d30e94-88a9-4c63-88ea-bde3db0c88df)
-
 65% of customers are Prime Users
 ![1](https://github.com/user-attachments/assets/e0e67f3b-61f2-457f-b586-f2ed698f0779)
 
@@ -316,3 +313,20 @@ Sales in this date range:
 
 
 # What are the most effective marketing channels and campaigns? 
+To analyze the effectiveness of marketing channels, we look at the return on investment which is calculated by:
+
+$$
+\text{ROI} = \frac{\text{Net Profit}}{\text{Cost of Investment}} \times 100
+$$
+
+A marketing channel with high effectiveness will have high ROI as it maximizes the returns of the platform while minimizing cost. In our research, we look at the following channels: Email, social media, display, search engine and video. Note that the display channel refers to online advertising in the form of banners, images. The video channel refers to online advertising in the form of videos. 
+
+The most effective marketing channels by return on investment (ROI) would be email channel, followed by social media channel, display channel, search engine channel and video channel. 
+
+We will investigate the insights behind the ranking of ROI as follows:
+The cost of the channels in ascending order: Email, social media, display, video, search engine
+The revenue of the channels in ascending order: Email, social media, display, video, search engine
+
+By revenue, we see that search engine channel outperforms the other channels, but due to its high costs, search engine channel does not have high ROI. Thus, if it is possible to reduce the costs associated with search engine channel, we believe it has the potential to significantly increase ROI. 
+
+On the other hand, investigating the costs show us that email is extremely cost effective. Therefore, in spite of it having the lowest revenue, it is able to have the highest ROI. 
