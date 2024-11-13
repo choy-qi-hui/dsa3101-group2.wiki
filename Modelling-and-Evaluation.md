@@ -106,10 +106,6 @@ Instead of a single holding cost rate, we could also try applying variable rates
 We could potentially differentiate between products in different lifecycle stages (e.g., new launches, growing, mature, declining) to adjust demand forecasts accordingly. Techniques like clustering or time-series decomposition could identify patterns specific to each stage.
 
 
-# 2. What pricing strategies can we implement to maximise revenue?
-
-While the inventory optimisation seeks to minimise costs to help maximise revenue, the other variable in the equation we can manipulate is the price of the products sold to increase our top line. However, it is important to know the consumers' spending behaviour with regards to the products, or we will risk losing more sales as prices increase. This is where the concept of price elasticity of demand comes in to help us price our products at an optimal level that maximises revenue.
-
 ## Price elasticity
 Price elasticity of demand (PED) measures the degree of responsiveness of quantity demanded of a good to changes in its own price. Generally, elasticity values are negative, indicating that percentage change of price and quantity are inversely related.
 
