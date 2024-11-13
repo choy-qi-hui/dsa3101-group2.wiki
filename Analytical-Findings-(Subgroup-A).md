@@ -389,7 +389,7 @@ These are the results for the discount distribution for non-event days:
 
 From the results, it is shown that event days have greater quantity of purchases using discounts, and typically feature larger discounts such as 40% off compared to the usual no discount or 5% discount on regular non-event days. This is not surprising as these larger discounts will make purchasing items more attractive to customers, who will have a stronger incentive to purchase an item. There is a perceived value of a larger discount where customers feel like they are getting more for their money. Hence, with the combination of increased sense of value of purchasing with higher discounts and the fact that these sales are time-limited, drives customers to purchase more during sales events.  
 
-**In final conclusion**, the retention strategy of having sales events, particularly large events such as Black Friday and Cyber Monday is an effective strategy that encourages customers to maintain their shopping habits and behaviors with Amazon.  
+**In final conclusion**, the retention strategy of having sales events, particularly large events such as Black Friday and Cyber Monday is an effective strategy that encourages customers to maintain their shopping habits and behaviors with Amazon.  However, this strategy is not as effective for smaller sales events.  
 
 ### Amazon Prime Membership  
 #### 1. Amazon Prime Membership trial usage and continuation rate  
