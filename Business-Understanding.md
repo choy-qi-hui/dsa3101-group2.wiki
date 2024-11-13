@@ -48,7 +48,7 @@ What are the stages that most of our customers go through?
     - What metrics can we use to evaluate the predicted price of our dynamic pricing model?
   - (Subgroup B Q3) How can we improve the efficiency of our supply chain?
     - How reliable are our suppliers in terms of on-time delivery?
-    - Which stages in the order fulfillment process experience the most significant delays or bottlenecks?
+    - Which stages in the order fulfilment process experience the most significant delays or bottlenecks?
     - How can we reduce the time between order placement and product shipment?
     - What is the average processing time for orders, and how does it vary by product category?
     - What is the average transportation time for each delivery route, and are there more efficient alternatives?
@@ -81,7 +81,7 @@ Group A KPIs
     - Current annual churn rate ~ 4.5%
     - Reducing current churn rate by at least 10% in the following year
   - Revenue growth from marketing channel ads
-    - Increase in revenue generated from marketing channel ads by at least 10% in the next year
+    - Increase in revenue generated from marketing channel ads by at least 10% in the next year  
 Group B KPIs
   - Demand forecasting model
     - Predicts sales quantity of product-region combination accurately, with a tolerance range of 2 under-predictions and 5 over-predictions per product-region
