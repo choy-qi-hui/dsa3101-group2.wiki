@@ -1,7 +1,7 @@
 # 1. How can we optimise inventory levels to minimise costs while ensuring product availability? 
 
 Our exploratory data analysis (EDA) revealed consistent trends across several key factors: sales tend to peak in the fourth quarter (Q4) of each year across all regions, driven by major holidays (e.g., Thanksgiving, Christmas) and significant shopping days (e.g., Black Friday, Cyber Monday). 
-![image](https://github.com/user-attachments/assets/32cfdf0f-92a6-4b94-bf87-742e25829efb)
+![image](https://github.com/user-attachments/assets/56466f12-b31b-42f9-b52b-e6128fe481e7)
 
 Interestingly, while all regions experience this Q4 boost, the Southwest region has about 2-3 times less in the sales volume compared to other regions.
 ![image](https://github.com/user-attachments/assets/d4d20331-1d53-4fd5-b881-b27d8854bf4c)
