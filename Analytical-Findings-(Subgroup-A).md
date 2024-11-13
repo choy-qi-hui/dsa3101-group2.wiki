@@ -172,6 +172,11 @@ Purchases made by impulsive customers are often driven by emotion or promotional
 For current retention strategies, we have looked into two strategies, event sales discounts and Amazon Prime membership.
 
 ### Event sales discounts
+
+#### General trends in number of purchases  
+
+We began by examining overall trends in the number of purchases through a time series graph, highlighting periods in which there were events that Amazon had historically held sales during, as stated by [site 1](https://advertising.amazon.com/library/guides/global-shopping-events#01) and [site 2](https://www.salesbacker.com/blog/170/The_Amazon_Shopping_Events_Calendar__When_and_How_to_Make_the_Most_of_Amazon_Events#).
+
 For clarity and better plot visibility, the number of purchases was split by:  
 - January to April  
 - May to August  
@@ -325,6 +330,35 @@ Sales in this date range:
 **Summary of some common trends from sales impact**:
 - Promotional campaigns should be spread out over time to maintain high effectiveness
 - Promotional campaigns should happen before the holiday rather than on the day of the holiday
+
+Next, to verify that more customers coming back for the events, rather than the same individuals buying additional items, we examined overall trends but now by the number of customers through a time series graph  
+
+**January to April**  
+![image](https://github.com/user-attachments/assets/439af3f5-6337-4e0f-9621-7e49dc32f212)
+
+**May to August**  
+![image](https://github.com/user-attachments/assets/c10d5773-928b-4146-9b6d-78d1dbaefef3)
+
+**September to December**  
+![image](https://github.com/user-attachments/assets/da8ead05-3d02-43bd-8f9a-91593f65c09d)
+
+In conclusion, the spikes in the number of purchases and the number of customers generally coincide, indicating that these event periods attract more customers overall, rather than simply increasing the quantity of purchases per customer.  
+
+For further analysis, we will check for customers that have churned that came back during events, focusing on Amazon Prime Day and Black Friday & Cyber Monday, and comparing it with smaller events that did not have significant increases in number of purchases and number of customers. For ease of comparison, we have chosen Valentine's Day, Mother's Day, Memorial Day, Halloween and Christmas Day and Eve to represent the smaller events.
+
+For Black Friday and Cyber Monday, there is an average returning customer proportion of 5.25%  
+![image](https://github.com/user-attachments/assets/94fceef4-7f65-47ab-a1d4-c97d6d3332cf)
+
+For Amazon Prime Day, there is an average returning customer proportion of 2.88%  
+![image](https://github.com/user-attachments/assets/93538f61-04fa-4cca-8ee6-f40b275dfe9d)
+
+For smaller events, there is an average returning customer proportion of 2.94%  
+![image](https://github.com/user-attachments/assets/1c34ba34-d1a6-4398-bbe0-4504babbe180)
+
+By understanding the differences between the sales events, it is logical why the proportion of returning customers is lower for Amazon Prime Day. Since Amazon Prime Day discounts require an Amazon Prime membership to utilize the discounts, it primarily attracts frequent buyers who are already members. This discount exclusivity could naturally lead to a lower proportion of returning customers compared to other sales events like Black Friday and Cyber Monday, which may attract a wider customer audience without a membership requirement.  
+
+In conclusion, Black Friday and Cyber Monday sales are the most effective retention strategies in regards to event sales, showing higher rates of returning customers overall. Meanwhile, many newer or occasional customers may not yet find the subscription cost of Prime justified until they expect to make more frequent purchases on Amazon.  
+
 
 
 # What are the most effective marketing channels and campaigns? 
