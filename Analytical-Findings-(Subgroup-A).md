@@ -327,6 +327,14 @@ We will investigate the insights behind the ranking of ROI as follows:
 The cost of the channels in ascending order: Email, social media, display, video, search engine
 The revenue of the channels in ascending order: Email, social media, display, video, search engine
 
-By revenue, we see that search engine channel outperforms the other channels, but due to its high costs, search engine channel does not have high ROI. Thus, if it is possible to reduce the costs associated with search engine channel, we believe it has the potential to significantly increase ROI. 
+By revenue, we see that search engine channel outperforms the other channels, but due to its high costs, search engine channel does not have high ROI. If it is possible to reduce the costs associated with search engine channel, we believe it has the potential to significantly increase ROI. 
 
-On the other hand, investigating the costs show us that email is extremely cost effective. Therefore, in spite of it having the lowest revenue, it is able to have the highest ROI. 
+By costs, we seee that email channel is extremely cost effective. Therefore, in spite of it having the lowest revenue, it is able to have the highest ROI costs. 
+
+From our results, we propose the following directions for future marketing plans. 
+We want to focus on targeted, cost effective and high potential marketing. 
+1. Targetted marketing refers to marketing via the preferred channel of more engaged customers. 
+2. Cost effective marketing refers to marketing via the most cost effective platform of email channel for less engaged customers whom we do not have information regarding their preferred channel.
+3. High potential marketing refers to working on optimizing cost effectiveness of our high potential search engine channel. In particular, high potential marketing can be broken down into short term and long term plans. 
+3.1. High potential marketing short term plan includes further investigating the click rate on our search engines. We can consider surveys to find out the reason behind conversion or the lack thereof, for instance: Asking the customer for the reason behind clicking on the ad but not purchasing the item. 
+3.2. High potential marketing long term plan includes tracking search engine marketing costs and allocate our marketing budget respectively should the costs of search engine marketing decrease. On top of that, we will work on optimizing our search engine marketing to reduce cost through methods like keyword optimization. Keyword optimization would entail refining our keyword strategy to focus on high converting and low cost keywords. We should also work on negative keywords to identify irrelevant keywords for which the ads will not be shown, reducing unnecessary cost. 
