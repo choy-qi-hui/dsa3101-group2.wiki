@@ -40,5 +40,5 @@
 [[References]]
 
 [[Bonus]]
-- [Predictive model for identifying potential VIPs]()
-- [Product Recommendation System] ()
+- [Predictive model for identifying potential VIPs](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Bonus#predictive-model-for-identifying-potential-vips)
+- [Product Recommendation System](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Bonus#product-recommendation-system)
