@@ -1,5 +1,5 @@
 ## 1. Data Collection and Usage Choices
-**Race and Birth Year Data**: Although the dataset contained sensitive demographic information like race and birth year, we chose not to segment or analyze based on these attributes. The decision to exclude such variables was driven by a commitment to ethical data use, aiming to avoid reinforcing stereotypes or inadvertently contributing to biases that might influence outcomes based on race or age.
+**Race and Birth Year Data**: Although the dataset contained sensitive demographic information like race and birth year, we chose not to segment or analyze based on these attributes. The decision to exclude such variables was driven by a commitment to ethical data use, aiming to avoid reinforcing stereotypes or inadvertently contributing to biases that might influence outcomes based on race or age. \
 **Bias and Fairness**: By intentionally excluding race and age-related data, we aim to create a model that emphasizes product and delivery characteristics rather than demographic factors. However, we also acknowledge that some biases could still be embedded within other features. Thus, continuous evaluation of our model's outputs is essential to monitor and minimize unintended bias.
 
 ## 2. Data Privacy and Anonymization
