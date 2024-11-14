@@ -124,11 +124,10 @@ The algorithm will then iterate through each product, obtaining the necessary va
 For each specific product, we will restock an amount equivalent to the `EOQ` (rounded to the closest pack size from the supplier) once the current stock in the inventory reaches the `Reorder Point`. 
 
 ### Evaluation
-Comparing the baseline inventory costs against the optimised inventory costs, there is approximately a 40% decrease in cost.
+Comparing the baseline inventory costs against the optimised inventory costs, there is approximately a 80% decrease in cost.
 
-Total Baseline Cost: 222725.993
-Total Optimised Cost: 132171.99000000002
-Overall Cost Reduction (%): 40.657132910391816
+![image](https://github.com/user-attachments/assets/48ccfecd-c0b9-4fc6-9c54-fcae72ef0e8a)
+
 
 ### Limitations of the current approach
 However, it is important to note that portions of the current optimisation model rely on predicted values and generalised assumptions. This is largely due to a lack of access to precise business data for many of the key costs. For example, actual costs of restocking products (i.e. product costs, ordering costs, holding costs) are inaccessible for the whole dataset. Thus, we used reasonable values in place to estimate these costs in our evaluation.
