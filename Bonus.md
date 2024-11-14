@@ -6,14 +6,10 @@ Early identification of customers can allow us to prioritise the needs of VIP cu
 Additionally, early identification of our potential VIP customers can help prevent them from churning as we can take more attentive measures to make sure their needs are being met early on. When targeted with the right resources and shopping experience, we can maximise these customers' potential to become our best revenue drivers. 
 
 
-## Roadmap for identifying potential VIPs
-
-### Creating model to predict VIP customers
+## Creating model to predict VIP customers
 We defined a VIP customer to be a customer whose RFM score is '333' (i.e. has made a recent purchase, purchases frequently, and spends a lot) at the 1 year mark since their very first purchase. Our model is currently able to predict if a customer would potentially become a VIP 1 year from their first ever purchase, using just the first 3 months of their purchasing data. 
 
-Eventually we hope for our model to be able to carry out real-time predictions of potential VIP customers upon their first purchase, instead of the first 3 months. We further elaborate on this [here]() under the Future Works section. 
-
-#### 1. Data Preprocessing 
+### 1. Data Preprocessing 
 We used the [Purchases and Customers datasets](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Data-Understanding-and-Data-Preparation#dataset-structure--data-dictionary), as well as [`survey.csv`](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Data-Understanding-and-Data-Preparation#data-sources-and-collection-methods). After filtering to keep only orders within 1 year from each customer's first purchase date, we evaluated the RFM scores of customers at the 1-year mark, and labelled those with scores of '333' as VIP customers. We then filtered for orders bought by customers within the first 3 months since their first purchase, and evaluated their RFM at the 3-month mark as well. However, for the 3-month mark, we left the RFM values in its raw values for model training instead of binning them into '1', '2' and '3'. 
 
 After obtaining additional customer demographics from `survey.csv` such as their income group, we now have this dataset ready for use: 
@@ -38,14 +34,14 @@ We used the LabelEncoder and StandardScaler from Scikit-Learn to encode the cate
 We noticed that our data currently only has a small proportion of customers that are VIP. To fix this imbalance in our data, we decided to apply SMOTE (Synthetic Minority Oversampling Technique) to oversample for more VIP customers. However, we took note to only apply SMOTE on the training data set after carrying out our train-test-split on the entire data, so as to prevent data leakage into our test set. 
 
 
-#### 2. Model Training
+### 2. Model Training
 We chose to experiment with both logistic regression and random forests for our classification task of predicting potential VIP customers. Logistic regression is [particularly effective](Logistic regression is particularly effective for binary classification problems) for binary classification problems (in this case whether a customer is likely to become a VIP or not), and it is also simple to interpret. In comparison, we also considered random forest, which is a more robust model for non-linear data. Since random forest combines the outputs of multiple trees, it tends to be more accurate and less prone to overfitting, as cited [here](https://aiml.com/what-are-the-advantages-and-disadvantages-of-random-forest/). 
 
 To evaluate model performance, we focused on precision, recall, and ROC-AUC instead of overall accuracy. Since our dataset was imbalanced, only using accuracy as an evaluation can be misleading, as the model could achieve high accuracy by simply predicting the majority class (non-VIPs) and ignoring the minority class. 
 
 We split the dataset into 70-30, where 70% of the data is used to train the model and the remaining 30% is kept aside to test its performance. 
 
-#### 3. Model Evaluation
+### 3. Model Evaluation
 **Logistic Regression**   
 Confusion matrix:   
 ![image](https://github.com/user-attachments/assets/67b8b215-703b-4088-bac5-b5e2345b3645)
@@ -72,16 +68,13 @@ For the random forest model, it seems to perform better than logistic regression
 ![image](https://github.com/user-attachments/assets/40146361-c69e-4b61-b991-ebc520a0eb85)
 
 Despite having a slightly lower ROC-AUC score, it seems like random forest performs much better in both precision and recall than logistic regression. 
+We will settle on random forest for our prediction model. 
 
+## Future work on improving our prediction model 
+As our model is currently only a simple one that requires the first 3 months of data from a customer to make predictions, we plan to implement additional features and improve on our model further via the methods mentioned [here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Future-Work#improving-on-vip-prediction-model) in the Future Works section. 
 
-
-
-
-    - (Future work) Additional features to be considered
-3. (Future work) Churn analysis for potential VIP customers
-    - Redefining churn
-    - Identify common trends in churning potential VIP customers
-4. (Future work) Understanding 
+## Challenges encountered
+One of the challenges we had encountered was the imbalance in our dataset. Our initial dataset was skewed towards non-VIP customers, hence when we first trained the models, the outputs were not predicting any customers to be potential VIPs at all, which we did not want as it meant that potential valuable customers could be slipping through. Hence, we ultimately decided on using SMOTE to oversample, and after using the test data on the models, there was an improvement in prediction. 
 
 
 
