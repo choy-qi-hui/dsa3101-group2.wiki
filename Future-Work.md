@@ -67,5 +67,12 @@ We can start by collecting open ended text about reasons on why our impulsive cu
 After data collection, we can use thematic and sentiment analysis to pick out features on what are some common trends across reasons for refunding.
 Depending on the reasons, we can apply fixes to eradicate the issues.
 
+# Improving on VIP prediction model
 
+
+    - (Future work) Additional features to be considered
+3. (Future work) Churn analysis for potential VIP customers
+    - Redefining churn
+    - Identify common trends in churning potential VIP customers
+4. (Future work) Understanding 
 
