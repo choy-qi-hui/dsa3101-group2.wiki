@@ -46,29 +46,42 @@ To evaluate model performance, we focused on precision, recall, and ROC-AUC inst
 We split the dataset into 70-30, where 70% of the data is used to train the model and the remaining 30% is kept aside to test its performance. 
 
 #### 3. Model Evaluation
+**Logistic Regression**   
+Confusion matrix:   
+![image](https://github.com/user-attachments/assets/67b8b215-703b-4088-bac5-b5e2345b3645)
+
+Precision and recall:   
+![image](https://github.com/user-attachments/assets/90132887-2c34-403c-80cf-c84ec0e30083)
+
+ROC-AUC:   
+![image](https://github.com/user-attachments/assets/f2c91e53-c860-4c42-929a-442a3673fce2)
+
+**Random Forest**    
+Confusion matrix:  
+![image](https://github.com/user-attachments/assets/f245cece-e964-4d26-a10c-2f6a7fcbb1f7)
+
+Precision and recall:   
+![image](https://github.com/user-attachments/assets/21f58bb6-6ffe-4abc-bf72-a038305f2af4)
+
+ROC-AUC:   
+![image](https://github.com/user-attachments/assets/fc1b1e88-9cb7-42d6-86c6-e9dd21c1ab42)
+
+For the random forest model, it seems to perform better than logistic regression in precision but poorer in recall for predicting VIP customers. The logistic regression model has a low precision score, meaning it is overly optimistic and will predict more customers as potentially VIP. For a better and more comprehensive evaluation, we will also conduct 10-fold cross validation for both models. 
+
+![image](https://github.com/user-attachments/assets/3cf9c72c-631b-43d4-b1b1-9bedefedd27e)
+![image](https://github.com/user-attachments/assets/40146361-c69e-4b61-b991-ebc520a0eb85)
+
+Despite having a slightly lower ROC-AUC score, it seems like random forest performs much better in both precision and recall than logistic regression. 
 
 
 
 
 
-
-
-
-
-
-
-
-    - (Future work) Additioal features to be considered
+    - (Future work) Additional features to be considered
 3. (Future work) Churn analysis for potential VIP customers
     - Redefining churn
     - Identify common trends in churning potential VIP customers
 4. (Future work) Understanding 
-
-
-body paragraph
-3.
-Stricter at-risk and churn definition compared to normal customers for potential VIP customers as it is more punishing to lose them
-
 
 
 
