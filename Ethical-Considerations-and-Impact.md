@@ -1,2 +1,10 @@
-- Detailed ethical analysis
-- Comprehensive discussion on social and economic impact
+## 1. Data Collection and Usage Choices
+**Race and Birth Year Data**: Although the dataset contained sensitive demographic information like race and birth year, we chose not to segment or analyze based on these attributes. The decision to exclude such variables was driven by a commitment to ethical data use, aiming to avoid reinforcing stereotypes or inadvertently contributing to biases that might influence outcomes based on race or age.
+**Bias and Fairness**: By intentionally excluding race and age-related data, we aim to create a model that emphasizes product and delivery characteristics rather than demographic factors. However, we also acknowledge that some biases could still be embedded within other features. Thus, continuous evaluation of our model's outputs is essential to monitor and minimize unintended bias.
+
+## 2. Data Privacy and Anonymization
+**Anonymized Data**: The data that we obtained was fully anonymized before it was accessed, with all personally identifiable information removed or masked. This step ensures compliance with data protection standards, aligning with our Personal Data and Protection Act (PDPA) principles, and helps to prevent the re-identification of individuals.
+
+## 3. Transparency and Accountability
+**Transparent Model Decisions**: To support responsible and interpretable machine learning, we aim to ensure transparency in how our model makes predictions. By using interpretable methods and documenting model decisions, we facilitate accountability and allow stakeholders to understand how predictions are derived.
+**Feedback Mechanisms**: To further improve on this project, mechanisms for feedback can be incorporated from end-users and other stakeholders, allowing for continuous improvement of the model. This practice enhances accountability and provides an avenue to address potential ethical concerns over time.
