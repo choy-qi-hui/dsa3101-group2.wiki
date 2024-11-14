@@ -6,5 +6,5 @@
 **Anonymized Data**: The data that we obtained was fully anonymized before it was accessed, with all personally identifiable information removed or masked. This step ensures compliance with data protection standards, aligning with our Personal Data and Protection Act (PDPA) principles, and helps to prevent the re-identification of individuals.
 
 ## 3. Transparency and Accountability
-**Transparent Model Decisions**: To support responsible and interpretable machine learning, we aim to ensure transparency in how our model makes predictions. By using interpretable methods and documenting model decisions, we facilitate accountability and allow stakeholders to understand how predictions are derived.
+**Transparent Model Decisions**: To support responsible and interpretable machine learning, we aim to ensure transparency in how our model makes predictions. By using interpretable methods and documenting model decisions, we facilitate accountability and allow stakeholders to understand how predictions are derived. \
 **Feedback Mechanisms**: To further improve on this project, mechanisms for feedback can be incorporated from end-users and other stakeholders, allowing for continuous improvement of the model. This practice enhances accountability and provides an avenue to address potential ethical concerns over time.
