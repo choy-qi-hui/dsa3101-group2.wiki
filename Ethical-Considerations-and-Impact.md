@@ -18,10 +18,10 @@
 
 ## 2. Regulatory Compliance and Risk Reduction
 **Social Impact**: Demonstrating compliance with data privacy laws shows a commitment to respecting individual privacy rights. This can contribute positively to the social perception of Amazon as a responsible data steward, setting a standard for ethical data use within the industry.  
-**Economic Impact**: Compliance with privacy regulations reduces the risk of financial penalties, lawsuits, and reputational damage. Ethical practices in data management not only prevent costly legal issues but also lower operational risks, making the project more sustainable and cost-effective in the long run.  
+**Economic Impact**: Compliance with privacy regulations reduces the risk of financial penalties, lawsuits, and reputational damage. Ethical practices in data management not only prevent costly legal issues but also lower operational risks, making our project more sustainable and cost-effective in the long run.  
 
 ## 3. Promotion of Fair Market Practices
-**Social Impact**: By avoiding segmentation based on race or other demographic attributes, the project actively promotes fairness, helping to combat the perpetuation of social biases within business practices. This approach demonstrates a commitment to using data in ways that do not unfairly disadvantage or marginalize any group.  
+**Social Impact**: By avoiding segmentation based on race or other demographic attributes, our project actively promotes fairness, helping to combat the perpetuation of social biases within business practices. This approach demonstrates a commitment to using data in ways that do not unfairly disadvantage or marginalize any group.  
 **Economic Impact**: Fair practices in data handling and model predictions contribute to a more equitable marketplace. For instance, fair and unbiased forecasting can encourage a level playing field for all sellers, especially smaller or minority-owned businesses. Supporting these businesses can stimulate broader economic growth by empowering a diverse range of entrepreneurs and expanding consumer options.  
 
 ## 4. Long-Term Sustainability through Ethical AI Practices
