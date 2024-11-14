@@ -20,20 +20,44 @@ After obtaining additional customer demographics from `survey.csv` such as their
 
 ![image](https://github.com/user-attachments/assets/05d54dc1-ef37-439f-9e3a-c6552e97f8a1)
 
-The data dictionary for this dataset can be found [here](). 
+- **Survey ResponseID**: Unique customer identification number of each customer. 
+- **Recency**: Number of days ago since the customer's last order (from the 3-month mark since their first purchase) 
+- **Frequency**: How often the customer makes an order (Average no. of days between each order)
+- **Monetary**: Average order value (AOV) of the customer
+_The 'Recency', 'Frequency' and 'Monetary' columns here are referring to at the 3-month mark_
+- **RFM_1year**: The RFM score of a customer at the 1-year mark
+- **VIP**: Whether a customer is considered a VIP customer at the 1-year mark (0 for 'Not VIP', 1 for 'VIP') 
+- **Q-demos-income**: The income group the customer belongs to. 
+- **Q-amazon-use-howmany**: No. of people sharing the same Amazon account together with the customer who owns the Amazon account
+- **Q-amazon-use-hh-size**: No. of people living in the same household as the customer who owns the Amazon account
+- **Q-demos-state**: The U.S. state the customer lives in. 
+
+The features we considered for use in the prediction model were: Recency, Frequency, Monetary, Q-demos-income, Q-amazon-use-howmany, Q-amazon-use-hh-size and Q-demos-state.  
+We used the LabelEncoder and StandardScaler from Scikit-Learn to encode the categorical features ('Q-demos-income', 'Q-amazon-use-howmany', 'Q-amazon-use-hh-size', 'Q-demos-state') and scale them for model training. 
+
+We noticed that our data currently only has a small proportion of customers that are VIP. To fix this imbalance in our data, we decided to apply SMOTE (Synthetic Minority Oversampling Technique) to oversample for more VIP customers. However, we took note to only apply SMOTE on the training data set after carrying out our train-test-split on the entire data, so as to prevent data leakage into our test set. 
+
+
+#### 2. Model Training
+We chose to experiment with both logistic regression and random forests for our classification task of predicting potential VIP customers. Logistic regression is [particularly effective](Logistic regression is particularly effective for binary classification problems) for binary classification problems (in this case whether a customer is likely to become a VIP or not), and it is also simple to interpret. In comparison, we also considered random forest, which is a more robust model for non-linear data. Since random forest combines the outputs of multiple trees, it tends to be more accurate and less prone to overfitting, as cited [here](https://aiml.com/what-are-the-advantages-and-disadvantages-of-random-forest/). 
+
+To evaluate model performance, we focused on precision, recall, and ROC-AUC instead of overall accuracy. Since our dataset was imbalanced, only using accuracy as an evaluation can be misleading, as the model could achieve high accuracy by simply predicting the majority class (non-VIPs) and ignoring the minority class. 
+
+We split the dataset into 70-30, where 70% of the data is used to train the model and the remaining 30% is kept aside to test its performance. 
+
+#### 3. Model Evaluation
 
 
 
-- carried out SMOTE (Synthetic Minority Oversampling Technique) as we had an imbalance in data where majority of the customers were non-VIP 
-** only did SMOTE on training set after train-test-split to prevent data leakage into the test set!!!! 
 
 
 
 
-2. Evaluation and additional feature engineering
-    - features considered
-    - results
-    - Analytical findings (if have)
+
+
+
+
+
     - (Future work) Additioal features to be considered
 3. (Future work) Churn analysis for potential VIP customers
     - Redefining churn
