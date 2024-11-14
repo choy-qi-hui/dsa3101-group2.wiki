@@ -179,6 +179,7 @@ There are various machine learning techniques that can be implemented in develop
 Preliminary research on the various machine learning techniques above on dynamic pricing models shows that the Gradient Boosting Machines (GBM) emerges as the best performing model due to its ability to capture complex relationships and provide accurate predictions, achieving a low MSE of 0.012 and a high R2 score of 0.92 on the validation set. (DOI: [10.1109/ICICS60529.2023.10330541]) 
 
 <description of model>
+
 <model perform and accuracy>
 <model evaluation>
 <limitations and improvements>
