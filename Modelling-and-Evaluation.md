@@ -1,19 +1,19 @@
 # Demand Forecasting Model
 The selection of the model for demand forecasting was driven by several critical factors:
-1. Handling of Time Series Data: The model must be capable of capturing temporal patterns and trends in the sales data.
-2. Handling of Seasonality: Our exploratory data analysis (EDA) revealed clear seasonal trends, especially during peak periods like Q4, which must be accounted for in the model.
-3. Ease of Use and Interpretability: The model must be straightforward to implement, with transparent parameters and easy-to-understand results, ensuring it can be effectively communicated to business stakeholders.
-4. Scalability and Efficiency: Given the large dataset and the need for forecasting across multiple product-region combinations, the model must be able to run efficiently at scale.
+1. **Handling of Time Series Data:** The model must be capable of capturing temporal patterns and trends in the sales data.
+2. **Handling of Seasonality:** Our exploratory data analysis (EDA) revealed clear seasonal trends, especially during peak periods like Q4, which must be accounted for in the model.
+3. **Ease of Use and Interpretability:** The model must be straightforward to implement, with transparent parameters and easy-to-understand results, ensuring it can be effectively communicated to business stakeholders.
+4. **Scalability and Efficiency:** Given the large dataset and the need for forecasting across multiple product-region combinations, the model must be able to run efficiently at scale.
 
 We evaluated several machine learning models for this task, including Random Forest, Gradient Boosting Machine (GBM), and Prophet. Ultimately, Prophet was selected, as it met all the criteria outlined above:
 
-1. Handling of Time Series Data: Prophet is specifically designed for time series forecasting, which makes it ideal for our sales data. It includes built-in capabilities to model trends and seasonality (e.g., quarterly seasonality), which are key for accurate forecasting. In contrast, Random Forest and GBM are general-purpose machine learning models. While they can be applied to time series forecasting, they require extensive pre-processing (such as creating lag features and seasonality indicators) to capture temporal dependencies, making them less efficient for this purpose.
+1. **Handling of Time Series Data:** Prophet is specifically designed for time series forecasting, which makes it ideal for our sales data. It includes built-in capabilities to model trends and seasonality (e.g., quarterly seasonality), which are key for accurate forecasting. In contrast, Random Forest and GBM are general-purpose machine learning models. While they can be applied to time series forecasting, they require extensive pre-processing (such as creating lag features and seasonality indicators) to capture temporal dependencies, making them less efficient for this purpose.
 
-2. Seasonality Handling: Prophet excels at automatically detecting and modeling various types of seasonality, including custom seasonal effects like Q4 demand surges, which is essential for accurately forecasting sales during peak holiday periods. Although Random Forest and GBM can handle some seasonality with the creation of manual features (such as month or quarter variables), they do not natively model seasonality or holidays. Without significant feature engineering, these models may miss critical seasonal patterns that drive demand, particularly in busy retail periods like Q4.
+2. **Seasonality Handling:** Prophet excels at automatically detecting and modeling various types of seasonality, including custom seasonal effects like Q4 demand surges, which is essential for accurately forecasting sales during peak holiday periods. Although Random Forest and GBM can handle some seasonality with the creation of manual features (such as month or quarter variables), they do not natively model seasonality or holidays. Without significant feature engineering, these models may miss critical seasonal patterns that drive demand, particularly in busy retail periods like Q4.
 
-3. Ease of Use and Interpretability: Prophet is user-friendly and requires minimal parameter tuning. It also provides clear explanations of its forecasts, including the underlying trends and seasonal components, which is invaluable when discussing the model's behavior with business stakeholders. In contrast, Random Forest and GBM models are often viewed as "black box" methods, making it difficult to explain how predictions are made or to interpret the importance of individual features, which can be a challenge in business contexts where transparency is essential.
+3. **Ease of Use and Interpretability:** Prophet is user-friendly and requires minimal parameter tuning. It also provides clear explanations of its forecasts, including the underlying trends and seasonal components, which is invaluable when discussing the model's behavior with business stakeholders. In contrast, Random Forest and GBM models are often viewed as "black box" methods, making it difficult to explain how predictions are made or to interpret the importance of individual features, which can be a challenge in business contexts where transparency is essential.
 
-4. Scalability and Efficiency: Prophet is well-suited for large datasets and can scale efficiently across multiple time series (such as product-region combinations). Given the high volume of product-region combinations in our dataset, Prophet's parallel processing capabilities ensure that the model runs efficiently. Random Forest and GBM models may require more computation power, especially when forecasting for a large number of time series, which could increase processing time and resource consumption.
+4. **Scalability and Efficiency:** Prophet is well-suited for large datasets and can scale efficiently across multiple time series (such as product-region combinations). Given the high volume of product-region combinations in our dataset, Prophet's parallel processing capabilities ensure that the model runs efficiently. Random Forest and GBM models may require more computation power, especially when forecasting for a large number of time series, which could increase processing time and resource consumption.
 
 ### Model Implementation
 The dataset was first aggregated to calculate total monthly sales ("Quantity") by product, region, and category. A new "ds" column was created from the "Year-Month" column, and the "Quantity" column was renamed to "y" for compatibility with Prophet.
@@ -34,14 +34,14 @@ The demand forecasting model aligns well with our business objectives, as it eff
 
 ### Limitations of the Current Approach
 Despite the model's strengths, there are some limitations:
-1. Data Gaps: Prophet handles missing data well, but if a product-region combination has a significant gap in historical data, the forecast may be less accurate.
-2. Outlier Sensitivity: While outliers were removed from the evaluation, extreme values can still influence the model's performance if not handled properly during preprocessing.
-3. Complex Interactions: Prophet models individual product-region time series, but they do not directly model interactions between different products or regions, which could be relevant in some cases (e.g., when product sales are interdependent).
+1. **Data Gaps:** Prophet handles missing data well, but if a product-region combination has a significant gap in historical data, the forecast may be less accurate.
+2. **Outlier Sensitivity:** While outliers were removed from the evaluation, extreme values can still influence the model's performance if not handled properly during preprocessing.
+3. **Complex Interactions:** Prophet models individual product-region time series, but they do not directly model interactions between different products or regions, which could be relevant in some cases (e.g., when product sales are interdependent).
 
 ### Suggestions for Model Improvements
-1. Incorporate Exogenous Variables: Adding external variables such as advertising spend or promotions could improve forecast accuracy, especially during high-demand periods.
-2. Feature Engineering: Expanding the feature set to include additional custom seasonality or external events (e.g., economic factors or competitor activity) may further refine the forecasts.
-3. Hybrid Models: Combining Prophet with machine learning models like Random Forest or GBM could enhance the model's ability to capture complex relationships between features that Prophet might miss.
+1. **Incorporate Exogenous Variables:** Adding external variables such as advertising spend or promotions could improve forecast accuracy, especially during high-demand periods.
+2. **Feature Engineering:** Expanding the feature set to include additional custom seasonality or external events (e.g., economic factors or competitor activity) may further refine the forecasts.
+3. **Hybrid Models:** Combining Prophet with machine learning models like Random Forest or GBM could enhance the model's ability to capture complex relationships between features that Prophet might miss.
 
 In conclusion, while Prophet performs well for our demand forecasting needs, incorporating additional features and experimenting with hybrid modeling techniques could lead to even more accurate and robust predictions, further optimizing inventory management and sales strategies.
 
@@ -124,7 +124,7 @@ The algorithm will then iterate through each product, obtaining the necessary va
 For each specific product, we will restock an amount equivalent to the `EOQ` (rounded to the closest pack size from the supplier) once the current stock in the inventory reaches the `Reorder Point`. 
 
 ### Evaluation
-Comparing the baseline inventory costs against the optimised inventory costs, there is approximately a 80% decrease in cost.
+Comparing the baseline inventory costs against the optimised inventory costs, there is approximately a 59% decrease in cost.
 
 ![image](https://github.com/user-attachments/assets/48ccfecd-c0b9-4fc6-9c54-fcae72ef0e8a)
 
