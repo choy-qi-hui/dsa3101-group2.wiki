@@ -19,3 +19,4 @@
 **19. [Choice Paralysis](https://blog.salsita.ai/stop-losing-sales-how-conversational-commerce-tackles-choice-paralysis/)** - How Conversational Commerce Tackles Choice Paralysis   
 **20. [Decision Paralysis](https://www.linkedin.com/pulse/overcoming-decision-paralysis-buying-property-saira-b-sarwar/)** - Overcoming Decision Paralysis   
 **21. [Amazon US Customer Reviews](https://www.kaggle.com/datasets/cynthiarempel/amazon-us-customer-reviews-dataset/data)** - Dataset of Amazon US customer reviews data from 1995 to 2015  
+**22. [Importance of 3-Star Reviews](https://stampede.ai/blog/why-3-star-reviews-actually-matter-more)** - Why 3-Star Reviews Actually Matter More by Stampede
