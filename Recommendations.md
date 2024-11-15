@@ -52,7 +52,7 @@ Our strategy will focus on optimizing operations, refining marketing and improvi
     - Marginal improvements in delivery time.  
     - Better customer experience by minimizing avoidable delays.  
 
-### 5. Continuous improvements
+### 5. Continuous Improvements
   - **Objective:** Regularly monitor and refine processes to achieve ongoing performance enhancements.
   - **Implementation:**
     - Monitor Key Metrics and Improve Continuously  
