@@ -47,18 +47,6 @@ Alongside the above, we would also consider reducing the refund window. Amazon h
 
 # Improving Customer Retention Rate
 
-### For Indecisive Customers (Next highest churn rate customer category with 23% churn rate)
-
-The reason why indecisive customers use Amazon could be the convenience of comparing multiple products at once or comparing different versions of the same product.
-
-A possible reason for high churn rate from this customer category is due to Amazon having a widespread of products to view and compare, leading to unending comparisons and too many choices to decide on what to buy, resulting in inactivity.
-
-To reduce churning of these group of customers, we should "make" the decision for them and tell them "you should buy this". We can identify the product to suggest to them by using personalised product recommendation.
-
-1. we want to identify products that are similar to products they have queued into cart by using cosine similarity and recommend to them the product they will most likely buy. 
-2. Market basket analysis will be used to identify what product they will most likely buy based on past transaction history of all our customers.
-3. With the recommendation algorithm implemented, we are able to reduce the churn rate of our indecisive customers by helping them form their decisions faster.
-
 ### For Impulsive Customers (Big customer base of 36% and 13% churn rate)
 
 The reason why impulsive customers use Amazon could be the instant gratification they get from the impulsive purchases. This could lead to them regretting their purchases and refunding it afterwards, reducing future impulsive purchase behaviour and stops using Amazon. We want to support this impulsive purchasing behaviour while at the same time ensure that our customers purchase the right items that would not result in a refund.
