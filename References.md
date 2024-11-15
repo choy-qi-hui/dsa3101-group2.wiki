@@ -18,3 +18,4 @@
 **18. [Post Purchase Remorse](https://www.forbes.com/sites/traversmark/2024/02/28/a-psychologist-reveals-4-ways-to-avoid-post-purchase-remorse/)** - Information on what is post-purchase remorse  
 **19. [Choice Paralysis](https://blog.salsita.ai/stop-losing-sales-how-conversational-commerce-tackles-choice-paralysis/)** - How Conversational Commerce Tackles Choice Paralysis   
 **20. [Decision Paralysis](https://www.linkedin.com/pulse/overcoming-decision-paralysis-buying-property-saira-b-sarwar/)** - Overcoming Decision Paralysis   
+**21. [Amazon US Customer Reviews](https://www.kaggle.com/datasets/cynthiarempel/amazon-us-customer-reviews-dataset/data)** - Dataset of Amazon US customer reviews data from 1995 to 2015  
