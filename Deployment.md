@@ -1,7 +1,7 @@
 # Instructions for running the Docker container
 Install docker. Specific instructions found in canvas.
 
-Ensure docker is open before continuing to next step.
+Ensure docker engine has started up before continuing to the next step.
 
 In your command prompt, use the docker pull command `docker pull gridten/techtacularproj` to download the Docker image. 
 
