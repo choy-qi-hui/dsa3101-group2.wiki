@@ -20,23 +20,23 @@ In order to improve our performance, enhance customer satisfaction and increase 
 - How reactive are our customers to different marketing channel ads?
     - % of successful purchases out of total view count for each marketing channel ads (eg. Customer A opens 100 ads from youtube, but only bought 5 products => success rate for youtube = 0.05)
 
-## EDA
+## Exploratory Data Analysis (EDA)
 The monthly revenue graph shows a general increase from 2018 to 2021 but revenue stagnates after 2021. 
 ![month rev](https://github.com/user-attachments/assets/a3c2cfe9-b457-458f-bcb7-4e4882910b6d)
 
 Revenue growth graph for the first 10 months across 2019 to 2022. Note that only the first 10 months are used as there is no data after October 2022. There is a large growth of revenue from 2019 to 2020, probably due to the coronavirus where more people are staying home and purchasing via ecommerce platforms. Revenue growth is negative in 2022. 
 ![sales](https://github.com/user-attachments/assets/e66cf22e-2fa2-45c0-ae08-9f9064d9da25)
 
-65% of customers are Prime Users
+65% of customers are Prime Users.
 ![1](https://github.com/user-attachments/assets/e0e67f3b-61f2-457f-b586-f2ed698f0779)
 
 Cart abandonment rate peaks around 0.72. It has a slightly left skewed distribution graph. 
 ![cart](https://github.com/user-attachments/assets/024734c8-d25a-4173-aff9-d16c309b7467)
 
-51.0% of customers check reviews
+51.0% of customers check reviews.
 ![rev](https://github.com/user-attachments/assets/97876f7f-16d0-495d-b009-293e5b86432e)
 
-89.5% of customers have used free trial 
+89.5% of customers have used free trial. 
 ![trial](https://github.com/user-attachments/assets/dec6aaee-1949-4d47-9e8c-4a7e500b65cc)
 
 Percentage of discounted items bought peaks around 0.4
@@ -63,58 +63,58 @@ Time on page is a right skewed distribution and peaks around 2.
 Most of our customers who make monthly orders have an average order value of 35 and above.
 ![fm](https://github.com/user-attachments/assets/6b1d6c08-e7ec-478c-a4cf-57fff3ca78f0)
 
-## Customer segments
+## Customer Segments
 
 By setting thresholds on different metrics we measured from the questions, we have identified 8 customer segments, namely: urgent, impulse, indecisive, category driven, price sensitive/discount hunters, engaged customers, monetarily high value customers and frequency high value customers. Each customer can potentially fall into more than one of these categories (i.e. a customer can be both an indecisive and price sensitive). 
 
-### 1. Urgent customers
+### 1. Urgent Customers
 Urgent customers are more inclined to pay for express shipping and tend to complete purchases quickly without leaving items in their carts over extended periods of time. About 23% of our customers fall into this category. 
 
-Metrics:
-- paid for express shipping for over half of their orders ('Express Shipping' == 1) 
-- items in their cart will be checked out within 20 mins on average ('Time in Cart' <= 20)   
+**Metrics:**
+- Paid for express shipping for over half of their orders ('Express Shipping' == 1) 
+- Items in their cart will be checked out within 20 mins on average ('Time in Cart' <= 20)   
 
 We chose to omit Prime members from this category as Prime membership already includes express shipping by default, hence customers would not need to pay additional costs for express shipping. 
 
 
-### 2. Impulsive customers
+### 2. Impulsive Customers
 This group of customers exhibit fast purchasing behaviour with limited product evaluation before checking out, and are more likely to refund their purchases due to post-purchase regret. About 36% of our customers fall into this category. 
 
-Metrics:
-- items in their cart will be checked out within 20 mins on average ('Time in Cart' <= 20)  
-- only looks at the product page for 2.5 mins or less on average before adding an item to cart ('Time on Page' <= 2.5)
-- do not check product reviews before purchasing an item ('Check Review' == 0) 
-- have a high refund rate of more than 0.05 ('Refund Rate' > 0.05)
+**Metrics:**
+- Items in their cart will be checked out within 20 mins on average ('Time in Cart' <= 20)  
+- Only looks at the product page for 2.5 mins or less on average before adding an item to cart ('Time on Page' <= 2.5)
+- Do not check product reviews before purchasing an item ('Check Review' == 0) 
+- Have a high refund rate of more than 0.05 ('Refund Rate' > 0.05)
 
 
-### 3. Indecisive customers
+### 3. Indecisive Customers
 Indecisive customers are more cautious, with a tendency to delay making their purchases or even abandon their carts altogether. They hesitate before finalizing purchases, and will make more informed purchasing decisions by relying on other customer feedback. About 13% of our customers fall into this category. 
 
-Metrics:
+**Metrics:**
 - High cart abandonment rate of more than 0.75 i.e. more likely to abandon their carts without checking out ('Cart Abandonment Rate' >= 0.75)
-- check product reviews before purchasing an item ('Check Review' == 1)
-- looks at the product page for 7 mins or more on average before adding an item to cart ('Time on Page' >= 7)
-- items in their cart will be checked out after 30 mins on average ('Time in Cart' >= 30) 
+- Check product reviews before purchasing an item ('Check Review' == 1)
+- Looks at the product page for 7 mins or more on average before adding an item to cart ('Time on Page' >= 7)
+- Items in their cart will be checked out after 30 mins on average ('Time in Cart' >= 30) 
 
 
-### 4. Category-driven customers
+### 4. Category-driven Customers
 These customers have a preferred product category they like to purchase from on Amazon, and they purchase from this category more than half of the time. About 13% of our customers fall into this category. 
 
-Metrics: 
-- has a particular category that appears in more than 50% of all items bought by the customer ('Category' not null) 
+**Metrics:** 
+- Has a particular category that appears in more than 50% of all items bought by the customer ('Category' not null) 
 
 
-### 5. Price-sensitive customers
+### 5. Price-sensitive Customers
 This group of customers prioritize affordability and will attempt to maximize savings while shopping by utilizing discounts as often as they can. About 70% of our customers fall into this category. 
 
-Metrics: 
+**Metrics: **
 - More than 40% of their total items were bought with discounts ('Pct Discount' >= 0.4)
 
 
-### 6. Engaged customers
+### 6. Engaged Customers
 Engaged customers demonstrate a higher likelihood of purchasing after interacting with at least one type of promotion or advertisement (either by email, display ads, video ads, search engine ads or social media ads), making them highly responsive to various advertising formats. About 87% of our customers fall into this category. 
 
-Metrics:
+**Metrics:**
 As long as they fulfill any one or more of the following:
 - Likely to make a purchase after receiving a promotional email ('Email CTC' >= 0.02) 
 - Likely to make a purchase after viewing a display ad ('Display Ad CTC' >= 0.01)
@@ -126,14 +126,14 @@ As long as they fulfill any one or more of the following:
 ### 7. High value customers (Monetary) 
 This group of high value customers are huge spenders that have an Average Order Value (AOV) of $65 and above. They contribute significantly to revenue generation due to their large spending that is much greater than the average customer. About 25% of our customers fall into this category.  
 
-Metrics: 
+**Metrics: **
 - Has a high score (i.e. 3) for Monetary in their RFM score (RFM == "_ _ 3", where the _ can be any number from 1 to 3 for Recency and Frequency)
 
 
-### 8. High value customers (Frequency) 
+### 8. High Value Customers (Frequency) 
 This group of high value customers are very frequent shoppers that make purchases at least once a week on Amazon. Their consistent purchasing behaviour provides a reliable source of revenue. About 25% of our customers fall into this category.  
 
-Metrics: 
+**Metrics: **
 - Has a high score (i.e. 3) for Frequency in their RFM score (RFM == "_ 3 _", where the _ can be any number from 1 to 3 for Recency and Monetary)
 
 Note that a customer can be both high value for frequency and monetary. 
@@ -143,9 +143,9 @@ Note that a customer can be both high value for frequency and monetary.
 
 ## Churn Rates
 We will use the score for Recency (i.e. the first number in the RFM score) to determine if a customer is:
-- "Active": customer's most recent purchase was less than a month ago (Recency == 3)
-- "At Risk": customer's most recent purchase was within the past year (Recency == 2)
-- "Churned": customer's most recent purchase was over a year ago (Recency == 1)
+- **"Active":** customer's most recent purchase was less than a month ago (Recency == 3)
+- **"At Risk":** customer's most recent purchase was within the past year (Recency == 2)
+- **"Churned":** customer's most recent purchase was over a year ago (Recency == 1)
 
 Each customer segment has their own distinct behaviors, thus we analyzed their churn rate information as a stepping stone to improve our operations and minimize customer attrition amongst the at-risk customers. Here are the churn rates for each segment: 
  
@@ -154,24 +154,24 @@ As for the overall churn over the 4 years, about 61% of our current customers ar
 
 We identified the top 3 categories of buyers with the highest churn rate and decent size: Urgent buyers, Indecisive buyers and Impulsive buyers. 
 
-1. **Urgent customers** (Churn rate: 28%)    
+1. **Urgent Customers** (Churn rate: 28%)    
 Urgent customers prioritize speed and convenience, and are more dependent on the punctuality of the delivery of their items, hence same-day and next-day deliveries are preferred as it allows them to obtain what they need quickly without having to go through the uncertain and time-consuming process of heading down to a physical store. However, despite offering convenience, such express shipping options might not be as reliable since it can easily be affected by a multitude of logistical challenges e.g. traffic levels, weather conditions, inventory shortages etc. When we fail to deliver to these customers within their expected timeframe, it can lead to dissatisfaction and loss of trust in turning to us for purchases, and hence churn. As this group of customers have the highest churn rate, we want to increase delivery reliability first to reduce current high churn rates.
 [Recommended solution to reduce churn rate for urgent customers here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Future-Work#for-impulsive-customers-big-customer-base-of-36-and-13-churn-rate)
 
-2. **Indecisive customers** (Churn rate: 23%)
+2. **Indecisive Customers** (Churn rate: 23%)
 These customers are likely to do extensive research and take considerations seriously before making their purchases. They may tend to browse extensively for different product options, and look at product descriptions and reviews more thoroughly. However, this can potentially result in [decision paralysis](https://www.linkedin.com/pulse/overcoming-decision-paralysis-buying-property-saira-b-sarwar/) where they become overwhelmed from all the options and are afraid of making a wrong decision in purchasing the product. The more customers hesitate in buying a product, the more likely they are to abandon their carts altogether ([source](https://blog.salsita.ai/stop-losing-sales-how-conversational-commerce-tackles-choice-paralysis/)). Over time, this pattern of hesitation in customers can lead to churn. 
 [Future work to reduce churn rate for indecisive customers here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Future-Work#for-indecisive-customers-next-highest-churn-rate-customer-category-with-23-churn-rate)
 
-3. **Impulsive customers** (Churn rate: 13%)
+3. **Impulsive Customers** (Churn rate: 13%)
 Purchases made by impulsive customers are often driven by emotion or promotional tactics, without consideration on whether they actually need these items. However, impulsive purchases can often result in [buyer's remorse](https://www.forbes.com/sites/traversmark/2024/02/28/a-psychologist-reveals-4-ways-to-avoid-post-purchase-remorse/), where customers start regretting their purchases after the excitement wears off, and thus higher refund rates. The frustration from refunds and being hit with post-purchase regret can lead to these customers churning. 
 [Future work to reduce churn rate for impulsive customers here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Future-Work#for-impulsive-customers-big-customer-base-of-36-and-13-churn-rate)
 
 
-## Current retention strategies 
+## Current Retention Strategies 
 
 For current retention strategies, we have looked into two strategies, event sales discounts and Amazon Prime membership.
 
-### Event sales discounts
+### Event Sales Discounts
 
 #### 1. General trends in number of purchases  
 
@@ -196,27 +196,27 @@ Sales in this date range:
 25 Mar - 22 Apr: Easter  
 1 Apr: April Fools' Day  
 
-1 Jan: New Year's Day
+**1 Jan: New Year's Day**
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: From research, seems like people have already made their purchases at the end of the year from many event sales (Christmas Day, Last day of the year, etc.), hence may cause cooling off of purchasing items on New Year's Day. [Amazon encourages sellers to focus on maximising year-end sales](https://sell.amazon.com.sg/blog/maximize-sales-year-end), shows the acknowledgement of the year end sale's importance.
   
-3-13 Feb: Super Bowl  
+**3-13 Feb: Super Bowl ** 
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Some spikes in number of purchases, but since the sale lasts for some time, hard to conclude since any spike in number of purchases during this event will be spread across a few days. Possible that some days garnered more purchases due to better sales on more desirable items.
 
-14 Feb: Valentine's Day  
+**14 Feb: Valentine's Day  **
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Since it is likely that gifts bought on the day of the event itself will not arrive on the same day. It is more reasonable that the sale started earlier than 14 Feb, as can be seen by an increase right before Valentine's Day, followed by a significant dip on the day itself.
 
-8 Mar: International Women's Day
+**8 Mar: International Women's Day**
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Not that big of an event for customers to consider purchasing items just because there is a sale
 
-17 Mar: St. Patrick's Day
+**17 Mar: St. Patrick's Day**
 - Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, slight increase in number of purchases for 2020 and 2022.
 - Plausible reasoning: Ramp up in sales from 2020 onwards. There were [abnormally large discounts in the 2021 event](https://www.buyandship.today/en/blog/2021/03/15/st-patricks-day-2021-sales-directory-deals-promo-codes/) after realisation of customers being receptive to St. Patrick's Day sales in 2020. Also coincides with March Madness sales.
 
-10 - 20 Mar: March Madness  
+**10 - 20 Mar: March Madness ** 
 - Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, some days of increased nunber of purchases for 2020 and 2022. There is a consistent increase in number of purchases on 13 - 14 March for years 2020, 2021, 2022.
 - Plausible reasoning: March Madness only became a bigger event from 2021 onwards. 13 - 14 March may be the start date of St. Patrick's Day sales, as many event sales start at an earlier date. For a possible justification of general increase in number of purchases, it also coincides with other events that can have sales for specific items such as:  
 St. Patrick's Day (17 March): Festive items  
@@ -225,11 +225,11 @@ National Nutrition Month (March): Health, wellness and fitness items
 National Women's History Month (March): History and educational items  
 National Puppy Day: Pet supplies and accessory items  
 
-25 Mar - 2 Apr: Easter  
+**25 Mar - 2 Apr: Easter  **
 - Insights: Some spikes in number of purchases within the range
 - Plausible reasoning: Very large event period variation. Upon splitting by exact dates of Easter sale by each year, still could not find a consistent trend to support a conclude that any spike in purchases is due to Easter. Spikes can be due to other sales and events. Coincides with April Fools' Day.
 
-1 Apr: April Fools' Day  
+**1 Apr: April Fools' Day ** 
 - Insights: Significant increase in number of purchases for 2018, 2019, 2020, 2022. No significant increase in number of purchases for 2021.
 - Plausible reasoning: 2021 has seen significant number of increases in purchases in March, such as on St. Patrick's Day and March Madness. Customers have already purchases items they wanted in that sale, less people incentivised by any April Fools' Day sales.
 
@@ -249,39 +249,39 @@ Sales in this date range:
 12 - 13 July: Amazon Prime Day 2022  
 15 - 17 July: Amazon Prime Day 2018/ 2019  
 
-5 May: Cinco de Mayo  
+**5 May: Cinco de Mayo  **
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Not that big of an event for customers to consider purchasing items just because of sales
 
-8 - 13 May: Mother's Day  
+**8 - 13 May: Mother's Day**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Sales will be focused on Mother's Day gifts such as women's wellness goods and gift hampers, not every customer will be inclined to buy such items. Also can be due to gifts being bought in advance as sales will likely start earlier, which is harder to track.
 
-25 - 31 May: Memorial Day  
+**25 - 31 May: Memorial Day**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Not that big of an event for customers to consider purchasing items just because of sales.
 
-9 June: Children's Day  
+**9 June: Children's Day**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Can be due to gifts being bought in advance as sales will likely start earlier, which is harder to track. Furthermore, sales will be focused on children's gifts and snacks, not everyone will be interested in such goods.
 
-16 - 21 June: Father's Day  
+**16 - 21 June: Father's Day**  
 - Insights: No significant increase in number of purchases, except for a significant spike in purchases on 21 June 2021.
 - Plausible reasoning: Coincides with Amazon Prime Day 2021, which is a much larger sale. Unlikely it is due to Father's Day related item sales.
 
-21 - 22 June Amazon Prime Day 2021
+**21 - 22 June Amazon Prime Day 2021**
 - Insights: Very significant increase in number of purchases in 2021
 - Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year, many people delayed their purchases waiting for this sale, many may also make impulse purchases as the deals are available on a [first-come-first-served basis](https://www.cnbc.com/2021/06/18/amazon-prime-day-starts-soon-here-are-the-top-deals.html)
 
-4 July: Fourth of July  
+**4 July: Fourth of July**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: It is more of a celebratory event rather than an event that customers would keep in mind to look out for sales. Any items bought for celebrations on the 4th of July will almost certainly be bought before the day itself.
 
-12 - 13 July: Amazon Prime Day 2022
+**12 - 13 July: Amazon Prime Day 2022**
 - Insights: Largest increase in number of purchases in 2022 and in the whole dataset
 - Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year. The 2022 rendition was the [biggest Prime Day event](https://www.aboutamazon.sg/news/amazon-prime/the-history-of-prime-day-celebrating-9-years-of-amazons-biggest-deal-event) in Amazon's history.
 
-15 - 17 July: Amazon Prime Day 2018/2019 (16 - 17 July for 2018, 15 - 16 July for 2019)
+**15 - 17 July: Amazon Prime Day 2018/2019 (16 - 17 July for 2018, 15 - 16 July for 2019)**
 - Insights: Significant increase in number of purchases in 2018 and 2019
 - Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year, similar trends to other years as stated above.
 
@@ -299,31 +299,31 @@ Sales in this date range:
 23 Nov - 2nd Dec: Black Friday & Cyber Monday  
 24 - 25 Dec: Christmas Eve & Christmas Day
 
-1 Sep: Labor Day
+**1 Sep: Labor Day**
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Labor Day is more of a day of rest and relaxation for workers, rather than a day to look out for sales, will not expect that large of an event sale
 
-11 - 12 Oct: Amazon Prime Early Access Sale 2022 (Prime Big Deals Days)
+**11 - 12 Oct: Amazon Prime Early Access Sale 2022 (Prime Big Deals Days)**
 - Insights: Significant increase in number of purchases
 - Plausible reasoning: It is an [occasion promoting Black Friday caliber deals](https://advertising.amazon.com/library/guides/2022-prime-early-access-sale-tips), will expect very good discounts that will incentivise more customers to purchase during this period. It also provides [early access to holiday deals](https://press.aboutamazon.com/2022/9/introducing-amazons-prime-early-access-sale-a-new-holiday-shopping-event-for-members-to-save-big-october-11-and-october-12).
 
-13 - 14 Oct: Amazon Prime Day 2020
+**13 - 14 Oct: Amazon Prime Day 2020**
 - Insights: Very significant increase in number of purchases
 - Plausible reasoning: As similar to other Prime Days, it is the [largest sale event](https://www.cnbc.com/2020/10/15/amazon-announces-prime-day-2020-results.html) in Amazon. Since it was pushed back due to Covid, many more people may seek our virtual ways to purchase their necessities due to social distancing measures
 
-31 Oct: Halloween
+**31 Oct: Halloween**
 - Insights: No increase in number of purchases, even a slight dip in number of purchases for most years
 - Plausible reasoning: It is more of a celebratory event rather than an event that customers would keep in mind to look out for sales. Any items bought for Halloween trick-or-treating or decorations will almost certainly be bought before the day itself.
 
-22-28 Nov: Thanksgiving
+**22-28 Nov: Thanksgiving**
 - Insights: Significant increase in number of purchases, but only in the later half of the event
 - Plausible reasoning: Coincides with Black Friday & Cyber Monday sales, the increase only happens once the later event starts. Though Thanksgiving sales may have contributed to increase in number of purchases, it is likely that the spike is mainly due to the Black Friday & Cyber Monday sales which are much bigger
 
-23 Nov - 2nd Dec: Black Friday & Cyber Monday
+**23 Nov - 2nd Dec: Black Friday & Cyber Monday**
 - Insights: 2 significant spike increases in number of purchases for all years
 - Plausible reasoning: The initial increase was for Black Friday, and the later spike is due to Cyber Monday. The deals may have been better on the first day for first-come-first-served discounts, and the last day for event clearance discounts
 
-24 - 25 Dec: Christmas Eve & Christmas Day
+**24 - 25 Dec: Christmas Eve & Christmas Day**
 - Insights: No significant increase in number of purchases on both event days
 - Plausible reasoning: Likely that people are travelling to family events or spending time with family, not looking out for sales and deals. Any Christmas gifts will be bought in advance of the event. This can be seen in an increase in sales around 15 Dec for all years, which could have been the peak period to buy gifts
 
@@ -332,7 +332,7 @@ Sales in this date range:
 - Promotional campaigns should happen before the holiday rather than on the day of the holiday
 
 
-#### 2. General trends in number of customers
+#### 2. General Trends in Number of Customers
 
 To verify that more customers coming back for the events, rather than the same individuals buying additional items, we examined overall trends but now by the number of customers through a time series graph.  
 
@@ -347,7 +347,7 @@ To verify that more customers coming back for the events, rather than the same i
 
 In conclusion, the spikes in the number of purchases and the number of customers generally coincide, indicating that these event periods attract more customers overall, rather than simply increasing the quantity of purchases per customer.  
 
-#### 3. Trends of churned customers returning for events  
+#### 3. Trends of Churned Customers Returning for Events  
 
 To find out how these events fared with churned customers, we will check for customers that have churned that came back during events, focusing on Amazon Prime Day and Black Friday & Cyber Monday, and comparing it with smaller events that did not have significant increases in number of purchases and number of customers. For ease of comparison, we have chosen Valentine's Day, Mother's Day, Memorial Day, Halloween and Christmas Day and Eve to represent the smaller events.  
 
@@ -369,7 +369,7 @@ To support the reasoning outlined above, we checked for the proportion of purcha
 
 With a high 93.43% of purchases being from Prime members during Amazon Prime Day sales, it further strengthens the reasoning outlines above as to why the return rate of churn customers is rather low for Amazon Prime Day.  
 
-#### 4. Trends on discount usage
+#### 4. Trends on Discount Usage
  
 Offering discounts alone does not provide sufficient insight, so we wanted to explore this aspect further. Discounts can vary widely, and this variation in types of discounts undoubtedly influences customer purchasing decisions. We aimed to compare both the quantity and quality of discounts (e.g. 15% versus 50% discount) on regular non-event days versus large event sales days to determine whether this factor also impacts customer retention rates.  For the large event sales dates, we will be using Amazon Prime Days and Black Friday and Cyber Monday sales.  
 
