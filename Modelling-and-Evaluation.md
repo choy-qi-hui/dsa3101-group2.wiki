@@ -112,7 +112,7 @@ Before we can begin the calculations, several key parameters are set for the inv
 
 * `ordering_cost`: For simplifying the calculations, we pegged this at a fixed value of $50.
 * `holding_cost_rate`: Percentage of the purchase price representing the annual holding cost. We used 20% for our calculations.
-* `service_level_z`: Z-score corresponding to the desired service level, which we set to 95% in this case to have a consistent service level with minimal stockouts, which are more heavily penalised than overstocking. [citation needed]
+* `service_level_z`: Z-score corresponding to the desired service level, which we set to 95% in this case to have a consistent service level with minimal stockouts, which are more heavily penalised than overstocking.
 
 The algorithm will then iterate through each product, obtaining the necessary values like forecasted demand, shelf life, lead time, et cetera to calculate the optimal inventory values.
 
