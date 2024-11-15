@@ -405,6 +405,7 @@ We intend to check how effective this retention strategy is by analyzing the Pri
 # What are the most effective marketing channels and campaigns? 
 
 ## Marketing Channels
+Cost, revenue and ROI data distribution retrieved from ChatGPT.
 To analyze the effectiveness of marketing channels, we look at the return on investment which is calculated by:
 
 $$
