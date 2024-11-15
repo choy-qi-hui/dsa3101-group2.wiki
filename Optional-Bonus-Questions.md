@@ -105,7 +105,7 @@ Word cloud:
 ![image](https://github.com/user-attachments/assets/d95a1063-9f0d-4a83-9e82-1755d48f125d)
 
 Top 10 words:  
-![image](https://github.com/user-attachments/assets/81aabb15-9067-44fd-b3a3-1126a27e00f6)
+<img width="125" alt="Screenshot 2024-11-15 at 6 11 51 PM" src="https://github.com/user-attachments/assets/1df29ea9-7001-423c-b8e0-8305f7f6e3e8">
 
 Pie chart:  
 ![image](https://github.com/user-attachments/assets/9cff7fe4-2e66-49a1-9710-314b4c59eb2b)
