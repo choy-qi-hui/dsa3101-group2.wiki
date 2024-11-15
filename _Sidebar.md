@@ -44,6 +44,6 @@
 - [NLP To Analyze Customer Reviews](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Optional-Bonus-Questions#what-is-the-potential-of-using-natural-language-processing-to-analyze-customer-reviews-and-feedback)
 
 [[Bonus Credit Opportunity]]
-- [Predictive model for identifying potential VIPs](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Bonus#predictive-model-for-identifying-potential-vips)
+- [Predictive model for identifying potential VIPs](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Bonus-Credit-Opportunity#predictive-model-for-identifying-potential-vipss)
 
 [[LLM Bonus Credit Opportunity]]
