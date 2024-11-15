@@ -80,7 +80,7 @@ We will be selecting a random 20000 reviews from each group. Reducing the datase
 
 When analyzing trends for each group, we count the number of words and sort them in descending order. Those with count less than 500 will be removed, and the remaining words will be visualized in a word cloud. Top 10 words will be compiled and visualized in a pie chart and a bar chart.  
 
-**4-5 Star Ratings**
+**4-5 Star Ratings**  
 Word cloud:  
 ![image](https://github.com/user-attachments/assets/b929e332-f69e-4eb8-81be-6b6bf49aa4e4)
 
@@ -100,7 +100,7 @@ From the findings, it can be inferred that with positive ratings come positive s
 "price" - customers find that the electronic is well-priced and value for money  
 "cable" and "battery" - though lower in the word count list, it can be likely be said that some customers find that the electronics to have good cables and good battery life  
 
-**3 Star Ratings**
+**3 Star Ratings**  
 Word cloud:  
 ![image](https://github.com/user-attachments/assets/d95a1063-9f0d-4a83-9e82-1755d48f125d)
 
@@ -121,7 +121,7 @@ From the findings, it can be inferred that with mid ratings come neutral and bot
 "quality" - customers find that the electronic is of good/bad quality
 "time" - though lower in the word count list, it can be likely be said that some customers have opinions on the time taken for delivery  
 
-**1-2 Star Ratings**
+**1-2 Star Ratings**  
 Word cloud:  
 ![image](https://github.com/user-attachments/assets/716cedd2-9821-4a8d-96f5-26f489ba4fe8)
 
