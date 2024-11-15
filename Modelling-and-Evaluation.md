@@ -169,19 +169,42 @@ However, certain factors may cause elasticity values to be impossibly high or lo
 
 Due to these reasons, we eliminated the elasticity values that are less than the 5th percentile and more than the 95th percentile to have a more representative dataset when analysing the trends.
 
-## Dynamic Pricing Model
+# Dynamic Pricing Model
 There are various machine learning techniques that can be implemented in developing a dynamic pricing model:
 - Gradient Boosting: An ensemble of decision trees sequentially, where each new tree corrects the errors made by the previous ones, optimising for better predictive accuracy.
 - Random Forest: An ensemble learning algorithm that constructs a collection of decision trees and combines their predictions to improve accuracy and reduce overfitting.
 - Neural Networks: Consists of interconnected layers of nodes that process data, learn patterns, and make predictions or decisions through training on large datasets.
 
-Preliminary research on the various machine learning techniques above on dynamic pricing models shows that the Gradient Boosting Machines (GBM) emerges as the best performing model due to its ability to capture complex relationships and provide accurate predictions, achieving a low MSE of 0.012 and a high R2 score of 0.92 on the validation set. (DOI: [10.1109/ICICS60529.2023.10330541]) 
+### Model Description
+Machine learning techniques plays a crucial role in dynamic price modelling, especially for e-commerce. It allows for the adjustment of prices based on demand forecasting, 
+inventory management, price sensitivity of items. 
 
-<description of model>
+Preliminary research on the various machine learning techniques above on dynamic pricing models shows that the Gradient Boosting Machines (GBM) emerges as the best performing model due to its ability to capture complex relationships and provide accurate predictions, achieving a low MSE of 0.012 and a high R2 score of 0.92 on the validation set. 
 
-<model perform and accuracy>
-<model evaluation>
-<limitations and improvements>
+Gradient Boosting Regressor (GBR) works by sequentially building an ensemble of decision trees, where each new tree aims to correct the prediction errors of the previous trees. It minimizes a loss function, like mean squared error by combining the predictions of weak learners, shallow trees, in a "boosting" process, where each tree is trained to reduce the overall error iteratively. The model adjusts by applying gradients of the loss function, gradually improving accuracy with each step, and resulting in a strong predictive model that reduces bias and variance.
+
+### Model Implementation
+Preprocessing is done on the dataset for analyzing competition and price sensitivity by calculating demand and competitive pricing across categories and products.
+
+The code begins by identifying each unique product category within the dataset, allowing for the calculation of price elasticity separately for each category. It does this by first extracting all unique categories and then iterating through each one. For each category, it calls a function to calculate quarterly price elasticity for the top 50 products. 
+
+Next, the elasticity data is merged back with the original dataset, linking it by matching fields: `Order Date`, `Title`, and `Category`. To ensure clean data, it removes any rows without matching elasticity information.
+
+We then calculates total demand for each product by summing up the quantity sold across all orders for each unique product code. This Demand column provides a clearer view of the overall popularity of each item.
+
+To further analyse pricing in competitive contexts, the code identifies pairs of items within each product group that have exactly two entries, which may represent direct competition. For each pair, it sets the Competition Price for one item as the price of the other item within the pair. In cases where a group contains more than two items, the Competition Price for each item is set to the median of the other prices in that group, allowing for a broader view of price competition. After these adjustments, all competition prices are rounded to two decimal places.
+
+The code then removes products labelled as "Gift Cards," as these may not be relevant to price elasticity analysis. Lastly, it filters out any items that appear only once in the dataset, keeping only those that have potential competitors, and sorts the data frame by product code.
+
+This sequence of steps prepares the data for deeper analysis by enhancing it with demand, elasticity, and competition insights, allowing for a more comprehensive study of price sensitivity and competitive positioning.
+
+### Model performance and accuracy
+
+
+### Model Evaluation
+
+
+### Limitations and Improvements
 
 ## Models used to determine the importance of various features affecting delivery time
 
