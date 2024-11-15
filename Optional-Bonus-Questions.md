@@ -29,5 +29,7 @@ In upselling product recommendations, we aim to introduce similar products that 
 
 By ensuring that our recommendations are adjusted to our customer's interest, we can boost the effectiveness of our recommendation system and hence improve customer satisfaction and value.
 
+We are expecting that the revenue increase from product recommendations will be 10% - 30% according to ChatGPT.
+
 
 # What Is The Potential Of Using Natural Language Processing To Analyze Customer Reviews and Feedback?
