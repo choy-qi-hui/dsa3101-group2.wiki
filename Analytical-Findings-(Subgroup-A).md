@@ -196,28 +196,28 @@ Sales in this date range:
 25 Mar - 22 Apr: Easter  
 1 Apr: April Fools' Day  
 
-**1 Jan: New Year's Day**
+**1 Jan: New Year's Day**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: From research, seems like people have already made their purchases at the end of the year from many event sales (Christmas Day, Last day of the year, etc.), hence may cause cooling off of purchasing items on New Year's Day. [Amazon encourages sellers to focus on maximising year-end sales](https://sell.amazon.com.sg/blog/maximize-sales-year-end), shows the acknowledgement of the year end sale's importance.
   
-**3-13 Feb: Super Bowl ** 
+**3-13 Feb: Super Bowl**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Some spikes in number of purchases, but since the sale lasts for some time, hard to conclude since any spike in number of purchases during this event will be spread across a few days. Possible that some days garnered more purchases due to better sales on more desirable items.
 
-**14 Feb: Valentine's Day  **
+**14 Feb: Valentine's Day**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Since it is likely that gifts bought on the day of the event itself will not arrive on the same day. It is more reasonable that the sale started earlier than 14 Feb, as can be seen by an increase right before Valentine's Day, followed by a significant dip on the day itself.
 
-**8 Mar: International Women's Day**
+**8 Mar: International Women's Day**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Not that big of an event for customers to consider purchasing items just because there is a sale
 
-**17 Mar: St. Patrick's Day**
+**17 Mar: St. Patrick's Day**  
 - Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, slight increase in number of purchases for 2020 and 2022.
 - Plausible reasoning: Ramp up in sales from 2020 onwards. There were [abnormally large discounts in the 2021 event](https://www.buyandship.today/en/blog/2021/03/15/st-patricks-day-2021-sales-directory-deals-promo-codes/) after realisation of customers being receptive to St. Patrick's Day sales in 2020. Also coincides with March Madness sales.
 
-**10 - 20 Mar: March Madness ** 
-- Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, some days of increased nunber of purchases for 2020 and 2022. There is a consistent increase in number of purchases on 13 - 14 March for years 2020, 2021, 2022.
+**10 - 20 Mar: March Madness**  
+- Insights: No significant increase in number of purchases for 2018 and 2019. Significant increase in number of purchases for 2021, some days of increased number of purchases for 2020 and 2022. There is a consistent increase in number of purchases on 13 - 14 March for years 2020, 2021, 2022.
 - Plausible reasoning: March Madness only became a bigger event from 2021 onwards. 13 - 14 March may be the start date of St. Patrick's Day sales, as many event sales start at an earlier date. For a possible justification of general increase in number of purchases, it also coincides with other events that can have sales for specific items such as:  
 St. Patrick's Day (17 March): Festive items  
 Spring Equinox (20 March): Home, gardening, outdoor items  
@@ -225,16 +225,16 @@ National Nutrition Month (March): Health, wellness and fitness items
 National Women's History Month (March): History and educational items  
 National Puppy Day: Pet supplies and accessory items  
 
-**25 Mar - 2 Apr: Easter  **
+**25 Mar - 2 Apr: Easter**  
 - Insights: Some spikes in number of purchases within the range
 - Plausible reasoning: Very large event period variation. Upon splitting by exact dates of Easter sale by each year, still could not find a consistent trend to support a conclude that any spike in purchases is due to Easter. Spikes can be due to other sales and events. Coincides with April Fools' Day.
 
-**1 Apr: April Fools' Day ** 
+**1 Apr: April Fools' Day**   
 - Insights: Significant increase in number of purchases for 2018, 2019, 2020, 2022. No significant increase in number of purchases for 2021.
 - Plausible reasoning: 2021 has seen significant number of increases in purchases in March, such as on St. Patrick's Day and March Madness. Customers have already purchases items they wanted in that sale, less people incentivised by any April Fools' Day sales.
 
 
-**May to August**  
+**May to August**   
 
 ![image](https://github.com/user-attachments/assets/78ac2d5d-899e-4528-a0cf-345963a60b25)
 
@@ -249,11 +249,11 @@ Sales in this date range:
 12 - 13 July: Amazon Prime Day 2022  
 15 - 17 July: Amazon Prime Day 2018/ 2019  
 
-**5 May: Cinco de Mayo  **
+**5 May: Cinco de Mayo**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Not that big of an event for customers to consider purchasing items just because of sales
 
-**8 - 13 May: Mother's Day**  
+**8 - 13 May: Mother's Day**   
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Sales will be focused on Mother's Day gifts such as women's wellness goods and gift hampers, not every customer will be inclined to buy such items. Also can be due to gifts being bought in advance as sales will likely start earlier, which is harder to track.
 
@@ -261,7 +261,7 @@ Sales in this date range:
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Not that big of an event for customers to consider purchasing items just because of sales.
 
-**9 June: Children's Day**  
+**9 June: Children's Day**    
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Can be due to gifts being bought in advance as sales will likely start earlier, which is harder to track. Furthermore, sales will be focused on children's gifts and snacks, not everyone will be interested in such goods.
 
@@ -269,7 +269,7 @@ Sales in this date range:
 - Insights: No significant increase in number of purchases, except for a significant spike in purchases on 21 June 2021.
 - Plausible reasoning: Coincides with Amazon Prime Day 2021, which is a much larger sale. Unlikely it is due to Father's Day related item sales.
 
-**21 - 22 June Amazon Prime Day 2021**
+**21 - 22 June Amazon Prime Day 2021**  
 - Insights: Very significant increase in number of purchases in 2021
 - Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year, many people delayed their purchases waiting for this sale, many may also make impulse purchases as the deals are available on a [first-come-first-served basis](https://www.cnbc.com/2021/06/18/amazon-prime-day-starts-soon-here-are-the-top-deals.html)
 
@@ -277,11 +277,11 @@ Sales in this date range:
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: It is more of a celebratory event rather than an event that customers would keep in mind to look out for sales. Any items bought for celebrations on the 4th of July will almost certainly be bought before the day itself.
 
-**12 - 13 July: Amazon Prime Day 2022**
+**12 - 13 July: Amazon Prime Day 2022**  
 - Insights: Largest increase in number of purchases in 2022 and in the whole dataset
 - Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year. The 2022 rendition was the [biggest Prime Day event](https://www.aboutamazon.sg/news/amazon-prime/the-history-of-prime-day-celebrating-9-years-of-amazons-biggest-deal-event) in Amazon's history.
 
-**15 - 17 July: Amazon Prime Day 2018/2019 (16 - 17 July for 2018, 15 - 16 July for 2019)**
+**15 - 17 July: Amazon Prime Day 2018/2019 (16 - 17 July for 2018, 15 - 16 July for 2019)**  
 - Insights: Significant increase in number of purchases in 2018 and 2019
 - Plausible reasoning: Amazon Prime Day is one of the biggest sales of the year, similar trends to other years as stated above.
 
@@ -299,35 +299,35 @@ Sales in this date range:
 23 Nov - 2nd Dec: Black Friday & Cyber Monday  
 24 - 25 Dec: Christmas Eve & Christmas Day
 
-**1 Sep: Labor Day**
+**1 Sep: Labor Day**  
 - Insights: No significant increase in number of purchases
 - Plausible reasoning: Labor Day is more of a day of rest and relaxation for workers, rather than a day to look out for sales, will not expect that large of an event sale
 
-**11 - 12 Oct: Amazon Prime Early Access Sale 2022 (Prime Big Deals Days)**
+**11 - 12 Oct: Amazon Prime Early Access Sale 2022 (Prime Big Deals Days)**  
 - Insights: Significant increase in number of purchases
 - Plausible reasoning: It is an [occasion promoting Black Friday caliber deals](https://advertising.amazon.com/library/guides/2022-prime-early-access-sale-tips), will expect very good discounts that will incentivise more customers to purchase during this period. It also provides [early access to holiday deals](https://press.aboutamazon.com/2022/9/introducing-amazons-prime-early-access-sale-a-new-holiday-shopping-event-for-members-to-save-big-october-11-and-october-12).
 
-**13 - 14 Oct: Amazon Prime Day 2020**
+**13 - 14 Oct: Amazon Prime Day 2020**  
 - Insights: Very significant increase in number of purchases
 - Plausible reasoning: As similar to other Prime Days, it is the [largest sale event](https://www.cnbc.com/2020/10/15/amazon-announces-prime-day-2020-results.html) in Amazon. Since it was pushed back due to Covid, many more people may seek our virtual ways to purchase their necessities due to social distancing measures
 
-**31 Oct: Halloween**
+**31 Oct: Halloween**  
 - Insights: No increase in number of purchases, even a slight dip in number of purchases for most years
 - Plausible reasoning: It is more of a celebratory event rather than an event that customers would keep in mind to look out for sales. Any items bought for Halloween trick-or-treating or decorations will almost certainly be bought before the day itself.
 
-**22-28 Nov: Thanksgiving**
+**22-28 Nov: Thanksgiving**  
 - Insights: Significant increase in number of purchases, but only in the later half of the event
 - Plausible reasoning: Coincides with Black Friday & Cyber Monday sales, the increase only happens once the later event starts. Though Thanksgiving sales may have contributed to increase in number of purchases, it is likely that the spike is mainly due to the Black Friday & Cyber Monday sales which are much bigger
 
-**23 Nov - 2nd Dec: Black Friday & Cyber Monday**
+**23 Nov - 2nd Dec: Black Friday & Cyber Monday**  
 - Insights: 2 significant spike increases in number of purchases for all years
 - Plausible reasoning: The initial increase was for Black Friday, and the later spike is due to Cyber Monday. The deals may have been better on the first day for first-come-first-served discounts, and the last day for event clearance discounts
 
-**24 - 25 Dec: Christmas Eve & Christmas Day**
+**24 - 25 Dec: Christmas Eve & Christmas Day**  
 - Insights: No significant increase in number of purchases on both event days
 - Plausible reasoning: Likely that people are travelling to family events or spending time with family, not looking out for sales and deals. Any Christmas gifts will be bought in advance of the event. This can be seen in an increase in sales around 15 Dec for all years, which could have been the peak period to buy gifts
 
-**Summary of some common trends from sales impact**:
+**Summary of some common trends from sales impact**:  
 - Promotional campaigns should be spread out over time to maintain high effectiveness
 - Promotional campaigns should happen before the holiday rather than on the day of the holiday
 
@@ -336,7 +336,7 @@ Sales in this date range:
 
 To verify that more customers coming back for the events, rather than the same individuals buying additional items, we examined overall trends but now by the number of customers through a time series graph.  
 
-**January to April**  
+**January to April**   
 ![image](https://github.com/user-attachments/assets/439af3f5-6337-4e0f-9621-7e49dc32f212)
 
 **May to August**  
