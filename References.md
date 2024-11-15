@@ -1,8 +1,3 @@
-
-- Citations for any external sources used
-- Links to relevant documentation or research papers
-
-
 **1. [Amazon Q4 Sales Report (2023)](https://www.amazon.com/q4-report)** - Overview of Amazon's peak sales season and trends.  
 **2. [Seasonality in Retail](https://www.example.com/seasonality-study)** - Discusses how seasonality impacts demand forecasting in retail.  
 **3. [ARIMA Forecasting Guide](https://www.example.com/arima-guide)** - Detailed explanation of ARIMA methodology used in demand forecasting.  
