@@ -30,15 +30,19 @@ Download our entire Docker project by downloading the docker folder from https:/
 Google drive will automatically convert the download into a zipped file.
 
 Extract all from the zipped file.
+
 ![image](https://github.com/user-attachments/assets/297c946c-7ec7-4b8f-906c-612956fe4dc1)
 
 Open the folder until you see this page.
+
 ![image](https://github.com/user-attachments/assets/49def3f2-add4-4aab-af97-7aef9a539729)
 
 Next, copy the file path.
+
 ![image](https://github.com/user-attachments/assets/4979492d-6ba6-4f07-beac-47f719adea69)
 
 Paste this file path on the command prompt with "cd " infront to change your working directory.
+
 ![image](https://github.com/user-attachments/assets/ad3cd171-c26f-48d3-b1ad-1f5f9bd59d5d)
 
 Use the docker build container command `docker-compose up --build` to start a Docker container with our Docker image. 
