@@ -160,11 +160,11 @@ Urgent customers prioritize speed and convenience, and are more dependent on the
 
 2. **Indecisive Customers** (Churn rate: 23%)
 These customers are likely to do extensive research and take considerations seriously before making their purchases. They may tend to browse extensively for different product options, and look at product descriptions and reviews more thoroughly. However, this can potentially result in [decision paralysis](https://www.linkedin.com/pulse/overcoming-decision-paralysis-buying-property-saira-b-sarwar/) where they become overwhelmed from all the options and are afraid of making a wrong decision in purchasing the product. The more customers hesitate in buying a product, the more likely they are to abandon their carts altogether ([source](https://blog.salsita.ai/stop-losing-sales-how-conversational-commerce-tackles-choice-paralysis/)). Over time, this pattern of hesitation in customers can lead to churn. 
-[Future work to reduce churn rate for indecisive customers here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Future-Work#for-indecisive-customers-next-highest-churn-rate-customer-category-with-23-churn-rate)
+[Recommendation system to reduce churn rate for indecisive customers here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Optional-Bonus-Questions#why-should-we-implement-a-product-recommendation-system)
 
 3. **Impulsive Customers** (Churn rate: 13%)
 Purchases made by impulsive customers are often driven by emotion or promotional tactics, without consideration on whether they actually need these items. However, impulsive purchases can often result in [buyer's remorse](https://www.forbes.com/sites/traversmark/2024/02/28/a-psychologist-reveals-4-ways-to-avoid-post-purchase-remorse/), where customers start regretting their purchases after the excitement wears off, and thus higher refund rates. The frustration from refunds and being hit with post-purchase regret can lead to these customers churning. 
-[Future work to reduce churn rate for impulsive customers here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Future-Work#for-impulsive-customers-big-customer-base-of-36-and-13-churn-rate)
+[Recommendation system to reduce churn rate for impulsive customers here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Optional-Bonus-Questions#why-should-we-implement-a-product-recommendation-system)
 
 
 ## Current Retention Strategies 
