@@ -39,8 +39,6 @@
 
 [[References]]
 
-[[Bonus]]
-
 [[Optional Bonus Questions]]
 [Product Recommendation System](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Optional-Bonus-Questions#how-can-we-implement-a-product-recommendation-system-to-increase-cross-selling-and-upselling)
 [NLP To Analyze Customer Reviews](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Optional-Bonus-Questions#what-is-the-potential-of-using-natural-language-processing-to-analyze-customer-reviews-and-feedback)
