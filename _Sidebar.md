@@ -46,4 +46,4 @@
 [[Bonus Credit Opportunity]]
 - [Predictive model for identifying potential VIPs](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Bonus-Credit-Opportunity#predictive-model-for-identifying-potential-vipss)
 
-[[LLM Optional Bonus Opportunity]]
+[[LLM Optional Bonus Question]]
