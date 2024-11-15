@@ -23,7 +23,9 @@ Install Docker. Specific instructions found in Canvas.
 
 Ensure Docker engine has started up before continuing to the next step.
 
-Download our Docker project from https://drive.google.com/drive/folders/1i-bJM3qT-W6Slf4lo10aOOir15ghRt6Z?usp=sharing 
+Download our entire Docker project from https://drive.google.com/drive/folders/1i-bJM3qT-W6Slf4lo10aOOir15ghRt6Z?usp=sharing 
+
+![image](https://github.com/user-attachments/assets/ac4d25f5-7234-495f-a593-d572a27f6269)
 
 In your command prompt, navigate to the folder containing our Docker project. Use the docker build container command `docker-compose up --build` to start a Docker container with our Docker image. 
 
