@@ -267,6 +267,7 @@ This is the main dataset we will be using, with 'Survey ResponseID' as the prima
 - **Pickup Lag Categories**: Binned pickup lag times (e.g., 0-5 min, 5-10 min) to analyze delivery times relative to pickup delays.
 
 ## Prices Data
+![image](https://github.com/user-attachments/assets/f42e6ef9-6512-4129-a4f0-720fe40dc5ea)
 
 - **Order Date**: Date the item was purchased on Amazon. We assume all items with the same order date were bought in the same transaction. 
 - **Purchase Price Per Unit**: The price of purchasing 1 of the item. 
