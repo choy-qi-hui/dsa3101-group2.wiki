@@ -177,7 +177,7 @@ There are various machine learning techniques that can be implemented in develop
 Machine learning techniques plays a crucial role in dynamic price modelling, especially for e-commerce. It allows for the adjustment of prices based on demand forecasting, 
 inventory management, price sensitivity of items. 
 
-Preliminary research on the various machine learning techniques above on dynamic pricing models shows that the Gradient Boosting Machines (GBM) emerges as the best performing model due to its ability to capture complex relationships and provide accurate predictions, achieving a low MSE of 0.012 and a high R2 score of 0.92 on the validation set. 
+Preliminary research on the various machine learning techniques above on dynamic pricing models shows that the Gradient Boosting Machines (GBM) emerges as the best performing model due to its ability to capture complex relationships and provide accurate predictions, achieving a low Mean Squared Error (MSE) of 0.012 and a high R2 score of 0.92 on the validation set. 
 
 Gradient Boosting Regressor (GBR) works by sequentially building an ensemble of decision trees, where each new tree aims to correct the prediction errors of the previous trees. It minimises a loss function, like mean squared error by combining the predictions of weak learners, shallow trees, in a "boosting" process, where each tree is trained to reduce the overall error iteratively. The model adjusts by applying gradients of the loss function, gradually improving accuracy with each step, and resulting in a strong predictive model that reduces bias and variance.
 
