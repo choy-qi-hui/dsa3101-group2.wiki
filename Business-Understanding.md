@@ -81,7 +81,7 @@ What are the stages that most of our customers go through?
     - Increase in revenue generated from marketing channel ads by at least 10% in the next year
 
 **Group B KPIs**
-  - Demand forecasting model
+  - Demand Forecasting Model
     - Predicts sales quantity for each product-region combination, helping to reduce understocking and overstocking of products by at least 85%  
   - Inventory Optimisation System
     - Have more than 50% reduction in total costs after implementing the inventory optimisation algorithm.
