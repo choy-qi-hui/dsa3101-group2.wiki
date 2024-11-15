@@ -1,12 +1,12 @@
-# Predictive model for identifying potential VIPs
+# Predictive Model For Identifying Potential VIPs
 
-## Potential of identifying potential VIP customers
+## Potential of Identifying Potential VIP Customers
 Early identification of customers can allow us to prioritise the needs of VIP customers, improving potential VIP customer retention rates and also increasing conversion rates of VIP customers. By identifying them early, we are able to tailor more VIP-specific approaches for these customers and maximize our long-term profitability from them.  
 
 Additionally, early identification of our potential VIP customers can help prevent them from churning as we can take more attentive measures to make sure their needs are being met early on. When targeted with the right resources and shopping experience, we can maximise these customers' potential to become our best revenue drivers. 
 
 
-## Creating model to predict VIP customers
+## Creating Model To Predict VIP Customers
 We defined a VIP customer to be a customer whose RFM score is '333' (i.e. has made a recent purchase, purchases frequently, and spends a lot) at the 1 year mark since their very first purchase. Our model is currently able to predict if a customer would potentially become a VIP 1 year from their first ever purchase, using just the first 3 months of their purchasing data. 
 
 ### 1. Data Preprocessing 
@@ -70,10 +70,10 @@ For the random forest model, it seems to perform better than logistic regression
 Despite having a slightly lower ROC-AUC score, it seems like random forest performs much better in both precision and recall than logistic regression. 
 We will settle on random forest for our prediction model. 
 
-## Future work on improving our prediction model 
+## Future Work On Improving Our Prediction Model 
 As our model is currently only a simple one that requires the first 3 months of data from a customer to make predictions, we plan to implement additional features and improve on our model further via the methods mentioned [here](https://github.com/choy-qi-hui/dsa3101-group2/wiki/Future-Work#improving-on-vip-prediction-model) in the Future Works section. 
 
-## Challenges encountered
+## Challenges Encountered
 One of the challenges we had encountered was the imbalance in our dataset. Our initial dataset was skewed towards non-VIP customers, hence when we first trained the models, the outputs were not predicting any customers to be potential VIPs at all, which we did not want as it meant that potential valuable customers could be slipping through. Hence, we ultimately decided on using SMOTE to oversample, and after using the test data on the models, there was an improvement in prediction. 
 
 
