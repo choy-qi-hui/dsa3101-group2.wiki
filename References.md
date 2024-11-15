@@ -5,3 +5,4 @@
 **5. [Amazon Delivery](https://www.kaggle.com/datasets/sujalsuthar/amazon-delivery-dataset)** - Overview of real-world delivery data, capturing insights into customer satisfaction, delivery times, order ratings, and logistical challenges encountered by Amazon in the U.S.  
 **6. [Amazon Ads: Amazon sales event dates](https://advertising.amazon.com/library/guides/global-shopping-events#01)**  - Amazon sales event dates by Amazon Ads  
 **7. [SalesBacker: Amazon sales even dates](https://www.salesbacker.com/blog/170/The_Amazon_Shopping_Events_Calendar__When_and_How_to_Make_the_Most_of_Amazon_Events#)**  - Amazon sales event dates by SalesBacker
+**8. [R. El Youbi, F. Messaoudi and M. Loukili, "Machine Learning-driven Dynamic Pricing Strategies in E-Commerce," 2023 14th International Conference on Information and Communication Systems (ICICS), Irbid, Jordan, 2023, pp. 1-5] (doi: 10.1109/ICICS60529.2023.10330541) - Reference for Dynamic Pricing Model
