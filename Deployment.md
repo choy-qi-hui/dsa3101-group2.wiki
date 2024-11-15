@@ -9,7 +9,7 @@ Start the container from the image using `docker run -p 8888:8888 gridten/techta
 
 ![image](https://github.com/user-attachments/assets/0d8e3e8f-073f-4226-a70f-8502135750ae)
 
-Copy the token from the output. It will be used to login to the local host webpage. 
+Copy the token from the output (underlined in red in the screenshot above). It will be used to login to the local host webpage. 
 
 Head to `http://localhost:8888/login`. 
 
@@ -29,7 +29,7 @@ In your command prompt, navigate to the folder containing our Docker project. Us
 
 ![image](https://github.com/user-attachments/assets/b2b7a333-cbc0-4346-b2cf-bab91d20ecd3)
 
-Copy the token from the output. It will be used to login to the local host webpage. 
+Copy the token from the output (underlined in yellow in the screenshot above). It will be used to login to the local host webpage. 
 
 Head to `http://localhost:8888/login`. 
 
