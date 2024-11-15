@@ -190,9 +190,9 @@ The code begins by identifying each unique product category within the dataset, 
 
 Next, the elasticity data is merged back with the original dataset, linking it by matching fields: `Order Date`, `Title`, and `Category`. To ensure clean data, it removes any rows without matching elasticity information.
 
-We then calculates total demand for each product by summing up the quantity sold across all orders for each unique product code. This Demand column provides a clearer view of the overall popularity of each item.
+We then calculates total demand for each product by summing up the quantity sold across all orders for each unique product code. This `Demand` column provides a clearer view of the overall popularity of each item.
 
-To further analyse pricing in competitive contexts, the code identifies pairs of items within each product group that have exactly two entries, which may represent direct competition. For each pair, it sets the Competition Price for one item as the price of the other item within the pair. In cases where a group contains more than two items, the Competition Price for each item is set to the median of the other prices in that group, allowing for a broader view of price competition. After these adjustments, all competition prices are rounded to two decimal places.
+To further analyse pricing in competitive contexts, the code identifies pairs of items within each product group that have exactly two entries, which may represent direct competition. For each pair, it sets the `Competition Price` for one item as the price of the other item within the pair. In cases where a group contains more than two items, the `Competition Price` for each item is set to the median of the other prices in that group, allowing for a broader view of price competition. After these adjustments, all competition prices are rounded to two decimal places.
 
 The code then removes products labelled as "Gift Cards," as these may not be relevant to price elasticity analysis. Lastly, it filters out any items that appear only once in the dataset, keeping only those that have potential competitors, and sorts the data frame by product code.
 
