@@ -1,4 +1,7 @@
 # How can we use LLMs to enable natural language-based product search and discovery?
+
+[Demo video on youtube](https://youtu.be/lnFB7S0ewSM)
+
 ## Develop a Natural Language Interface for Product Search using an LLM  
 The proposed solution leverages a natural language interface to enhance product search and discovery through the use of a large language model (LLM). The implementation utilises agents that rely on prompt engineering to interact with LLMs and external tools. The solution consists of two main agents: the Recommender Agent and the Reviewer Agent, both of which leverage OpenAI's GPT-3.5-turbo model to generate and refine product recommendations based on user queries. 
 
