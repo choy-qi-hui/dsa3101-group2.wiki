@@ -11,10 +11,7 @@ Head to `http://localhost:8888/login`.
 
 ![image](https://github.com/user-attachments/assets/76fcfb98-1df8-4f26-88ef-75f8253f94fc)
 
-Input the token copied from the command prompt into the login page. 
-
-
-The container should look like the above. All our code files and data can be found 
+Input the token copied from the command prompt into the login page to access all our files and data. 
 
 
 # API Usage
