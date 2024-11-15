@@ -6,3 +6,15 @@
 **6. [Amazon Ads: Amazon sales event dates](https://advertising.amazon.com/library/guides/global-shopping-events#01)**  - Amazon sales event dates by Amazon Ads  
 **7. [SalesBacker: Amazon sales even dates](https://www.salesbacker.com/blog/170/The_Amazon_Shopping_Events_Calendar__When_and_How_to_Make_the_Most_of_Amazon_Events#)**  - Amazon sales event dates by SalesBacker  
 **8. [Machine Learning-driven Dynamic Pricing Strategies in E-Commerce](https://ieeexplore.ieee.org/document/10330541)** - Reference for Dynamic Pricing Model
+** 9. [Five years of crowdsourced U.S. Amazon purchase histories with user demographics](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGLYDY)** - Dataset from Harvard which contains 5 years of crowdsourced U.S. Amazon purchase histories
+** 10. [Amazon's Main Product Categories](https://www.ecomengine.com/amazon-categories)** - Information on Amazon's main product categories 
+** 11. [Amazon Prime Statistics and Data](https://www.contimod.com/amazon-prime-statistics/)** - Compilation of statistics on Amazon
+** 12. [Amazon Prime Subscription Renewal Statistics](https://www.retaildive.com/news/study-91-of-first-time-amazon-prime-subscribers-renew-for-a-second-year/420225/)** - Statistics on the % of renewal of Prime subscription after the 30-day free trial 
+** 13. [Amazon's Expedited Shipping Option](https://www.amazon.com/gp/help/customer/display.html?nodeId=GY5PQ68HDYSUCY6R)** - Information on the terms and conditions of Amazon's expedited shipping option
+** 14. [Customer's Willing to Pay For Faster Delivery](https://www.dropoff.com/blog/retail-delivery-consumer-survey-shoptalk-2018/)** - Information on why customers are willing to pay for faster delivery 
+** 15. [Amazon Traffic Insights](https://storage.pardot.com/229492/1681250816I9zKAZev/BRB_Traffic_Insights_Guide_3_10_2023.pdf)** - 5 Traffic Insights for Maximizing Your Brand Referral Bonus by Amazon 
+** 16. [Amazon's Refund Statistics](https://tracefuse.ai/blog/amazon-return-policy/#:~:text=Let%27s%20discuss%20Amazon%27s%20return%20policy,are%20returned%20to%20Amazon%20daily)** - Information on Amazon's refund rates 
+** 17. [Reducing Cart Abandonment](https://www.shopify.com/sg/blog/shopping-cart-abandonment)** - Ways to effectively reduce cart abandonment 
+** 18. [Post Purchase Remorse](https://www.forbes.com/sites/traversmark/2024/02/28/a-psychologist-reveals-4-ways-to-avoid-post-purchase-remorse/)** - Information on what is post-purchase remorse
+** 19. [Choice Paralysis](https://blog.salsita.ai/stop-losing-sales-how-conversational-commerce-tackles-choice-paralysis/)** - How Conversational Commerce Tackles Choice Paralysis
+** 20. [Decision Paralysis](https://www.linkedin.com/pulse/overcoming-decision-paralysis-buying-property-saira-b-sarwar/)** - Overcoming Decision Paralysis
