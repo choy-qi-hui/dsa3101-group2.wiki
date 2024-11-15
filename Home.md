@@ -6,8 +6,8 @@ The goal is to develop a comprehensive analysis framework that can help Amazon m
 
 
 # Team Members
-Customer Behaviour and Sales Analysis (Subgroup A): Brandon Ouyang, Deborah Ng, Koh Yuan Ting, Nadia Khoo  \
-Inventory Management and Pricing Optimization (Subgroup B): Choy Qi Hui, Lee Tze Ning, Phua Yong Jun, Raisie Ng
+**Customer Behaviour and Sales Analysis (Subgroup A)**: Brandon Ouyang, Deborah Ng, Koh Yuan Ting, Nadia Khoo  \
+**Inventory Management and Pricing Optimization (Subgroup B)**: Choy Qi Hui, Lee Tze Ning, Phua Yong Jun, Raisie Ng
 
 # Quick Links to Key Sections 
 Please refer to the sidebar on the right for table of contents with links to each section. 
