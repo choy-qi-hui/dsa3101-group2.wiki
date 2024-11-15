@@ -70,6 +70,9 @@ We want to focus on targeted, cost effective and high potential marketing.
     - High potential marketing short term plan includes further investigating the click rate on our search engines. We can consider surveys to find out the reason behind conversion or the lack thereof, for instance: Asking the customer for the reason behind clicking on the ad but not purchasing the item. 
     - High potential marketing long term plan includes tracking search engine marketing costs and allocate our marketing budget respectively should the costs of search engine marketing decrease. On top of that, we will work on optimizing our search engine marketing to reduce cost through methods like keyword optimization. Keyword optimization would entail refining our keyword strategy to focus on high converting and low cost keywords. We should also work on negative keywords to identify irrelevant keywords for which the ads will not be shown, reducing unnecessary cost. 
 
+## Personalized product recommendation
+To personalize product recommendation for each customer, we will consider integrating a cross-selling product recommendation system via anaylzing past customer purchases. We aim to obtain each customer's frequently purchased category and find a complementary category/complementary categories to it. From there, we can select the top 3 commonly bought items to recommend the customer. 
+
 ## Projected revenue growth
 After adjusting who to target with what marketing channel, we are able to calculate the revenue growth from marketing channels by comparing the difference in projected revenue and current revenue while maintaining the same cost. We were able to estimate an increase of 14% in revenue should we implement this plan.
 
