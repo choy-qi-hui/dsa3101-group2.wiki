@@ -33,3 +33,72 @@ We are expecting that the revenue increase from product recommendations will be 
 
 
 # What Is The Potential Of Using Natural Language Processing To Analyze Customer Reviews and Feedback?
+
+## Implement sentiment analysis on customer reviews.
+To understand the sentiments of customer reviews, we have used a [Kaggle dataset](https://www.kaggle.com/datasets/cynthiarempel/amazon-us-customer-reviews-dataset/data) containing Amazon US customer reviews from 1995 to 2015. From our analysis in customer behavior and analysis it was shown that a large proportion of purchases were from the electronics category. Hence, it would make the most sense for us to analyze customer reviews for products in the electronics section. Nonetheless, the code can be easily tweaked to accommodate reviews from other categories as necessary. 
+
+### Description 
+Firstly, we have to understand the dataset.  
+
+Datatype:  
+<img width="269" alt="Screenshot 2024-11-15 at 5 32 21 PM" src="https://github.com/user-attachments/assets/90095733-c582-4e28-ba88-5398cf18a530">
+
+Count of star ratings:  
+<img width="136" alt="Screenshot 2024-11-15 at 5 34 01 PM" src="https://github.com/user-attachments/assets/4c0d3202-920f-4df3-9bfe-cbd6df724546">
+![image](https://github.com/user-attachments/assets/44abfd4a-0ec4-4c5a-aac6-a8942a210777)
+
+We have decided to do segmentation of reviews by star ratings as the sentiments do differ widely for a 1 star review versus a 5 star review.  
+
+1-2 Stars Group:  
+The 1-2 star ratings represent the most critical feedback, often indicating significant dissatisfaction with the product. By having this group of ratings, we can focus on identifying specific issues and areas of improvement. Having a group that is mostly negative feedback will highlight customer pain points and complaints that are less likely to be present in other groups. Improving issues within this group will have the most significant impact as it can let customers know that their concerns are being heard, and can make them more willing to purchase again if the issues are fixed. This can directly target the customer churn issue.  
+
+3 Stars Group:  
+The 3 star rating reviews often reflect neutral or mixed feelings with the product, where customers may have both positive and negative opinions of the product. Having this group will acknowledge that there is a middle ground on reviews, rather than taking it as a black and white binary review which is not realistic. These reviews also tend to be more balanced and less emotionally driven, which can garner more insights. (https://stampede.ai/blog/why-3-star-reviews-actually-matter-more) Similar to 1-2 Star reviews, we can understand how we can improve the product and service to get these customers from having adequate experience to a good experience similar to 4-5 stars reviews.  
+
+4-5 Stars Group:  
+The 4-5 star rating reviews represent positive feedback, with customers being satisfied and happy with the purchase of their product. These reviews likely highlight the good experience of buying and using the product, and how the product meets or even exceeds their expectations. They are useful to understand what product strengths to maintain and keep, even when creating newer renditions or editions of the product so as to keep satisfaction from these customers.  
+
+### General Data Cleaning
+
+Here are the data cleaning steps taken:  
+* Keeping only verified purchases  
+* Keeping only reviews from 2015 for most recent sentiments  
+* Removing default headlines such as “One Star” and “Five Stars” as it does not provide any additional sentiments  
+* Combining review headline and review body, as we can gain sentiments from both columns
+
+### Data Preprocessing NLP
+
+At this step, we delve more into cleaning the sentiment texts to keep mainly insightful data texts:  
+* Change all letters to lowercase, remove all special characters
+* Using NLTK stopwords library to remove stopwords from the reviews
+* Removing url, hashtags, numbers, newlines, extra spaces, removing empty entries
+* Using Word Net Lemmatizer to standardize texts and Word Tokenize to split reviews into individual words
+* Since there were many reviews, we removed reviews with length less than 5 words and more than 100 words, as reviews with less than 5 words are more likely to lack meaningful content, while reviews with more than 100 words may go into irrelevant  details of the product.  Sticking to concise reviews can allow for us to keep more insightful and to-the-point reviews.
+
+### Trends
+
+We will be selecting a random 20000 reviews from each group. Reducing the dataset to 20000 reviews per group allows for efficient processing while maintaining a representative sample of each review rating group. We find that this sample size is large enough and sufficient to capture key sentiment patterns within each group, ensuring the findings remain meaningful without the need to process a really large dataset as electronics4 dataset is currently at more than half a million reviews.  
+
+When analyzing trends for each group, we count the number of words and sort them in descending order. Those with count less than 500 will be removed, and the remaining words will be visualized in a word cloud. Top 10 words will be compiled and visualized in a pie chart and a barchart.  
+
+4-5 Star Ratings
+
+
+3 Star Ratings
+
+1-2 Star Ratings
+
+
+
+Identify common issues and suggestions from customer feedback
+The sentiment analysis across different rating categories reveals distinct patterns in customer feedback that highlight both positive attributes and common issues with the electronics.  
+
+For high rating reviews, customers are generally satisfied with the product's sound quality, pricing, and overall value for money, indicating that these attributes meet or exceed expectations. Positive mentions of cable and battery life, though less frequent, suggest that these features also contribute to customer satisfaction.  
+
+For mid rating reviews, they offer a blend of positive and neutral feedback. Customers note that the electronics generally work as expected and have adequate sound quality. However, comments on quality and delivery time reflect mixed sentiments, indicating areas where customer expectations may be met inconsistently, leading to moderate satisfaction.  
+
+For low rating reviews, they emphasize issues with the electronics' functionality, sound quality, and overall quality. High-frequency mentions of terms like work and quality reveal dissatisfaction, with customers indicating that the products either do not work as expected or lack durability. Additionally, mentions of time, use, and month in this category suggest complaints regarding delivery delays or poor experience with the product over time.  
+
+
+Overall, this analysis highlights key areas for improvement, such as enhancing product durability, refining audio quality for consistency, and addressing delivery timelines. Addressing these issues could help reduce negative feedback and improve customer satisfaction across all rating categories.  
+
