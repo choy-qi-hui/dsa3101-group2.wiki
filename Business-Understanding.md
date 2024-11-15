@@ -1,6 +1,6 @@
 # Context
-As our data is from Amazon, our context will be as a data scientist team in Amazon.  
-Below are important questions under **Customer Lifecycle** and **Business Problem** sections that we considered while approaching our project.   
+Our dataset comes from Amazon, so we have approached this project from the perspective of a Data Science team at Amazon. Below, we outline key questions related to Customer Lifecycle and Business Challenges that guided our approach and analysis.   
+
 # Customer Lifecycle
 What are the stages that most of our customers go through?
 1. Customer Acquisition (Customer registers an account with Amazon)
