@@ -43,7 +43,7 @@ Datatype:
 <img width="269" alt="Screenshot 2024-11-15 at 5 32 21 PM" src="https://github.com/user-attachments/assets/90095733-c582-4e28-ba88-5398cf18a530">
 
 Count of star ratings:  
-<img width="136" alt="Screenshot 2024-11-15 at 5 34 01 PM" src="https://github.com/user-attachments/assets/4c0d3202-920f-4df3-9bfe-cbd6df724546">
+<img width="136" alt="Screenshot 2024-11-15 at 5 34 01 PM" src="https://github.com/user-attachments/assets/4c0d3202-920f-4df3-9bfe-cbd6df724546">  
 ![image](https://github.com/user-attachments/assets/44abfd4a-0ec4-4c5a-aac6-a8942a210777)
 
 We have decided to do segmentation of reviews by star ratings as the sentiments do differ widely for a 1 star review versus a 5 star review.  
@@ -93,7 +93,7 @@ Pie chart:
 Bar chart: 
 ![image](https://github.com/user-attachments/assets/8f669700-5044-4dfe-8bb1-aebd26c762ee)
  
-** Sentiment Analysis for positive rated reviews** 
+**Sentiment Analysis for positive rated reviews**   
 From the findings, it can be inferred that with positive ratings come positive sentiments on the products. These words have high word count and we can assume that:  
 
 "sound" - customers find that the electronic (audio electronic) has good sound quality  
