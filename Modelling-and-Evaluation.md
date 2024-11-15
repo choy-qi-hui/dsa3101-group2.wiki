@@ -181,18 +181,41 @@ inventory management, price sensitivity of items.
 
 Preliminary research on the various machine learning techniques above on dynamic pricing models shows that the Gradient Boosting Machines (GBM) emerges as the best performing model due to its ability to capture complex relationships and provide accurate predictions, achieving a low MSE of 0.012 and a high R2 score of 0.92 on the validation set. 
 
-Gradient Boosting Regressor (GBR) works by sequentially building an ensemble of decision trees, where each new tree aims to correct the prediction errors of the previous trees. It minimizes a loss function, like mean squared error by combining the predictions of weak learners, shallow trees, in a "boosting" process, where each tree is trained to reduce the overall error iteratively. The model adjusts by applying gradients of the loss function, gradually improving accuracy with each step, and resulting in a strong predictive model that reduces bias and variance.
+Gradient Boosting Regressor (GBR) works by sequentially building an ensemble of decision trees, where each new tree aims to correct the prediction errors of the previous trees. It minimises a loss function, like mean squared error by combining the predictions of weak learners, shallow trees, in a "boosting" process, where each tree is trained to reduce the overall error iteratively. The model adjusts by applying gradients of the loss function, gradually improving accuracy with each step, and resulting in a strong predictive model that reduces bias and variance.
 
 ### Model Implementation
+The gradient boosting regression model is constructed within a pipeline to predict product purchase prices based on features such as demand, category, quantity, elasticity, and competition price.
 
+The process begins by defining `X`, the feature set, which includes details like product demand and competitive pricing, and `y`, the target variable, set as the purchase price per unit. The data is then split into training and test sets, reserving 20% for testing, to ensure that the model’s performance can be evaluated on unseen data.
 
-### Model performance and accuracy
+Next, the code identifies categorical features, such as `Category` and `ASIN/ISBN (Product Code)`, and numerical features like `Demand` and `Quantity`. A `ColumnTransformer` is created to preprocess these features: categorical features are converted to binary columns through one-hot encoding, allowing them to be interpreted numerically, while numerical features are standardised using `StandardScaler` to ensure consistent scaling across all values. This setup optimises the model’s performance and stability.
 
+A `Pipeline` is then built to sequence preprocessing and model training into one structured workflow. Within the pipeline, the gradient boosting regression model is set as the regressor. To ensure model robustness, the code performs 5-fold cross-validation, calculating the mean absolute error (MAE) across five different training/validation splits of the training set. This provides a reliable estimate of the model’s predictive accuracy.
 
-### Model Evaluation
+Finally, the pipeline is trained on the entire training set, and predictions are made on the test set. The predicted purchase prices for each item in the test set can then be compared with actual prices to assess accuracy. This structured pipeline approach streamlines preprocessing and model training, creating an efficient, reusable model ready for dynamic price forecasting based on demand and competition.
 
+### Model Performance and Evaluation
+Model Performance Metrics:
+The Mean Absolute Error (MAE) and Root Mean Squared Error (RMSE) are calculated for the model’s predictions on the test data. The results, Test MAE: 1.718 and Test RMSE: 4.266, indicate that, on average, the model’s predictions deviate by around 1.72 units from the actual price, with larger deviations having more impact on RMSE.
+
+Revenue Calculation:
+- Predicted and actual revenues are calculated by multiplying the predicted or actual price by the quantity sold for each product. This is done at both the individual item level and aggregated by each product’s unique identifier `(ASIN/ISBN (Product Code))`, giving a total revenue estimate.
+- Summing these revenues across all products shows that the model’s `Total Predicted Revenue` is lower than the `Total Actual Revenue`, suggesting that the predicted prices may be slightly conservative.
+
+Category-wise Error Analysis:
+To understand model performance across different product types, the MAE and RMSE are calculated for each product category. The results reveal that errors vary significantly by category. For example:
+- Electronics and Computer & Accessories have high MAE and RMSE values, indicating greater prediction deviations, likely due to higher price variability in these categories.
+- Grocery, Beauty & Personal Care, and Kitchen & Dining have much lower MAE and RMSE, suggesting the model performs better with less variation in price.
+- This breakdown provides insights into categories where the model’s pricing predictions are more or less accurate, which could guide further tuning to improve performance where needed.
 
 ### Limitations and Improvements
+Model Limitations:
+1.	Ignoring Demand Increase from Lower Prices: The model does not account for potential increased demand resulting from lower prices, which could lead to higher revenue. This price elasticity is not fully captured, and as a result, predicted revenue may be lower than actual revenue in certain cases.
+2.	Historical Demand Only: The model relies solely on historical demand data, ignoring future demand forecasts or external factors (such as trends, promotions, or seasonality) that could affect demand. This limits its ability to predict revenue during periods of high demand or market fluctuations.
+3.	Lack of Inventory Consideration: The model does not incorporate inventory levels, which are crucial for pricing decisions. Products nearing out-of-stock status or overstocked items may require different pricing strategies that are not accounted for.
+
+To improve the model, incorporate demand elasticity to adjust prices based on how demand responds to price changes. Use forecasting methods to predict future demand and consider inventory levels to adjust prices for overstock or low-stock situations. Implement dynamic pricing models that react to real-time factors like demand, competition, and stock levels, and include external variables such as competitor pricing and market trends for a more comprehensive approach.
+
 
 ## Models used to determine the importance of various features affecting delivery time
 
