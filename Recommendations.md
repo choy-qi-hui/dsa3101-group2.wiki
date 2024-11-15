@@ -62,7 +62,7 @@ Our strategy will focus on optimizing operations, refining marketing and improvi
 
 
 
-# Market strategy optimization
+# Market Strategy Optimization
 We want to focus on targeted, cost effective and high potential marketing. 
 1. **Targeted marketing** refers to marketing via the preferred channel of more engaged customers. 
 2. **Cost effective marketing** refers to marketing via the most cost effective platform of email channel for less engaged customers whom we do not have information regarding their preferred channel.
