@@ -1,7 +1,7 @@
 Our strategy will focus on optimizing operations, refining marketing and improving customer value. This is expected to improve our profits, reduce costs and retain customers' loyalty to Amazon. By tackling different segments within our e-commerce from product level up to customer level, this approach ensures that our operational efficiency will be capable of supporting our sales, marketing efforts are targeted and data-driven, and customer retention remains high.
 
 
-# Optimizing our operations efficiency 
+# Optimizing our Operations Efficiency 
 
 ## Optimization Strategies in Supplier Performance & Delivery Time
 ### 1. Agent Rating
