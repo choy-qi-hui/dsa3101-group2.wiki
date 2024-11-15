@@ -1,5 +1,6 @@
 # Context
-As our data is from Amazon, our context will be as a data scientist team in Amazon.
+As our data is from Amazon, our context will be as a data scientist team in Amazon.  
+Below are important questions under **Customer Lifecycle** and **Business Problem** sections that we considered while approaching our project.   
 # Customer Lifecycle
 What are the stages that most of our customers go through?
 1. Customer Acquisition (Customer registers an account with Amazon)
@@ -81,9 +82,9 @@ Group A KPIs
 
 Group B KPIs
   - Demand forecasting model
-    - Predicts sales quantity of product-region combination accurately, with a tolerance range of 2 under-predictions and 5 over-predictions per product-region
+    - Predicts sales quantity for each product-region combination, helping to reduce understocking and overstocking of products by at least 85%  
   - Inventory Optimisation System
     - Have more than 50% reduction in total costs after implementing the inventory optimisation algorithm.
   - Delivery Efficiency
-    - Predict a 20% Overall Reduction in Average Delivery Time from the combined impact of improvements across agent assignment, traffic scheduling, clustering, and distance tools optimisation.
+    - Predict a 20% Overall Reduction in Average Delivery Time from the combined impact of improvements across agent assignment, traffic scheduling, clustering, and distance tools optimisation
     - Targeting a 15-20% reduction in Delivery Time Variance, ensuring more reliable delivery times under varying conditions
