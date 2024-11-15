@@ -73,14 +73,14 @@ What are the stages that most of our customers go through?
     - What pricing strategies can we implement to maximise revenue? (B2)
     - How can we improve the efficiency of our supply chain? (B3)
 # Success Criteria
-Group A KPIs
+**Group A KPIs**
   - Churn rate reduction
     - Current annual churn rate ~ 4.5%
     - Reducing current churn rate by at least 10% in the following year
   - Revenue growth from marketing channel ads
     - Increase in revenue generated from marketing channel ads by at least 10% in the next year
 
-Group B KPIs
+**Group B KPIs**
   - Demand forecasting model
     - Predicts sales quantity for each product-region combination, helping to reduce understocking and overstocking of products by at least 85%  
   - Inventory Optimisation System
