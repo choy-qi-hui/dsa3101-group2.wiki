@@ -61,7 +61,7 @@ In considering these goals, there are some factors that we think could potential
 
 Thus, our algorithm would need ideally take these factors into account when predicting the optimal ordering quantity and stock levels.
 
-### Lead times and shelf lives
+### Lead Times and Shelf Lives
 [Lead times and shelf lives] (https://fastercapital.com/content/Inventory-Forecasting--How-to-Optimize-Your-Inventory-Levels-and-Avoid-Stockouts-or-Excess-Inventory.html) are defined for each product category using dictionaries. This information is crucial for determining when products should be reordered and how long they can be stored. The values used are average categorical shelf lives and lead times and actual times may differ from the exact values used. However, they can be used as a good gauge for the algorithm as most of these values are more conservative estimates to minimise wastage from overstocking.
 
 ### Economic Order Quantity
@@ -127,12 +127,12 @@ Comparing the baseline inventory costs against the optimised inventory costs, th
 ![image](https://github.com/user-attachments/assets/48ccfecd-c0b9-4fc6-9c54-fcae72ef0e8a)
 
 
-### Limitations of the current approach
+### Limitations of the Current Approach
 However, it is important to note that portions of the current optimisation model rely on predicted values and generalised assumptions. This is largely due to a lack of access to precise business data for many of the key costs. For example, actual costs of restocking products (i.e. product costs, ordering costs, holding costs) are inaccessible for the whole dataset. Thus, we used reasonable values in place to estimate these costs in our evaluation.
 
 The algorithm also does not account for real-world supply chain constraints like supplier minimum order quantities, or lead time and shelf-life variability. The algorithm does not differentiate between products at different stages of their life cycle (e.g., newly launched vs. mature products), which may have varying demand patterns and associated costs due to a lack of information on product characteristics given the dataset is consumer-reported. Thus, these could also affect the algorithms performance in predicting demand and optimising stocks.
 
-### Suggestions for model improvements
+### Suggestions for Model Improvements
 Integrating supplier-specific MOQs into the model will help better reflect actual purchasing requirements. This would make ordering quantities more realistic and reduce potential overstock.
 
 Instead of a single holding cost rate, we could also try applying variable rates based on product category or turnover rate, since fast-moving items incur different costs than slow-moving ones.
@@ -140,7 +140,7 @@ Instead of a single holding cost rate, we could also try applying variable rates
 We could potentially differentiate between products in different lifecycle stages (e.g., new launches, growing, mature, declining) to adjust demand forecasts accordingly. Techniques like clustering or time-series decomposition could identify patterns specific to each stage.
 
 
-# Price elasticity
+# Price Elasticity
 Price elasticity of demand (PED) measures the degree of responsiveness of quantity demanded of a good to changes in its own price. Generally, elasticity values are negative, indicating that percentage change of price and quantity are inversely related.
 
 $$
@@ -155,7 +155,7 @@ Where:
 
 A larger absolute value of elasticity means a product is more elastic (i.e. a change in price will result in a more than proportionate change in quantity demanded). Conversely, a smaller absolute value of elasticity means a product is more inelastic (i.e. a change in price will result in a less than proportionate change in quantity demanded). This means that to maximise revenue, we are able to increase prices of more price inelastic goods as quantity demanded is likely to drop less than proportionately.
 
-### Time period
+### Time Period
 We chose to calculate price elasticities based on quarterly values for a few reasons:
 - Quarterly periods allow for a larger set of historical sale data points, allowing for prices and sales to be more stable and less likely to result in extreme elasticity values. [cite extreme]
 - Quarterly analysis allows us to analyse seasonal trends without taking into account minor fluctuations between smaller time periods (days, weeks, month), and reduces noise in our model and predictions.
