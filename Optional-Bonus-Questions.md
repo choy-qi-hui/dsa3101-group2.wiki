@@ -97,7 +97,7 @@ Bar chart:
 From the findings, it can be inferred that with positive ratings come positive sentiments on the products. These words have high word count and we can assume that:  
 
 "sound" - customers find that the electronic (audio electronic) has good sound quality  
-"price" - customers find that the electronic is well-priced and value for money  
+"price" - customers find that the electronic is well-priced and value for money   
 "cable" and "battery" - though lower in the word count list, it can be likely be said that some customers find that the electronics to have good cables and good battery life  
 
 **3 Star Ratings**  
@@ -118,7 +118,7 @@ From the findings, it can be inferred that with mid ratings come neutral and bot
 
 "sound" - customers find that the electronic (audio electronic) has good enough sound quality  
 "work" - customers find that the electronic works as intended  
-"quality" - customers find that the electronic is of good/bad quality
+"quality" - customers find that the electronic is of good/bad quality  
 "time" - though lower in the word count list, it can be likely be said that some customers have opinions on the time taken for delivery  
 
 **1-2 Star Ratings**  
@@ -139,7 +139,7 @@ From the findings, it can be inferred that with low ratings come negative sentim
 
 "work" - customers find that the electronic does not work or works poorly
 "sound" - customers find that the electronic (audio electronic) has poor sound quality  
-"quality" - customers find that the electronic is of poor quality
+"quality" - customers find that the electronic is of poor quality  
 "time", "use" and "month" - though lower in the word count list, it can be likely be said that some customers find that the delivery was very slow or that they had poor experience using the product  
 
 ## Identify common issues and suggestions from customer feedback  
