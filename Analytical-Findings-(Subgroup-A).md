@@ -107,14 +107,14 @@ These customers have a preferred product category they like to purchase from on 
 ### 5. Price-sensitive Customers
 This group of customers prioritize affordability and will attempt to maximize savings while shopping by utilizing discounts as often as they can. About 70% of our customers fall into this category. 
 
-**Metrics: **
+**Metrics:**  
 - More than 40% of their total items were bought with discounts ('Pct Discount' >= 0.4)
 
 
 ### 6. Engaged Customers
 Engaged customers demonstrate a higher likelihood of purchasing after interacting with at least one type of promotion or advertisement (either by email, display ads, video ads, search engine ads or social media ads), making them highly responsive to various advertising formats. About 87% of our customers fall into this category. 
 
-**Metrics:**
+**Metrics:**  
 As long as they fulfill any one or more of the following:
 - Likely to make a purchase after receiving a promotional email ('Email CTC' >= 0.02) 
 - Likely to make a purchase after viewing a display ad ('Display Ad CTC' >= 0.01)
@@ -126,14 +126,14 @@ As long as they fulfill any one or more of the following:
 ### 7. High value customers (Monetary) 
 This group of high value customers are huge spenders that have an Average Order Value (AOV) of $65 and above. They contribute significantly to revenue generation due to their large spending that is much greater than the average customer. About 25% of our customers fall into this category.  
 
-**Metrics: **
+**Metrics:**  
 - Has a high score (i.e. 3) for Monetary in their RFM score (RFM == "_ _ 3", where the _ can be any number from 1 to 3 for Recency and Frequency)
 
 
 ### 8. High Value Customers (Frequency) 
 This group of high value customers are very frequent shoppers that make purchases at least once a week on Amazon. Their consistent purchasing behaviour provides a reliable source of revenue. About 25% of our customers fall into this category.  
 
-**Metrics: **
+**Metrics:**  
 - Has a high score (i.e. 3) for Frequency in their RFM score (RFM == "_ 3 _", where the _ can be any number from 1 to 3 for Recency and Monetary)
 
 Note that a customer can be both high value for frequency and monetary. 
@@ -141,7 +141,7 @@ Note that a customer can be both high value for frequency and monetary.
 
 # How can we improve customer retention and lifetime value?
 
-## Churn Rates
+## Churn Rates  
 We will use the score for Recency (i.e. the first number in the RFM score) to determine if a customer is:
 - **"Active":** customer's most recent purchase was less than a month ago (Recency == 3)
 - **"At Risk":** customer's most recent purchase was within the past year (Recency == 2)
