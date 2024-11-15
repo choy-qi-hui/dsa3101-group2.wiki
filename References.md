@@ -21,7 +21,7 @@
 **21. [Amazon US Customer Reviews](https://www.kaggle.com/datasets/cynthiarempel/amazon-us-customer-reviews-dataset/data)** - Dataset of Amazon US customer reviews data from 1995 to 2015  
 **22. [Importance of 3-Star Reviews](https://stampede.ai/blog/why-3-star-reviews-actually-matter-more)** - Why 3-Star Reviews Actually Matter More by Stampede  
 **23. [Amazon Guide to Maximise Sales](https://sell.amazon.com.sg/blog/maximize-sales-year-end)** - A guide by Amazon to maximise sales during the year-end  
-**24. [St. Patrick's Day 2021 Sales Directory](https://www.buyandship.today/en/blog/2021/03/15/st-patricks-day-2021-sales-directory-deals-promo-codes/) - St. Patrick's Day 2021 Sales Directory All Deals & Promo Codes  
+**24. [St. Patrick's Day 2021 Sales Directory](https://www.buyandship.today/en/blog/2021/03/15/st-patricks-day-2021-sales-directory-deals-promo-codes/)** - St. Patrick's Day 2021 Sales Directory All Deals & Promo Codes  
 **25. [Amazon Prime Days 2021 Deals](https://www.cnbc.com/2021/06/18/amazon-prime-day-starts-soon-here-are-the-top-deals.html)** - Top Amazon deals for Amazon Prime Day 2021  
-**26. [Prime Day History](https://www.aboutamazon.sg/news/amazon-prime/the-history-of-prime-day-celebrating-9-years-of-amazons-biggest-deal-event) - An article on the history of Prime Day from 2015 to 2022  
+**26. [Prime Day History](https://www.aboutamazon.sg/news/amazon-prime/the-history-of-prime-day-celebrating-9-years-of-amazons-biggest-deal-event)** - An article on the history of Prime Day from 2015 to 2022  
 **27. [Amazon Ads Prime Day Prep](https://advertising.amazon.com/events/prime-day)** - Amazon Ads Prime Day preparation information  
