@@ -25,3 +25,5 @@
 **25. [Amazon Prime Days 2021 Deals](https://www.cnbc.com/2021/06/18/amazon-prime-day-starts-soon-here-are-the-top-deals.html)** - Top Amazon deals for Amazon Prime Day 2021  
 **26. [Prime Day History](https://www.aboutamazon.sg/news/amazon-prime/the-history-of-prime-day-celebrating-9-years-of-amazons-biggest-deal-event)** - An article on the history of Prime Day from 2015 to 2022  
 **27. [Amazon Ads Prime Day Prep](https://advertising.amazon.com/events/prime-day)** - Amazon Ads Prime Day preparation information  
+**28. [Amazon Prime Early Access Sale Introduction](https://press.aboutamazon.com/2022/9/introducing-amazons-prime-early-access-sale-a-new-holiday-shopping-event-for-members-to-save-big-october-11-and-october-12)** - Press article introducing Amazon’s Prime Early Access Sale—A New Holiday Shopping Event for Members to Save Big October 11 and October 12  
+**29. [CNBC Amazon Prime Day News 2020](https://www.cnbc.com/2020/10/15/amazon-announces-prime-day-2020-results.html)** - Article by CNBC about Amazon Prime Day sales  
