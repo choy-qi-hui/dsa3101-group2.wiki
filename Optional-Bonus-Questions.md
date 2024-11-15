@@ -12,7 +12,6 @@
 
 
 
-
 In cross selling product recommendations, we aim to introduce complementary products to the customer. To perform this, we first perform data preprocessing:
 1. Market basket analysis is a technique used to analyse past customer transactions to form rules on what subcategories are most commonly purchased together.
 2. After obtaining the set of rules, we then identify the customer's frequently purchased subcategory and identify the subcategory that they will most likely be interested in purchasing a product from.
@@ -79,18 +78,71 @@ At this step, we delve more into cleaning the sentiment texts to keep mainly ins
 
 We will be selecting a random 20000 reviews from each group. Reducing the dataset to 20000 reviews per group allows for efficient processing while maintaining a representative sample of each review rating group. We find that this sample size is large enough and sufficient to capture key sentiment patterns within each group, ensuring the findings remain meaningful without the need to process a really large dataset as electronics4 dataset is currently at more than half a million reviews.  
 
-When analyzing trends for each group, we count the number of words and sort them in descending order. Those with count less than 500 will be removed, and the remaining words will be visualized in a word cloud. Top 10 words will be compiled and visualized in a pie chart and a barchart.  
+When analyzing trends for each group, we count the number of words and sort them in descending order. Those with count less than 500 will be removed, and the remaining words will be visualized in a word cloud. Top 10 words will be compiled and visualized in a pie chart and a bar chart.  
 
-4-5 Star Ratings
+**4-5 Star Ratings**
+Word cloud:  
+![image](https://github.com/user-attachments/assets/b929e332-f69e-4eb8-81be-6b6bf49aa4e4)
 
+Top 10 words:  
+<img width="124" alt="Screenshot 2024-11-15 at 6 02 25 PM" src="https://github.com/user-attachments/assets/21c15633-2f0b-468f-a85b-326d2c67209e">
 
-3 Star Ratings
+Pie chart:  
+![image](https://github.com/user-attachments/assets/eb374e9f-7e47-4f48-8cca-5bcf0d0e59f6)
 
-1-2 Star Ratings
+Bar chart: 
+![image](https://github.com/user-attachments/assets/8f669700-5044-4dfe-8bb1-aebd26c762ee)
+ 
+** Sentiment Analysis for positive rated reviews** 
+From the findings, it can be inferred that with positive ratings come positive sentiments on the products. These words have high word count and we can assume that:  
 
+"sound" - customers find that the electronic (audio electronic) has good sound quality  
+"price" - customers find that the electronic is well-priced and value for money  
+"cable" and "battery" - though lower in the word count list, it can be likely be said that some customers find that the electronics to have good cables and good battery life  
 
+**3 Star Ratings**
+Word cloud:  
+![image](https://github.com/user-attachments/assets/d95a1063-9f0d-4a83-9e82-1755d48f125d)
 
-Identify common issues and suggestions from customer feedback
+Top 10 words:  
+![image](https://github.com/user-attachments/assets/81aabb15-9067-44fd-b3a3-1126a27e00f6)
+
+Pie chart:  
+![image](https://github.com/user-attachments/assets/9cff7fe4-2e66-49a1-9710-314b4c59eb2b)
+
+Bar chart:  
+![image](https://github.com/user-attachments/assets/6dc2deaf-2449-4bf7-a5eb-4f99c9869e2e)
+
+**Sentiment Analysis for mid rated reviews**  
+From the findings, it can be inferred that with mid ratings come neutral and both positive and negative sentiments on the products. These words have high word count and we can assume that:  
+
+"sound" - customers find that the electronic (audio electronic) has good enough sound quality  
+"work" - customers find that the electronic works as intended  
+"quality" - customers find that the electronic is of good/bad quality
+"time" - though lower in the word count list, it can be likely be said that some customers have opinions on the time taken for delivery  
+
+**1-2 Star Ratings**
+Word cloud:  
+![image](https://github.com/user-attachments/assets/716cedd2-9821-4a8d-96f5-26f489ba4fe8)
+
+Top 10 words:  
+<img width="122" alt="Screenshot 2024-11-15 at 6 06 00 PM" src="https://github.com/user-attachments/assets/38b23976-2d95-47f1-93be-0b64302e2459">
+
+Pie chart:  
+![image](https://github.com/user-attachments/assets/6573b892-fe1a-484a-8683-40e550fbf277)
+
+Bar chart:   
+![image](https://github.com/user-attachments/assets/dabef8f7-9ff2-4feb-927a-59d4aed38bd2)  
+
+**Sentiment Analysis for low rated reviews**  
+From the findings, it can be inferred that with low ratings come negative sentiments on the products. These words have high word count and we can assume that:  
+
+"work" - customers find that the electronic does not work or works poorly
+"sound" - customers find that the electronic (audio electronic) has poor sound quality  
+"quality" - customers find that the electronic is of poor quality
+"time", "use" and "month" - though lower in the word count list, it can be likely be said that some customers find that the delivery was very slow or that they had poor experience using the product  
+
+## Identify common issues and suggestions from customer feedback  
 The sentiment analysis across different rating categories reveals distinct patterns in customer feedback that highlight both positive attributes and common issues with the electronics.  
 
 For high rating reviews, customers are generally satisfied with the product's sound quality, pricing, and overall value for money, indicating that these attributes meet or exceed expectations. Positive mentions of cable and battery life, though less frequent, suggest that these features also contribute to customer satisfaction.  
