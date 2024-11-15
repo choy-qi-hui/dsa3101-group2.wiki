@@ -64,7 +64,9 @@ Understanding how price elasticity impacts revenue can also help in fine-tuning 
 ## Dynamic Pricing Model
 Dynamic pricing is a pricing strategy where the cost of a product is adjusted in real time based on various factors that influence demand and supply. Dynamic pricing strategy allows businesses to set prices based on changing market conditions, potentially increasing revenue. 
 
-The model will consider existing factors and predict the optimal price for each individual product.
+The dynamic pricing model allows businesses to set optimal prices in real time, maximizing revenue by responding to changing market conditions. By adjusting prices based on competitor pricing, businesses can remain competitive and capitalize on market opportunities. This model also helps optimize inventory management by pricing products strategically to ensure they sell at the right pace, reducing excess stock or shortages. Moreover, by using real-time data on customer demand and willingness to pay, businesses can maximize profit margins through better price alignment.
+
+Setting the optimal price strikes a balance between demand and revenue, ensuring each sale contributes to maximum earnings. Pricing below the optimal price may drive higher sales volume due to perceived value, but this often reduces revenue per unit, potentially lowering total revenue and profit. Conversely, pricing above the optimal level may reduce demand, as fewer customers are willing to purchase at a higher price, leading to decreased sales volume and potentially lower overall revenue.
 
 ## Findings
 
