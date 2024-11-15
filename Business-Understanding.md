@@ -1,5 +1,5 @@
 # Context
-Our dataset comes from Amazon, so we have approached this project from the perspective of a Data Science team at Amazon. Below, we outline key questions related to Customer Lifecycle and Business Challenges that guided our approach and analysis.   
+Our dataset comes from Amazon, so we have approached this project from the perspective of a Data Science team at Amazon. Below, we outline key questions related to **Customer Lifecycle** and **Business Challenges** that guided our approach and analysis.   
 
 # Customer Lifecycle
 What are the stages that most of our customers go through?
